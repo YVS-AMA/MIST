@@ -719,7 +719,13 @@ button{font:inherit;color:inherit}
 #mist b{display:block;font-size:20px;letter-spacing:.14em}
 #mist span{font-size:11px;opacity:.75}
 @media(max-width:560px){#mist span{display:none}#mist{padding:4px 10px}#mist b{font-size:16px}}
+.tf{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0;position:sticky;top:0;background:var(--panel);padding:6px 0;z-index:2}
+.tf input,.tf select{font:inherit;font-size:13px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;max-width:100%}
+.tf input{flex:1 1 180px;min-width:140px}
+#tf-n{font-size:12px;opacity:.75;margin-left:auto}
 #rsearch{width:100%;box-sizing:border-box;margin:6px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:13px;background:transparent;color:inherit}
+.rnote{display:block;font-size:11px;opacity:.7;margin-bottom:4px}
+.rlist small{opacity:.7;font-weight:400}
 .rlist{max-height:210px;overflow-y:auto;border:1px solid var(--line);border-radius:8px}
 .rlist h4{margin:0;padding:5px 10px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.65;position:sticky;top:0;background:var(--panel)}
 .rlist button{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;border:0;background:transparent;color:inherit;font:inherit;font-size:13px;padding:5px 10px;cursor:pointer}
@@ -841,7 +847,7 @@ td:first-child{font-weight:600;min-width:120px}
 </nav>
 <section id="filters" aria-label="Filters">
   <div class="fhead"><b>Filters</b><button class="btn" id="fclose">Done</button></div>
-  <div class="grp"><b>Sea or strait</b><input type="search" id="rsearch" placeholder="Search seas and straits" aria-label="Search seas and straits" autocomplete="off"><div class="rlist" id="seaChips" role="listbox" aria-label="Seas and straits"></div></div>
+  <div class="grp"><b>Sea or strait</b><input type="search" id="rsearch" placeholder="Search seas and straits" aria-label="Search seas and straits" autocomplete="off"><small class="rnote">First number: ships on the map. +n: ships listed only in the Table because no position was reported.</small><div class="rlist" id="seaChips" role="listbox" aria-label="Seas and straits"></div></div>
   <div class="grp"><b>Weapon (none selected shows all)</b><div class="chips" id="wChips"></div></div>
   <div class="grp"><b>Show only ships with (none selected shows all)</b><div class="chips" id="outChips"></div></div>
   <div class="grp"><b>Year</b><div class="chips" id="yearChips"></div></div>
@@ -949,7 +955,7 @@ DATA.filter(i=>i.lat!=null).forEach(i=>{
   const icon=L.divIcon({className:"hit"+(i.acc==="region"?" fuzzy":""),html:"💥",iconSize:[32,32],iconAnchor:[16,16],popupAnchor:[0,-14]});
   const m = L.marker([i.lat,i.lon],{icon,title:i.name+" – hit by "+WLABEL[wcls(i)],alt:i.name+" hit by "+WLABEL[wcls(i)],keyboard:true});
   m.bindPopup(()=>briefHTML(i),{maxWidth:260,minWidth:200,autoPanPaddingTopLeft:[104,16],autoPanPaddingBottomRight:[12,16]});
-  m._inc=i; markers.push(m);
+  m._inc=i; m._base=[i.lat,i.lon]; markers.push(m);
 });
 
 function chip(container,label,pressed,onClick,c){
@@ -960,16 +966,16 @@ function chip(container,label,pressed,onClick,c){
 }
 const toggle=(set,v,on)=>on?set.add(v):set.delete(v);
 const seaBox=document.getElementById("seaChips");
-const RCOUNT={}; DATA.forEach(i=>(i.seas||[]).forEach(n=>RCOUNT[n]=(RCOUNT[n]||0)+1));
+const RCOUNT={},RUNM={}; DATA.forEach(i=>(i.seas||[]).forEach(n=>{ if(i.lat==null) RUNM[n]=(RUNM[n]||0)+1; else RCOUNT[n]=(RCOUNT[n]||0)+1; }));
 function buildRegions(q){
   seaBox.innerHTML=""; q=(q||"").trim().toLowerCase();
-  const add=(name,label,n)=>{ const b=document.createElement("button"); b.type="button"; b.setAttribute("role","option"); b.setAttribute("aria-selected",state.sea===name);
-    if(n===0) b.className="zero"; b.innerHTML=`<span>${esc(label)}</span><span>${n==null?"":n}</span>`;
+  const add=(name,label,n,u)=>{ const b=document.createElement("button"); b.type="button"; b.setAttribute("role","option"); b.setAttribute("aria-selected",state.sea===name);
+    if(n===0&&!u) b.className="zero"; b.title=n+" on the map"+(u?", "+u+" only in the Table (position not reported)":""); b.innerHTML=`<span>${esc(label)}</span><span>${n}${u?` <small>+${u}</small>`:""}</span>`;
     b.onclick=()=>{ state.sea=name; buildRegions(document.getElementById("rsearch").value); map.flyToBounds(RB[name],{padding:[20,20],duration:.8}); refresh(); }; seaBox.appendChild(b); };
-  if(!q||"all seas".includes(q)) add("All","All seas and straits",DATA.length);
+  if(!q||"all seas".includes(q)) add("All","All seas and straits",DATA.filter(i=>i.lat!=null).length,DATA.filter(i=>i.lat==null).length);
   [["sea","Seas and oceans"],["strait","Straits, channels and canals"]].forEach(([k,h])=>{
     const rs=REGIONS.filter(r=>r[1]===k&&r[0].toLowerCase().includes(q)); if(!rs.length) return;
-    const t=document.createElement("h4"); t.textContent=h; seaBox.appendChild(t); rs.forEach(r=>add(r[0],r[0],RCOUNT[r[0]]||0)); });
+    const t=document.createElement("h4"); t.textContent=h; seaBox.appendChild(t); rs.forEach(r=>add(r[0],r[0],RCOUNT[r[0]]||0,RUNM[r[0]]||0)); });
 }
 buildRegions(); document.getElementById("rsearch").oninput=e=>buildRegions(e.target.value);
 OUTFILTERS.forEach(([k,l])=>chip(document.getElementById("outChips"),l,false,on=>toggle(state.out,k,on),"out"));
@@ -983,6 +989,11 @@ function refresh(){
   const unl=DATA.filter(i=>i.lat==null&&(state.sea==="All"||(i.seas||[]).includes(state.sea))).length;
   document.getElementById("count").textContent=`💥 ${shown} shown` + (unl?` · ${unl} not mapped (see Table)`:"");
 }
+function spread(){ const g={}; markers.forEach(m=>{ const k=m._base[0].toFixed(3)+","+m._base[1].toFixed(3); (g[k]=g[k]||[]).push(m); });
+  const z=map.getZoom(); Object.values(g).forEach(a=>{ if(a.length<2){ a[0].setLatLng(a[0]._base); return; }
+    const c=map.project(a[0]._base,z), r=a.length===2?14:12+a.length*3;
+    a.forEach((m,j)=>{ const t=2*Math.PI*j/a.length-Math.PI/2; m.setLatLng(map.unproject(L.point(c.x+r*Math.cos(t),c.y+r*Math.sin(t)),z)); }); }); }
+map.on("zoomend",spread); spread();
 refresh();
 
 const fpanel=document.getElementById("filters"), fbtn=document.getElementById("fbtn");
@@ -995,15 +1006,29 @@ function openSheet(title,html,btn){ stitle.textContent=title; sbody.innerHTML=ht
 document.getElementById("sclose").onclick=()=>{ sheet.classList.remove("open"); if(opener) opener.focus(); };
 document.addEventListener("keydown",e=>{ if(e.key==="Escape") sheet.classList.remove("open"); });
 
+const dms=(v,p,m)=>Math.abs(v).toFixed(2)+"°"+(v<0?m:p);
+const posCell=i=>{ const near=(i.seas||[]).find(n=>RTYPE[n]==="strait")||i.sea;
+  const head=(i.lat!=null&&(i.acc==="port"||i.acc==="approx"))?`<b>${dms(i.lat,"N","S")} ${dms(i.lon,"E","W")}</b><br><small>${i.acc==="port"?"Port":"Approximate"}</small>`:`<b>Unclear</b> (${esc(near)})`;
+  return head+`<br><small>${esc(i.area)}</small>`; };
+const RTYPE=Object.fromEntries(REGIONS.map(r=>[r[0],r[1]]));
 const sorted=[...DATA].sort((a,b)=>b.date.localeCompare(a.date));
 const n = (f)=>DATA.filter(i=>i.f[f]).length;
 const tableHTML = `
 <p>${DATA.length} merchant ships. Sunk: ${n("sunk")}. Fatalities or missing crew: ${n("dead")}. Injuries reported: ${n("inj")}. Crew abandoned ship and were picked up: ${n("ab")}. Towed: ${n("tow")}.</p>
 <p>💥 = hit by a drone, a missile (🚀), a sea mine or an unknown weapon (🛸). Drone: ${IMG_UAV} UAV = aerial drone, 🚤 USV = uncrewed surface vessel, ${IMG_UUV} UUV = uncrewed underwater vehicle (none reported). 🚀 = missile. ${IMG_MINE} = sea mine. 🛸 = unknown weapon. ? = nothing reported. 💀 and 🩹 show people affected / crew aboard. 🛟 shows crew who left the ship and were picked up / crew aboard; “at berth” means evacuated in port, “all” means the whole crew but the total is unknown, and 0 means the crew stayed aboard or none were found. A “?” means the crew total was not reported. “0/?” means no casualties were reported but the crew size is unknown. “~20” and “3+” are as reported.</p>
 <p>“None” means a source says no one was hurt. “None reported” means the source describes the crew but mentions no casualties. “Not reported” means the sources I read are silent.</p>
+<div class="tf" id="tf">
+<input type="search" id="tf-q" placeholder="Search ship, flag or place" aria-label="Search the table">
+<select id="tf-sea" aria-label="Sea or strait"><option value="">All seas and straits</option>${[["sea","Seas and oceans"],["strait","Straits, channels and canals"]].map(([k,h])=>`<optgroup label="${h}">${REGIONS.filter(r=>r[1]===k&&DATA.some(i=>(i.seas||[]).includes(r[0]))).map(r=>`<option value="${esc(r[0])}">${esc(r[0])} (${DATA.filter(i=>(i.seas||[]).includes(r[0])).length})</option>`).join("")}</optgroup>`).join("")}</select>
+<select id="tf-w" aria-label="Weapon"><option value="">All weapons</option><option value="UAV">UAV (aerial drone)</option><option value="USV">USV (surface drone)</option><option value="UUV">UUV (underwater drone)</option><option value="?">Drone, type not reported</option><option value="Missile">Missile</option><option value="Mine">Sea mine</option><option value="Unknown">Unknown weapon</option></select>
+<select id="tf-y" aria-label="Year"><option value="">All years</option>${years.slice().reverse().map(y=>`<option>${y}</option>`).join("")}</select>
+<select id="tf-o" aria-label="Outcome"><option value="">Any outcome</option><option value="dead">Fatalities or missing</option><option value="inj">Injuries</option><option value="sunk">Sunk</option><option value="ab">Crew abandoned ship</option><option value="tow">Towed</option></select>
+<button type="button" class="btn" id="tf-r">Reset</button>
+<span id="tf-n" aria-live="polite"></span>
+</div>
 <div class="tw"><table>
-<thead><tr><th>Ship</th><th>Date</th><th>💥 Weapon type</th><th>💀 Fatalities / crew</th><th>🩹 Injured / crew</th><th>🛟 Abandoned ship, picked up / crew</th><th>Sunk</th><th>Towed</th></tr></thead>
-<tbody>${sorted.map(i=>`<tr><td>💥 <a href="#" data-more="${esc(i.id)}">${esc(i.name)}</a><br><small>${esc(i.sea)}</small></td><td>${esc(fmtDate(i.date))}</td><td>${dHTML(i.dtype)}</td><td><b>💀 ${esc(i.dcount)}</b><br>${esc(i.dead)}</td><td><b>🩹 ${esc(i.icount)}</b><br>${esc(i.injured)}</td><td><b>🛟 ${esc(i.acount)}</b><br>${esc(i.abandoned)}</td><td>${esc(i.sunk)}</td><td>${esc(i.towed)}</td></tr>`).join("")}</tbody>
+<thead><tr><th>Ship</th><th>Date</th><th>📍 Position</th><th>💥 Weapon type</th><th>💀 Fatalities / crew</th><th>🩹 Injured / crew</th><th>🛟 Abandoned ship, picked up / crew</th><th>Sunk</th><th>Towed</th></tr></thead>
+<tbody>${sorted.map(i=>`<tr data-sea="${esc((i.seas||[]).join("|"))}" data-w="${esc(i.dtype)}" data-y="${esc(i.date.slice(0,4))}" data-o="${["sunk","dead","inj","ab","tow"].filter(k=>i.f[k]).join(" ")}" data-t="${esc([i.name,i.imo,i.flag,i.area,i.vtype,i.sea].join(" ").toLowerCase())}"><td>💥 <a href="#" data-more="${esc(i.id)}">${esc(i.name)}</a><br><small>${esc(i.sea)}</small></td><td>${esc(fmtDate(i.date))}</td><td>${posCell(i)}</td><td>${dHTML(i.dtype)}</td><td><b>💀 ${esc(i.dcount)}</b><br>${esc(i.dead)}</td><td><b>🩹 ${esc(i.icount)}</b><br>${esc(i.injured)}</td><td><b>🛟 ${esc(i.acount)}</b><br>${esc(i.abandoned)}</td><td>${esc(i.sunk)}</td><td>${esc(i.towed)}</td></tr>`).join("")}</tbody>
 </table></div>
 <p>Tap a dot on the map for the same details with source links.</p>`;
 
@@ -1029,7 +1054,15 @@ const aboutHTML = `
 <p><b>Compiled lists and databases.</b> BlackSeaNews (2026) <i>Database of Russian attacks on Black Sea ports</i>, 2025 edition. Wikipedia: <i>Houthi attacks on commercial vessels</i>; <i>List of ships attacked during the 2026 Iran war</i>; <i>Ukrainian attacks on the Russian shadow fleet</i>; <i>Arctic Metagaz</i>; <i>MT Orinda fire</i>; <i>July 2021 Gulf of Oman incident</i>; <i>MV Chem Pluto</i>; <i>2026 Strait of Hormuz crisis</i>.</p>
 <h4>Credits</h4>
 <p>Coastlines: Natural Earth via the world-atlas package (public domain).</p>`;
-document.getElementById("tbtn").onclick=e=>openSheet("Outcome table",tableHTML,e.currentTarget);
+
+function tfApply(){ const g=id=>document.getElementById(id); if(!g("tf")) return;
+  const q=g("tf-q").value.trim().toLowerCase(), se=g("tf-sea").value, w=g("tf-w").value, y=g("tf-y").value, o=g("tf-o").value;
+  let n=0; const rows=document.querySelectorAll("#sbody tbody tr");
+  rows.forEach(r=>{ const d=r.dataset; const ok=(!q||d.t.includes(q))&&(!se||d.sea.split("|").includes(se))&&(!w||d.w===w)&&(!y||d.y===y)&&(!o||d.o.split(" ").includes(o)); r.hidden=!ok; if(ok) n++; });
+  g("tf-n").textContent=`${n} of ${rows.length} ships`; }
+document.getElementById("sbody").addEventListener("input",e=>{ if(e.target.closest("#tf")) tfApply(); });
+document.getElementById("sbody").addEventListener("click",e=>{ if(e.target.id==="tf-r"){ document.querySelectorAll("#tf input,#tf select").forEach(x=>x.value=""); tfApply(); } });
+document.getElementById("tbtn").onclick=e=>{ openSheet("Outcome table",tableHTML,e.currentTarget); tfApply(); };
 document.getElementById("abtn").onclick=e=>openSheet("About and limits",aboutHTML,e.currentTarget);
 
 const pageEl=document.getElementById("page"), pbody=document.getElementById("pbody");
