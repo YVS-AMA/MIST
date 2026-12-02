@@ -1006,6 +1006,12 @@ function openSheet(title,html,btn){ stitle.textContent=title; sbody.innerHTML=ht
 document.getElementById("sclose").onclick=()=>{ sheet.classList.remove("open"); if(opener) opener.focus(); };
 document.addEventListener("keydown",e=>{ if(e.key==="Escape") sheet.classList.remove("open"); });
 
+const CHANGELOG = [
+ {d:"2026-12-02",t:"Noran corrected: the entry had mixed in details from a separate incident. The Egyptian Foreign Ministry reports only a “bombardment” on 13 September 2026 near a port in south-western Russia, with the captain killed; weapon not stated."},
+ {d:"2026-12-02",t:"Wadi Al-Arab added (25 August 2026, three drones, no injuries)."},
+ {d:"2026-12-02",t:"Energos Winter and GasLog Salem classed as UAV (Maritime Executive: apparent UAV; Egypt confirmed a drone). Safesea Neha classed as unknown weapon (master: unknown projectile; Qatar: drone)."},
+ {d:"2026-12-02",t:"Filters for sea and strait, a filter bar and a Position column in the Table, and this change log added."}
+];
 const dms=(v,p,m)=>Math.abs(v).toFixed(2)+"°"+(v<0?m:p);
 const posCell=i=>{ const near=(i.seas||[]).find(n=>RTYPE[n]==="strait")||i.sea;
   const head=(i.lat!=null&&(i.acc==="port"||i.acc==="approx"))?`<b>${dms(i.lat,"N","S")} ${dms(i.lon,"E","W")}</b><br><small>${i.acc==="port"?"Port":"Approximate"}</small>`:`<b>Unclear</b> (${esc(near)})`;
@@ -1052,6 +1058,8 @@ const aboutHTML = `
 <p><b>Maritime and defence trade press.</b> Baird Maritime; Hellenic Shipping News; Covert Shores; Defence Blog; gCaptain; Marine Insight; MarineLink; Maritime Executive; Riviera; S&amp;P Global; SAFETY4SEA; Seatrade Maritime; Shippax; USNI News; World Ports; Xinde Marine News.</p>
 <p><b>Regional and specialist outlets.</b> Al-Monitor; Egypt Today; Euromaidan Press; FDD Long War Journal; Greek City Times; Israel Hayom; Khaleej Times; UA News.</p>
 <p><b>Compiled lists and databases.</b> BlackSeaNews (2026) <i>Database of Russian attacks on Black Sea ports</i>, 2025 edition. Wikipedia: <i>Houthi attacks on commercial vessels</i>; <i>List of ships attacked during the 2026 Iran war</i>; <i>Ukrainian attacks on the Russian shadow fleet</i>; <i>Arctic Metagaz</i>; <i>MT Orinda fire</i>; <i>July 2021 Gulf of Oman incident</i>; <i>MV Chem Pluto</i>; <i>2026 Strait of Hormuz crisis</i>.</p>
+<h4>Change log</h4>
+<ul>${CHANGELOG.map(c=>`<li><b>${esc(fmtDate(c.d))}.</b> ${esc(c.t)}</li>`).join("")}</ul>
 <h4>Credits</h4>
 <p>Coastlines: Natural Earth via the world-atlas package (public domain).</p>`;
 
