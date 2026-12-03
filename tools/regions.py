@@ -1,13 +1,9 @@
 """Region definitions and sea/strait assignment for MIST. Boundaries are simplified boxes/polygons.
 Usage: from regions import assign; primary, seas = assign(lat, lon)
-For ships without a position set seas by hand (see AGENT.md)."""
-import json
+For ships without a position set seas by hand (see AGENT.md).
+Needs shapely: pip install shapely"""
 from shapely.geometry import box,Polygon,Point
 from shapely.ops import unary_union
-P='/mnt/user-data/outputs/black_sea_drone_attacks_map.html'
-s=open(P).read()
-i=s.index('const DATA = ')+13
-D,e=json.JSONDecoder().raw_decode(s[i:])
 B=lambda S,W,N,E:box(W,S,E,N)   # shapely uses x=lon,y=lat
 def poly(*pts): return Polygon([(lo,la) for la,lo in pts])
 MED='Mediterranean Sea'
