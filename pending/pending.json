@@ -1,1 +1,464 @@
-{"note":"Proposed new incidents. To accept one, change \"approve\": false to true; to refuse it, set \"reject\": true. Then commit. Each item holds a full record in \"record\".","items":[]}
+{
+ "note": "Proposed new incidents. To accept one, change \"approve\": false to true; to refuse it, set \"reject\": true. Then commit. Each item holds a full record in \"record\".",
+ "items": [
+  {
+   "id": "gladiator-1126",
+   "found": "2026-12-03",
+   "summary": "Gladiator, 25–26 Nov, near Odesa, drone (type not stated); no casualties.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "gladiator-1126",
+    "name": "Gladiator",
+    "imo": "",
+    "date": "2026-11-26",
+    "time": "",
+    "area": "Near Odesa, outbound from Pivdennyi",
+    "lat": 46.1,
+    "lon": 31.0,
+    "acc": "region",
+    "flag": "Bahamas",
+    "vtype": "Bulk carrier (Supramax), ~50,000 t corn, bound for Turkey",
+    "outcome": "Hit by drones; superstructure and hull damaged; fire reportedly put out by the crew. No casualties.",
+    "weapon": "Drones (Russian); type not stated",
+    "dtype": "?",
+    "notes": "Position is a region placeholder. Overnight 25–26 November; Ukraine's Prime Minister confirmed the attacks without naming the ships; names come from trade press.",
+    "src": [
+     {
+      "l": "Marine Insight",
+      "u": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/"
+     },
+     {
+      "l": "Hellenic Shipping News",
+      "u": "https://www.hellenicshippingnews.com/russia-attacks-grain-ships-near-odesa-clouding-ukraine-corridor-recovery/"
+     }
+    ],
+    "dead": "None",
+    "injured": "None",
+    "abandoned": "No",
+    "sunk": "No",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Black Sea",
+    "seas": [
+     "Black Sea"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "virtuous-striker-1126",
+   "found": "2026-12-03",
+   "summary": "Virtuous Striker, 25–26 Nov, near Odesa, drone (type not stated); no casualties.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "virtuous-striker-1126",
+    "name": "Virtuous Striker",
+    "imo": "",
+    "date": "2026-11-26",
+    "time": "",
+    "area": "Near Odesa, outbound from Pivdennyi",
+    "lat": 46.05,
+    "lon": 31.05,
+    "acc": "region",
+    "flag": "Isle of Man",
+    "vtype": "Bulk carrier (Supramax), wheat, bound for Egypt",
+    "outcome": "Hit on deck by a drone; no significant damage. No casualties.",
+    "weapon": "Drone (Russian); type not stated",
+    "dtype": "?",
+    "notes": "Position is a region placeholder. Overnight 25–26 November; Ukraine's Prime Minister confirmed the attacks without naming the ships; names come from trade press.",
+    "src": [
+     {
+      "l": "Marine Insight",
+      "u": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/"
+     },
+     {
+      "l": "Hellenic Shipping News",
+      "u": "https://www.hellenicshippingnews.com/russia-attacks-grain-ships-near-odesa-clouding-ukraine-corridor-recovery/"
+     }
+    ],
+    "dead": "None",
+    "injured": "None",
+    "abandoned": "No",
+    "sunk": "No",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Black Sea",
+    "seas": [
+     "Black Sea"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "pacific-archer-1126",
+   "found": "2026-12-03",
+   "summary": "Pacific Archer, 26 Nov, Gulf of Oman, US precision-guided munitions (type not stated); crew unharmed.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "pacific-archer-1126",
+    "name": "Pacific Archer",
+    "imo": "",
+    "date": "2026-11-26",
+    "time": "",
+    "area": "Gulf of Oman, ~33 nm NE of Sohar",
+    "lat": 24.75,
+    "lon": 57.15,
+    "acc": "approx",
+    "flag": "Palau",
+    "vtype": "Bulk carrier",
+    "outcome": "Propulsion disabled by a US military aircraft enforcing the blockade (CENTCOM); crew unharmed.",
+    "weapon": "Precision-guided munitions (US aircraft, per CENTCOM)",
+    "dtype": "Unknown",
+    "notes": "Munition type not stated. Position approximate; the distance from Sohar comes from one source.",
+    "src": [
+     {
+      "l": "Kyiv Post",
+      "u": "https://www.kyivpost.com/post/91489"
+     },
+     {
+      "l": "LB.ua",
+      "u": "https://en.lb.ua/news/2026/11/28/51868_us_disables_palau-flagged_cargo.html"
+     },
+     {
+      "l": "Palaemon Maritime weekly report",
+      "u": "https://palaemonmaritime.com/post/maritime-security-report-23rd-29th-november-2026"
+     }
+    ],
+    "dead": "None",
+    "injured": "None",
+    "abandoned": "?",
+    "sunk": "No",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "leader-1127",
+   "found": "2026-12-03",
+   "summary": "Leader, 27 Nov, off Khasab (Hormuz), drone or unknown projectile; no injuries. CHECK DATE: some reports suggest 1 Dec.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "leader-1127",
+    "name": "Leader",
+    "imo": "",
+    "date": "2026-11-27",
+    "time": "",
+    "area": "~6 nm N of Khasab, Oman, outbound",
+    "lat": 26.3,
+    "lon": 56.25,
+    "acc": "approx",
+    "flag": "Liberia",
+    "vtype": "Tanker (Dynacom-managed)",
+    "outcome": "Struck while outbound; small fire that went out on its own. No injuries reported.",
+    "weapon": "Reported as aerial or suspected drone; UKMTO wording reported as unknown projectile",
+    "dtype": "Unknown",
+    "notes": "Sources differ on the weapon. India's shipping minister reported a drone attack on a tanker Leader on 1 December; that report was read as the same incident, which is not confirmed. Position approximate.",
+    "src": [
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports"
+     },
+     {
+      "l": "SAFETY4SEA",
+      "u": "https://safety4sea.com/tankers-and-tug-targeted-in-latest-strait-of-hormuz-attacks/"
+     },
+     {
+      "l": "ENGINE",
+      "u": "https://www.engine.online/news/middle-east-war-more-commercial-vessels-get-hit-by-missiles-84d2"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "No",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "dorra-1128",
+   "found": "2026-12-03",
+   "summary": "Dorra, 28 Nov, NE of Limah (Hormuz), unknown projectile; no casualties.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "dorra-1128",
+    "name": "Dorra",
+    "imo": "9386964",
+    "date": "2026-11-28",
+    "time": "21:00 UTC",
+    "area": "~13 nm NE of Limah, Oman, outbound",
+    "lat": 26.09,
+    "lon": 56.62,
+    "acc": "approx",
+    "flag": "Saudi Arabia",
+    "vtype": "Crude oil tanker (VLCC, Bahri)",
+    "outcome": "Hit on the port side; no casualties or pollution reported.",
+    "weapon": "Unknown projectile (UKMTO); believed by some to be a UAV",
+    "dtype": "Unknown",
+    "notes": "Position approximate. About 21:00 UTC.",
+    "src": [
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports"
+     },
+     {
+      "l": "House of Saud (summary of UKMTO warning 226-26)",
+      "u": "https://houseofsaud.com/dorra-tug-struck-hormuz/"
+     },
+     {
+      "l": "Palaemon Maritime weekly report",
+      "u": "https://palaemonmaritime.com/post/maritime-security-report-23rd-29th-november-2026"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "No",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "tug-dibba-1128",
+   "found": "2026-12-03",
+   "summary": "Unnamed tug, 28 Nov, NE of Dibba, unknown projectile; no casualties.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "tug-dibba-1128",
+    "name": "Unnamed tug",
+    "imo": "",
+    "date": "2026-11-28",
+    "time": "23:00 UTC",
+    "area": "~10 nm NE of Dibba, UAE",
+    "lat": 25.74,
+    "lon": 56.4,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "Tug",
+    "outcome": "Hit on the port side; no casualties or pollution reported.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "Name and flag not reported. Position approximate.",
+    "src": [
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports"
+     },
+     {
+      "l": "ENGINE",
+      "u": "https://www.engine.online/news/middle-east-war-more-commercial-vessels-get-hit-by-missiles-84d2"
+     },
+     {
+      "l": "Palaemon Maritime weekly report",
+      "u": "https://palaemonmaritime.com/post/maritime-security-report-23rd-29th-november-2026"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "No",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "glasgow-1202",
+   "found": "2026-12-03",
+   "summary": "Glasgow, 2 Dec, Strait of Hormuz, unknown projectile; crew safe.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "glasgow-1202",
+    "name": "Glasgow",
+    "imo": "",
+    "date": "2026-12-02",
+    "time": "",
+    "area": "Strait of Hormuz, outbound",
+    "lat": null,
+    "lon": null,
+    "acc": "unlocated",
+    "flag": "Liberia",
+    "vtype": "LNG carrier",
+    "outcome": "Struck while leaving the Strait of Hormuz; crew safe; damage not yet known.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "UKMTO warning 229-26 as reported; the ship was named by India’s shipping minister. No position reported.",
+    "src": [
+     {
+      "l": "gCaptain",
+      "u": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/"
+     },
+     {
+      "l": "GSM Global News",
+      "u": "https://gsmglobalnews.com/article/d20261202-hormuzglasgow1.html"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "No",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Strait of Hormuz",
+    "seas": [
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "sparta-ii-1121",
+   "found": "2026-12-03",
+   "summary": "Sparta II, 21 Nov, Gulf of Finland, drones (type not stated). Older gap; military-linked, your call.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "sparta-ii-1121",
+    "name": "Sparta II",
+    "imo": "9160994",
+    "date": "2026-11-21",
+    "time": "",
+    "area": "Gulf of Finland, ~50 km W of Gogland",
+    "lat": 60.06,
+    "lon": 26.08,
+    "acc": "approx",
+    "flag": "Russia",
+    "vtype": "Ro-Ro cargo ship (sanctioned; linked to Oboronlogistika)",
+    "outcome": "Hit by drones; caught fire and drifted into Finnish waters; later towed by Russian vessels.",
+    "weapon": "Drones; type not stated",
+    "dtype": "?",
+    "notes": "Older than this run’s search window. Military-linked: check it is a merchant ship under the selection rules. Reports differ on casualties and evacuation (gCaptain: none, not abandoned; Euronews: all 16 evacuated, one minor injury). Position approximate.",
+    "src": [
+     {
+      "l": "gCaptain",
+      "u": "https://gcaptain.com/russian-military-linked-cargo-ship-burns-after-suspected-drone-strike-in-gulf-of-finland/"
+     },
+     {
+      "l": "Euronews",
+      "u": "https://www.euronews.com/2026/11/22/finland-confirms-russia-is-towing-drone-hit-cargo-ship-after-baltic-sea-attack"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "No",
+    "towed": "Yes",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 1
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Baltic Sea",
+    "seas": [
+     "Baltic Sea"
+    ],
+    "mt": [],
+    "media": []
+   }
+  }
+ ]
+}
