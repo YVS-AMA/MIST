@@ -1,4 +1,56 @@
 {
  "note": "Proposed new incidents. To accept one, change \"approve\": false to true; to refuse it, set \"reject\": true. Then commit. Each item holds a full record in \"record\".",
- "items": []
+ "items": [
+  {
+   "id": "dry-cargo-odesa-1129",
+   "found": "2026-12-04",
+   "summary": "Unnamed dry cargo vessel, 29 Nov, Ukrainian corridor southwest of Odesa, UAV; no casualties reported (Ambrey via Seatrade).",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "dry-cargo-odesa-1129",
+    "name": "Unnamed dry cargo vessel",
+    "imo": "",
+    "date": "2026-11-29",
+    "time": "",
+    "area": "Ukrainian maritime corridor, southwest of Odesa",
+    "lat": 46.0,
+    "lon": 30.8,
+    "acc": "region",
+    "flag": "?",
+    "vtype": "Dry cargo vessel",
+    "outcome": "Struck by Russian UAVs (Ambrey); no casualties or pollution reported; damage not disclosed.",
+    "weapon": "UAV",
+    "dtype": "UAV",
+    "notes": "Ambrey report as carried by Seatrade Maritime (one source). Name and flag not reported. Russia’s claim that the ship carried military cargo is not independently verified. Position is a region estimate.",
+    "src": [
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Black Sea",
+    "seas": [
+     "Black Sea"
+    ],
+    "mt": [],
+    "media": []
+   }
+  }
+ ]
 }
