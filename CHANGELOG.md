@@ -18,3 +18,4 @@
 - 2026-12-08. Added: Unnamed Panama-flagged tanker, 4 December 2026.
 - 2026-12-08. Added: Desh Viraat, 5 December 2026.
 - 2026-12-08. Added: Unnamed tanker, 6 December 2026.
+- 2026-12-08. Weapon review of Unknown and ? entries: Missile for Al-Jasrah, Morning Tide, Star Nasia, Aqua 1, HMM Namu and Jalveer; UAV for Genco Picardy, Captain Karam, Emmakris III and Kiku; USV for MKD Vyom; MSC Orion, Elbus, Wael K and Ladonna set to ? (sources say only drone). Sources added.
