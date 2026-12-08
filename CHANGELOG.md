@@ -11,3 +11,10 @@
 - 2026-12-03. Added: Unnamed tug, 28 November 2026.
 - 2026-12-03. Added: Glasgow, 2 December 2026.
 - 2026-12-03. Added: Sparta II, 21 November 2026.
+- 2026-12-08. Added: Unnamed dry cargo vessel, 29 November 2026.
+- 2026-12-08. Added: Unnamed vessel, Azov roadstead (1 of 2), 2 December 2026.
+- 2026-12-08. Added: Unnamed vessel, Azov roadstead (2 of 2), 2 December 2026.
+- 2026-12-08. Added: Unnamed tanker, 4 December 2026.
+- 2026-12-08. Added: Unnamed Panama-flagged tanker, 4 December 2026.
+- 2026-12-08. Added: Desh Viraat, 5 December 2026.
+- 2026-12-08. Added: Unnamed tanker, 6 December 2026.

@@ -466,6 +466,404 @@
     "media": []
    },
    "added": "2026-12-03"
+  },
+  {
+   "id": "dry-cargo-odesa-1129",
+   "found": "2026-12-04",
+   "summary": "Unnamed dry cargo vessel, 29 Nov, Ukrainian corridor southwest of Odesa, UAV; no casualties reported (Ambrey via Seatrade).",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "dry-cargo-odesa-1129",
+    "name": "Unnamed dry cargo vessel",
+    "imo": "",
+    "date": "2026-11-29",
+    "time": "",
+    "area": "Ukrainian maritime corridor, southwest of Odesa",
+    "lat": 46.0,
+    "lon": 30.8,
+    "acc": "region",
+    "flag": "?",
+    "vtype": "Dry cargo vessel",
+    "outcome": "Struck by Russian UAVs (Ambrey); no casualties or pollution reported; damage not disclosed.",
+    "weapon": "UAV",
+    "dtype": "UAV",
+    "notes": "Ambrey report as carried by Seatrade Maritime (one source). Name and flag not reported. Russia’s claim that the ship carried military cargo is not independently verified. Position is a region estimate.",
+    "src": [
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Black Sea",
+    "seas": [
+     "Black Sea"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "azov-vessel-1-1202",
+   "found": "2026-12-05",
+   "summary": "Unnamed commercial vessel (first of two), 2 Dec, Azov port roadstead, drone (type not stated); no casualties. Russian governor's account only.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "azov-vessel-1-1202",
+    "name": "Unnamed vessel, Azov roadstead (1 of 2)",
+    "imo": "",
+    "date": "2026-12-02",
+    "time": "overnight",
+    "area": "Roadstead of the port of Azov, Rostov Region, Russia",
+    "lat": 47.12,
+    "lon": 39.42,
+    "acc": "port",
+    "flag": "?",
+    "vtype": "Commercial vessel (type not reported)",
+    "outcome": "Damaged at anchor; extent not reported. No casualties or fuel spill (regional governor).",
+    "weapon": "Drone (reported as falling drone or debris)",
+    "dtype": "?",
+    "notes": "Overnight 1–2 December. Rests on the Rostov governor's statement; names and flags not reported. Some accounts say falling drone debris caused the damage. Ukraine did not comment.",
+    "src": [
+     {
+      "l": "Militarnyi",
+      "u": "https://militarnyi.com/en/news/drones-strike-two-vessels-at-russia-s-port-of-azov/"
+     },
+     {
+      "l": "Censor.net",
+      "u": "https://censor.net/en/news/4036611/drones-attacked-rostov-region-two-ships-damaged-in-port-of-azov"
+     },
+     {
+      "l": "TASS",
+      "u": "https://tass.com/politics/2228019"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Sea of Azov",
+    "seas": [
+     "Sea of Azov"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "azov-vessel-2-1202",
+   "found": "2026-12-05",
+   "summary": "Unnamed commercial vessel (second of two), 2 Dec, Azov port roadstead, drone (type not stated); no casualties. Russian governor's account only.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "azov-vessel-2-1202",
+    "name": "Unnamed vessel, Azov roadstead (2 of 2)",
+    "imo": "",
+    "date": "2026-12-02",
+    "time": "overnight",
+    "area": "Roadstead of the port of Azov, Rostov Region, Russia",
+    "lat": 47.12,
+    "lon": 39.42,
+    "acc": "port",
+    "flag": "?",
+    "vtype": "Commercial vessel (type not reported)",
+    "outcome": "Damaged at anchor; extent not reported. No casualties or fuel spill (regional governor).",
+    "weapon": "Drone (reported as falling drone or debris)",
+    "dtype": "?",
+    "notes": "Overnight 1–2 December. Rests on the Rostov governor's statement; names and flags not reported. Some accounts say falling drone debris caused the damage. Ukraine did not comment.",
+    "src": [
+     {
+      "l": "Militarnyi",
+      "u": "https://militarnyi.com/en/news/drones-strike-two-vessels-at-russia-s-port-of-azov/"
+     },
+     {
+      "l": "Censor.net",
+      "u": "https://censor.net/en/news/4036611/drones-attacked-rostov-region-two-ships-damaged-in-port-of-azov"
+     },
+     {
+      "l": "TASS",
+      "u": "https://tass.com/politics/2228019"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Sea of Azov",
+    "seas": [
+     "Sea of Azov"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "tanker-dibba-1204",
+   "found": "2026-12-05",
+   "summary": "Unnamed tanker, 4 Dec 20:06 UTC, 15 nm E of Dibba, unknown projectile; crew status not reported.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "tanker-dibba-1204",
+    "name": "Unnamed tanker",
+    "imo": "",
+    "date": "2026-12-04",
+    "time": "20:06 UTC",
+    "area": "15 nm east of Dibba, UAE (at anchor)",
+    "lat": 25.62,
+    "lon": 56.55,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Struck at anchor; condition of ship and crew not reported. No environmental impact reported.",
+    "weapon": "Unknown projectile",
+    "dtype": "Unknown",
+    "notes": "UKMTO time-late report (232-26 as reported). Time is the UKMTO time carried by APA; it is 5 December local time, and some outlets date the incident 5 December. Position approximate.",
+    "src": [
+     {
+      "l": "APA",
+      "u": "https://en.apa.az/america/uk-maritime-agency-says-tanker-struck-by-projectile-while-at-anchor-in-uae-540442"
+     },
+     {
+      "l": "Arab News",
+      "u": "https://www.arabnews.com/middle-east/three-tankers-attacked-off-uae-maritime-agencies-3015317"
+     }
+    ],
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "tanker-fujairah-1204",
+   "found": "2026-12-05",
+   "summary": "Unnamed Panama-flagged tanker, 4 Dec, ~9 nm E of Fujairah, unknown projectile; crew injured (3 per Vanguard).",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "tanker-fujairah-1204",
+    "name": "Unnamed Panama-flagged tanker",
+    "imo": "",
+    "date": "2026-12-04",
+    "time": "about 11:00 UTC",
+    "area": "About 9 nm east of Fujairah, UAE (at anchor)",
+    "lat": 25.17,
+    "lon": 56.53,
+    "acc": "approx",
+    "flag": "Panama",
+    "vtype": "Tanker",
+    "outcome": "Hit at anchor; engine-room fire. Crew members injured; three evacuated according to Vanguard.",
+    "weapon": "Unknown projectile",
+    "dtype": "Unknown",
+    "notes": "UKMTO warning 230-26 as reported. UKMTO reported injured crew without a number; the figure of three comes from Vanguard. A later UKMTO alert (reported 5 December) of a tanker attacked 10 nm east of Fujairah with three crew taken to hospital is read as the same incident; this is not confirmed. Name not reported. Position approximate.",
+    "src": [
+     {
+      "l": "Marine Insight",
+      "u": "https://www.marineinsight.com/tanker-struck-projectile-off-fujairah-uae/"
+     },
+     {
+      "l": "Arab News",
+      "u": "https://www.arabnews.com/middle-east/three-tankers-attacked-off-uae-maritime-agencies-3015317"
+     },
+     {
+      "l": "The Siasat Daily",
+      "u": "https://www.siasat.com/indian-tanker-targeted-off-uaes-fujairah-all-33-crew-safe-3593841/"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "Several (UKMTO); 3 (Vanguard)",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 1,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "3",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "desh-viraat-1205",
+   "found": "2026-12-05",
+   "summary": "Desh Viraat (India), 5 Dec, ~18 nm E of Fujairah, unknown projectile; fire out, all 33 crew safe.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "desh-viraat-1205",
+    "name": "Desh Viraat",
+    "imo": "",
+    "date": "2026-12-05",
+    "time": "",
+    "area": "Fujairah anchorage, about 18 nm east of Fujairah, UAE",
+    "lat": 25.17,
+    "lon": 56.69,
+    "acc": "approx",
+    "flag": "India",
+    "vtype": "Crude oil tanker",
+    "outcome": "Hit at anchor; fire put out. All 33 Indian crew safe; no environmental impact reported.",
+    "weapon": "Unknown projectile",
+    "dtype": "Unknown",
+    "notes": "Name and crew safety from India's shipping minister as reported; UKMTO warning 231-26. One report calls the ship Desh Vaibhav. Position approximate.",
+    "src": [
+     {
+      "l": "Arab News",
+      "u": "https://www.arabnews.com/middle-east/three-tankers-attacked-off-uae-maritime-agencies-3015317"
+     },
+     {
+      "l": "The Siasat Daily",
+      "u": "https://www.siasat.com/indian-tanker-targeted-off-uaes-fujairah-all-33-crew-safe-3593841/"
+     },
+     {
+      "l": "The Hans India",
+      "u": "https://www.thehansindia.com/news/cities/new-delhi/all-33-indian-seafarers-safe-after-projectile-attack-on-tanker-off-uae-sonowal-1148706"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "tanker-khor-fakkan-1206",
+   "found": "2026-12-06",
+   "summary": "Unnamed tanker, 6 Dec, at anchor ~13 nm E of Khor Fakkan, UAE, unknown projectile; all crew safe (UKMTO via Reuters).",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "tanker-khor-fakkan-1206",
+    "name": "Unnamed tanker",
+    "imo": "",
+    "date": "2026-12-06",
+    "time": "",
+    "area": "13 nm east of Khor Fakkan, UAE (at anchor)",
+    "lat": 25.34,
+    "lon": 56.6,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Struck at anchor; all crew safe and accounted for. No environmental impact reported.",
+    "weapon": "Unknown projectile",
+    "dtype": "Unknown",
+    "notes": "UKMTO report of 6 December (via Reuters); vessel not named. Not the same report as the Dibba tanker of 4 December (different position and warning). Position approximate. Incident time not stated.",
+    "src": [
+     {
+      "l": "Arab News",
+      "u": "https://www.arabnews.com/middle-east/unknown-projectile-strikes-tanker-off-khor-fakkan-uae-3015451"
+     },
+     {
+      "l": "Middle East Eye",
+      "u": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-uaes-khor-fakkan-ukmto"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": []
+   }
   }
  ]
 }
