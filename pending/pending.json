@@ -5,7 +5,7 @@
    "id": "dry-cargo-odesa-1129",
    "found": "2026-12-04",
    "summary": "Unnamed dry cargo vessel, 29 Nov, Ukrainian corridor southwest of Odesa, UAV; no casualties reported (Ambrey via Seatrade).",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "dry-cargo-odesa-1129",
@@ -56,7 +56,7 @@
    "id": "tanker-fujairah-1204",
    "found": "2026-12-05",
    "summary": "Unnamed Panama-flagged tanker, 4 Dec, ~9 nm E of Fujairah, unknown projectile; crew injured (3 per Vanguard).",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "tanker-fujairah-1204",
@@ -115,7 +115,7 @@
    "id": "tanker-dibba-1204",
    "found": "2026-12-05",
    "summary": "Unnamed tanker, 4 Dec 20:06 UTC, 15 nm E of Dibba, unknown projectile; crew status not reported.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "tanker-dibba-1204",
@@ -171,7 +171,7 @@
    "id": "desh-viraat-1205",
    "found": "2026-12-05",
    "summary": "Desh Viraat (India), 5 Dec, ~18 nm E of Fujairah, unknown projectile; fire out, all 33 crew safe.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "desh-viraat-1205",
@@ -230,7 +230,7 @@
    "id": "azov-vessel-1-1202",
    "found": "2026-12-05",
    "summary": "Unnamed commercial vessel (first of two), 2 Dec, Azov port roadstead, drone (type not stated); no casualties. Russian governor's account only.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "azov-vessel-1-1202",
@@ -289,7 +289,7 @@
    "id": "azov-vessel-2-1202",
    "found": "2026-12-05",
    "summary": "Unnamed commercial vessel (second of two), 2 Dec, Azov port roadstead, drone (type not stated); no casualties. Russian governor's account only.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "azov-vessel-2-1202",
@@ -348,7 +348,7 @@
    "id": "tanker-khor-fakkan-1206",
    "found": "2026-12-06",
    "summary": "Unnamed tanker, 6 Dec, at anchor ~13 nm E of Khor Fakkan, UAE, unknown projectile; all crew safe (UKMTO via Reuters).",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "tanker-khor-fakkan-1206",
