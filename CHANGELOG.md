@@ -11,3 +11,4 @@
 - 2026-12-03. Added: Unnamed tug, 28 November 2026.
 - 2026-12-03. Added: Glasgow, 2 December 2026.
 - 2026-12-03. Added: Sparta II, 21 November 2026.
+- 2026-12-08. Weapon review of Unknown and ? entries: Missile for Al-Jasrah, Morning Tide, Star Nasia, Aqua 1, HMM Namu and Jalveer; UAV for Genco Picardy, Captain Karam, Emmakris III and Kiku; USV for MKD Vyom; MSC Orion, Elbus, Wael K and Ladonna set to ? (sources say only drone). Sources added.
