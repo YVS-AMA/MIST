@@ -864,6 +864,311 @@
     "mt": [],
     "media": []
    }
+  },
+  {
+   "id": "umm-slal-1207",
+   "found": "2026-12-08",
+   "summary": "Umm Slal (LNG carrier), 7 Dec, 9 nm NE of Khasab, unknown projectile; fire, no injuries.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "umm-slal-1207",
+    "name": "Umm Slal",
+    "imo": "",
+    "date": "2026-12-07",
+    "time": "16:32 UTC",
+    "area": "About 9 nm northeast of Khasab, Oman, outbound",
+    "lat": 26.29,
+    "lon": 56.37,
+    "acc": "approx",
+    "flag": "Marshall Islands",
+    "vtype": "LNG carrier (Nakilat)",
+    "outcome": "Struck while outbound; fire on board, not contained at the time of the UKMTO update. Crew safe.",
+    "weapon": "Unidentified projectile (UKMTO); \"unidentified object\" (Nakilat)",
+    "dtype": "Unknown",
+    "notes": "Name confirmed by the owner, Nakilat; Qatar blames Iran. UKMTO did not name the ship. Flag from Vanguard Tech as reported (single source). Position approximate.",
+    "src": [
+     {
+      "l": "The Peninsula (Nakilat statement)",
+      "u": "https://thepeninsulaqatar.com/article/08/12/2026/nakilat-confirms-attack-on-umm-slal-vessel-in-arabian-gulf"
+     },
+     {
+      "l": "Maritime Executive",
+      "u": "https://maritime-executive.com/article/lng-carrier-burns-in-strait-of-hormuz"
+     },
+     {
+      "l": "Marine Insight",
+      "u": "https://www.marineinsight.com/lng-tanker-fire-strait-hormuz-projectile/"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "tonga-prosperity-1207",
+   "found": "2026-12-08",
+   "summary": "Tonga Prosperity (VLCC), 7 Dec, Strait of Hormuz, unknown projectile (possibly a drone); no damage.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "tonga-prosperity-1207",
+    "name": "Tonga Prosperity",
+    "imo": "",
+    "date": "2026-12-07",
+    "time": "09:15 UTC",
+    "area": "Strait of Hormuz, in transit",
+    "lat": null,
+    "lon": null,
+    "acc": "unlocated",
+    "flag": "Cyprus",
+    "vtype": "Crude oil tanker (VLCC, Sinokor)",
+    "outcome": "Struck in transit; no damage reported; continued its voyage. Crew safe.",
+    "weapon": "Unknown projectile (UKMTO); possibly a drone according to maritime security reporting",
+    "dtype": "Unknown",
+    "notes": "Ship named by Vanguard Tech; UKMTO did not name it. No position reported.",
+    "src": [
+     {
+      "l": "Marine Insight",
+      "u": "https://www.marineinsight.com/lng-tanker-fire-strait-hormuz-projectile/"
+     },
+     {
+      "l": "SAFETY4SEA",
+      "u": "https://safety4sea.com/lng-tanker-catches-fire-following-attack-in-strait-of-hormuz/"
+     },
+     {
+      "l": "Riviera",
+      "u": "https://www.rivieramm.com/news-content-hub/lng-carrier-burning-as-barrage-of-vessel-attacks-around-strait-of-hormuz-cause-at-least-one-death-90807"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "No",
+    "sunk": "No",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Strait of Hormuz",
+    "seas": [
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "fogas-1206",
+   "found": "2026-12-08",
+   "summary": "Fogas (tanker, Angola), 6 Dec, Gulf of Oman, US precision munitions from an aircraft; disabled, no injuries.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "fogas-1206",
+    "name": "Fogas",
+    "imo": "",
+    "date": "2026-12-06",
+    "time": "",
+    "area": "Gulf of Oman",
+    "lat": null,
+    "lon": null,
+    "acc": "unlocated",
+    "flag": "Angola",
+    "vtype": "Oil tanker (formerly Elke)",
+    "outcome": "Disabled by a US military aircraft enforcing the blockade (CENTCOM); no crew injuries reported.",
+    "weapon": "Precision munitions (US aircraft, per CENTCOM)",
+    "dtype": "Unknown",
+    "notes": "CENTCOM says the tanker had left an Iranian port and ignored repeated directions. No position reported.",
+    "src": [
+     {
+      "l": "Arab News (CENTCOM statement)",
+      "u": "https://www.arabnews.com/middle-east/commercial-tanker-in-gulf-of-oman-disabled-by-us-military-3015481"
+     },
+     {
+      "l": "The Hill",
+      "u": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/"
+     },
+     {
+      "l": "Riviera",
+      "u": "https://www.rivieramm.com/news-content-hub/lng-carrier-burning-as-barrage-of-vessel-attacks-around-strait-of-hormuz-cause-at-least-one-death-90807"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": []
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "lider-ilyas-1206",
+   "found": "2026-12-08",
+   "summary": "Lider Ilyas (ro-ro, Cameroon flag), 6 Dec, 70 nm off Tuapse, three drones (UAV); all 15 crew evacuated.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "lider-ilyas-1206",
+    "name": "Lider Ilyas",
+    "imo": "7908445",
+    "date": "2026-12-06",
+    "time": "",
+    "area": "About 70 nm off Tuapse, Russia",
+    "lat": 43.4,
+    "lon": 37.9,
+    "acc": "approx",
+    "flag": "Cameroon",
+    "vtype": "Ro-ro cargo ship (Turkish-owned), from Turkey to Russia",
+    "outcome": "Hit by three drones; bridge and funnel damaged. All 15 crew evacuated unharmed to the Mira.",
+    "weapon": "Three drones; aerial according to Turkish maritime press",
+    "dtype": "UAV",
+    "notes": "Weapon type rests on Turkish reports using the term for aerial drone (İHA); Maritime Executive says only \"drones\". No official confirmation. Position: distance reported, bearing not; placed southwest of Tuapse. Later state of the ship unknown.",
+    "src": [
+     {
+      "l": "Maritime Executive",
+      "u": "https://maritime-executive.com/article/turkish-ro-ro-hit-by-three-drones-off-the-coast-of-tuapse"
+     },
+     {
+      "l": "DenizHaber",
+      "u": "https://www.denizhaber.com/lider-ilyasa-tuapse-aciklarinda-iha-saldirisi/128086"
+     },
+     {
+      "l": "USM",
+      "u": "https://en.usm.media/a-turkish-ship-transporting-agricultural-products-to-russia-was-attacked-in-the-black-sea/"
+     }
+    ],
+    "dead": "None",
+    "injured": "None",
+    "abandoned": "Yes. All 15 evacuated",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 1,
+     "tow": 0
+    },
+    "dcount": "0/15",
+    "icount": "0/15",
+    "acount": "15/15",
+    "sea": "Black Sea",
+    "seas": [
+     "Black Sea"
+    ],
+    "mt": [],
+    "media": []
+   },
+   "added": "2026-12-09"
+  },
+  {
+   "id": "nave-andromeda-1205",
+   "found": "2026-12-08",
+   "summary": "Nave Andromeda (tanker, Liberia), 5 Dec, 10 nm E of Fujairah, unknown projectile; 1 killed, 2 injured.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "nave-andromeda-1205",
+    "name": "Nave Andromeda",
+    "imo": "",
+    "date": "2026-12-05",
+    "time": "about 06:30 local",
+    "area": "About 10 nm east of Fujairah, UAE (at anchor)",
+    "lat": 25.17,
+    "lon": 56.55,
+    "acc": "approx",
+    "flag": "Liberia",
+    "vtype": "Products tanker (LR1, Navios)",
+    "outcome": "Hit at anchor, forward section damaged. One Filipino seafarer killed; a Romanian officer and another Filipino seafarer injured.",
+    "weapon": "Unknown projectile (some Romanian reports say drone)",
+    "dtype": "Unknown",
+    "notes": "The death is reported by TradeWinds and a Romanian seafarers' union as relayed; JMIC had not confirmed it. Romania's Foreign Ministry confirmed the injured Romanian. One UKMTO-based summary says all crew were safe, which conflicts. Riviera counts three evacuated to hospital. If approved, the note on the 4 December Fujairah tanker (which read this alert as the same incident) should be revised.",
+    "src": [
+     {
+      "l": "Cyprus Mail",
+      "u": "https://cyprus-mail.com/2026/12/08/deadly-tanker-attack-raises-fresh-alarm-for-shipping-as-gulf-incidents-reach-154"
+     },
+     {
+      "l": "SAFETY4SEA",
+      "u": "https://safety4sea.com/seafarer-reportedly-killed-amid-renewed-tanker-attacks-in-gulf-of-oman/"
+     },
+     {
+      "l": "Radio Constanța",
+      "u": "https://www.radioconstanta.ro/2026/12/06/un-marinar-roman-a-fost-ranit-dupa-ce-petrolierul-andromeda-a-fost-lovit-de-un-proiectil-in-emiratele-arabe-unite/"
+     },
+     {
+      "l": "Riviera",
+      "u": "https://www.rivieramm.com/news-content-hub/lng-carrier-burning-as-barrage-of-vessel-attacks-around-strait-of-hormuz-cause-at-least-one-death-90807"
+     }
+    ],
+    "dead": "1 killed (not officially confirmed)",
+    "injured": "2 injured",
+    "abandoned": "No",
+    "sunk": "No",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 1,
+     "inj": 1,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "1/?",
+    "icount": "2/?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": []
+   },
+   "added": "2026-12-09"
   }
  ]
 }
