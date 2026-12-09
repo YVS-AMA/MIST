@@ -26,3 +26,4 @@
 - 2026-12-09. Added: Lider Ilyas, 6 December 2026.
 - 2026-12-09. Added: Nave Andromeda, 5 December 2026.
 - 2026-12-09. Unnamed Panama-flagged tanker, 4 December 2026: note revised; the 5 December Fujairah alert is now listed separately as Nave Andromeda.
+- 2026-12-09. Added: Ascalon, 22 November 2026.
