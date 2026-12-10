@@ -1,4 +1,64 @@
 {
  "note": "Proposed new incidents. To accept one, change \"approve\": false to true; to refuse it, set \"reject\": true. Then commit. Each item holds a full record in \"record\".",
- "items": []
+ "items": [
+  {
+   "id": "agora-1207",
+   "found": "2026-12-10",
+   "summary": "Agora, 7 Dec, about 50 nm south of Novorossiysk, aerial drone; no injuries reported.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "agora-1207",
+    "name": "Agora",
+    "imo": "9128154",
+    "date": "2026-12-07",
+    "time": "",
+    "area": "About 50 nm south of Novorossiysk, Russia",
+    "lat": 43.89,
+    "lon": 37.77,
+    "acc": "approx",
+    "flag": "Guinea-Bissau",
+    "vtype": "Bulk carrier (Handysize, Greek-operated), bound for a Russian port",
+    "outcome": "Hit by a drone; damage not reported. Reported afterwards heading towards Turkey’s Black Sea coast.",
+    "weapon": "One aerial drone (Windward)",
+    "dtype": "UAV",
+    "notes": "Position, flag and aerial drone come from Windward only. Maritime.bg, as relayed by Maritime Executive and Rossiyskaya Gazeta, says the ship was probably hit by a drone. No official confirmation; Ukraine has not claimed the attack. Bearing is reported as south; position approximate.",
+    "src": [
+     {
+      "l": "Windward",
+      "u": "https://windward.ai/blog/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/"
+     },
+     {
+      "l": "Maritime Executive",
+      "u": "https://maritime-executive.com/article/zelensky-nato-won-t-take-action-on-black-sea-shipping-attacks"
+     },
+     {
+      "l": "Rossiyskaya Gazeta (citing Maritime.bg)",
+      "u": "https://rg.ru/2026/12/08/maritimebg-bespilotnik-atakoval-ocherednoe-sudno-v-chernom-more.html"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "No",
+    "sunk": "No",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Black Sea",
+    "seas": [
+     "Black Sea"
+    ],
+    "mt": [],
+    "media": []
+   }
+  }
+ ]
 }

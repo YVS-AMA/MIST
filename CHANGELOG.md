@@ -27,3 +27,5 @@
 - 2026-12-09. Added: Nave Andromeda, 5 December 2026.
 - 2026-12-09. Unnamed Panama-flagged tanker, 4 December 2026: note revised; the 5 December Fujairah alert is now listed separately as Nave Andromeda.
 - 2026-12-09. Added: Ascalon, 22 November 2026.
+- 2026-12-10. Nave Andromeda (5 December 2026): death of one crew member confirmed by the operator, Navios, as reported; note updated.
+- 2026-12-10. Navig8 Messi (17 November 2026): flag added (Liberia).
