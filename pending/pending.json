@@ -63,12 +63,12 @@
   {
    "id": "tanker-khasab-1211",
    "found": "2026-12-12",
-   "summary": "Unnamed tanker, 11 Dec, about 15 nm NE of Khasab, Oman, unknown projectile (UKMTO); crew safe.",
+   "summary": "Captain Leon (Marshall Islands tanker), 11 Dec, about 15 nm NE of Khasab, Oman, unknown projectile (UKMTO 240-26); crew safe.",
    "approve": false,
    "reject": false,
    "record": {
     "id": "tanker-khasab-1211",
-    "name": "Unnamed tanker",
+    "name": "Captain Leon",
     "imo": "",
     "date": "2026-12-11",
     "time": "15:35 UTC",
@@ -76,12 +76,12 @@
     "lat": 26.36,
     "lon": 56.45,
     "acc": "approx",
-    "flag": "?",
-    "vtype": "Tanker (type not reported)",
+    "flag": "Marshall Islands",
+    "vtype": "Oil/chemical tanker",
     "outcome": "Hit on the port side while outbound; all crew safe; no environmental impact reported. Damage not reported.",
     "weapon": "Unknown projectile (UKMTO), direction unknown",
     "dtype": "Unknown",
-    "notes": "UKMTO did not name the ship. The report reached UKMTO with a delay; the time (15:35 GMT) comes from one relay of the notice and the date from Reuters and Middle East Eye (\"Friday\"). Position is approximate, from distance and bearing northeast of Khasab. Iran's navy separately claimed on 11 December that a tanker east of the Strait hit a mine; that claim is unverified and is not linked to this entry.",
+    "notes": "UKMTO did not name the ship; the name, flag and type come from The Week, citing India's shipping minister (19 Indian crew, all safe). Single source for the name. The report reached UKMTO with a delay; the time (15:35 GMT) comes from one relay of the notice and the date from Reuters and Middle East Eye (\"Friday\"). Position is approximate, from distance and bearing northeast of Khasab. Iran's navy separately claimed on 11 December that a tanker east of the Strait hit a mine; that claim is unverified and is not linked to this entry.",
     "src": [
      {
       "l": "Reuters via The Jerusalem Post",
@@ -94,6 +94,66 @@
      {
       "l": "APA (UKMTO)",
       "u": "https://en.apa.az/asia/another-tanker-hit-off-omans-coast-541768"
+     },
+     {
+      "l": "The Week (India's shipping minister, UKMTO 240-26)",
+      "u": "https://www.theweek.in/news/middle-east/2026/12/12/captain-leon-tanker-attack-strait-of-hormuz.html"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "tanker-limah-1214",
+   "found": "2026-12-14",
+   "summary": "Unnamed tanker, 14 Dec 00:05 UTC, about 11 nm NE of Limah, Oman (Strait of Hormuz), unknown projectile (UKMTO 241-26); fire on board, no casualties reported.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "tanker-limah-1214",
+    "name": "Unnamed tanker",
+    "imo": "",
+    "date": "2026-12-14",
+    "time": "00:05 UTC",
+    "area": "About 11 nm northeast of Limah, Oman (Musandam), outbound in the Strait of Hormuz",
+    "lat": 26.2,
+    "lon": 56.45,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "Tanker (type not reported)",
+    "outcome": "Hit on the starboard side; fire on board. No casualties reported at the time of the warning. Extent of damage and environmental impact unknown.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "UKMTO warning 241-26 (ATTACK) did not name the ship, flag or cargo; some social media posts name it, which is not verified. Time from UKMTO via Gulf Business (04:05 local, UTC+4). Position approximate, from distance and bearing northeast of Limah. Casualty status is as of the first warning only.",
+    "src": [
+     {
+      "l": "Gulf Business (UKMTO advisory)",
+      "u": "https://gulfbusiness.com/en/2026/oman/tanker-struck-off-oman-strait-of-hormuz-shipping-fears/"
+     },
+     {
+      "l": "Newscord, 8 outlets compared (Anadolu, Gulf News and others)",
+      "u": "https://newscord.org/article/unknown-projectile-hits-tanker-sets-it-ablaze-near-oman--Story_20261214_Tankerhitbyunknownpr1925e199"
      }
     ],
     "dead": "None reported",
