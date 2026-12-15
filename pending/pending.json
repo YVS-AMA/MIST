@@ -57,6 +57,238 @@
     "media": []
    },
    "hold": "User instruction 2026-12-15: approve only once the ship's name and IMO are known and verified (two independent sources or an official statement). As of 2026-12-15 UKMTO 241-26 and press do not name it. Daily review: re-check; if verified, update record and set approve true."
+  },
+  {
+   "id": "emirates-5-1213",
+   "found": "2026-12-15",
+   "summary": "MSV Emirates 5 (UAE dhow, livestock), 13 Dec, near Khasab, Oman (Strait of Hormuz); weapon Unknown (media say missile); 3 injured, 2 missing (UKMTO 243-26; India MEA). Dhow: please confirm it counts as merchant.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "emirates-5-1213",
+    "name": "Emirates 5 (MSV)",
+    "imo": "",
+    "date": "2026-12-13",
+    "time": "?",
+    "area": "Near Khasab, Oman (Musandam), Strait of Hormuz",
+    "lat": 26.18,
+    "lon": 56.25,
+    "acc": "approx",
+    "flag": "UAE (per media)",
+    "vtype": "Dhow / motor sailing vessel carrying livestock (Somalia to Sharjah)",
+    "outcome": "Set on fire; 6 of 11 Indian crew rescued, 3 injured, 2 missing. Extent of damage not officially reported; Indian media say the vessel was destroyed.",
+    "weapon": "Unknown (UKMTO: maritime security incident); Indian media report a missile",
+    "dtype": "Unknown",
+    "notes": "UKMTO warning 243-26 gives only 'maritime security incident' (3 crew injured, 2 missing) and an approximate position. The name, flag and cargo come from Indian media citing the Indian Embassy in Muscat and the Ministry of External Affairs; the missile claim appears only in media reports and the MEA did not specify the weapon, so the weapon stays Unknown. Whether a dhow counts as a merchant vessel for MIST is a judgement call (it carries commercial cargo). Casualty figures are from official Indian statements.",
+    "src": [
+     {
+      "l": "UKMTO warning 243-26 (via DefconAlerts)",
+      "u": "https://www.defconalerts.com/p/ukmto-reports-attacks-on-dhow-and"
+     },
+     {
+      "l": "Marine Insight (Indian MEA, The Hindu)",
+      "u": "https://www.marineinsight.com/msv-emirates-5-attack-oman/"
+     }
+    ],
+    "dead": "None confirmed; 2 missing",
+    "injured": "3 injured, 2 missing",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 1,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "3/?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "tanker-khasab-1214",
+   "found": "2026-12-15",
+   "summary": "Unnamed tanker, 14 Dec 17:07 UTC, Strait of Hormuz off Khasab, Oman; unknown projectile (UKMTO 244-26); no significant damage, crew safe.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "tanker-khasab-1214",
+    "name": "Unnamed tanker",
+    "imo": "",
+    "date": "2026-12-14",
+    "time": "17:07 UTC",
+    "area": "Strait of Hormuz, off Khasab, Oman (no distance or bearing published)",
+    "lat": 26.3,
+    "lon": 56.35,
+    "acc": "region",
+    "flag": "?",
+    "vtype": "Tanker (type not reported)",
+    "outcome": "Struck by a projectile; no significant damage reported; the tanker stayed under its own power and continued its voyage. All crew accounted for.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "UKMTO warning 244-26 (ATTACK) did not name the ship, flag or direction of travel. Position is a placeholder near Khasab. Iran's IRGC claimed mine strikes on other tankers from 13 December; CENTCOM called those claims false, and none is linked to this ship.",
+    "src": [
+     {
+      "l": "UKMTO warning 244-26 (via Fabio Ghioni)",
+      "u": "https://fabioghioni.substack.com/p/hormuz-ukmto-says-a-transiting-tanker"
+     },
+     {
+      "l": "Investinglive (UKMTO)",
+      "u": "https://investinglive.com/commodities/another-tanker-hit-in-the-strait-of-hormuz-but-this-one-keeps-sailing/"
+     },
+     {
+      "l": "Cyprus Mail (Reuters)",
+      "u": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "lng-tanker-khasab-1214",
+   "found": "2026-12-15",
+   "summary": "Unnamed LNG tanker, 14 Dec ~17:00 UTC, 11 nm W of Khasab, Oman; unknown projectile (UKMTO 245-26); engine-room fire, crew safe. Possibly Nakilat's Al Kharsaah (unconfirmed).",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "lng-tanker-khasab-1214",
+    "name": "Unnamed LNG tanker",
+    "imo": "",
+    "date": "2026-12-14",
+    "time": "17:00 UTC",
+    "area": "About 11 nm west of Khasab, Oman, outbound in the Strait of Hormuz",
+    "lat": 26.18,
+    "lon": 56.05,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "LNG tanker",
+    "outcome": "Struck by a projectile; fire in the engine room; all crew safe and accounted for. Extent of damage and environmental impact unknown.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "UKMTO warning 245-26 did not name the ship. Qatar's Nakilat said that its jointly owned LNG carrier Al Kharsaah was hit by an unidentified object on 14 December while transiting the Strait, with no injuries; no source confirms that this is the same ship, so the name is left out. Position from distance and bearing west of Khasab; the coordinates come from a relay of the notice.",
+    "src": [
+     {
+      "l": "UKMTO warning 245-26 (via DefconLevel)",
+      "u": "https://www.defconlevel.com/alert/2026-12-15-projectiles-strike-two-tankers-in-strait-of-hormuz-near-khasab"
+     },
+     {
+      "l": "Cyprus Mail (Reuters)",
+      "u": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
+     },
+     {
+      "l": "TAFS (UKMTO)",
+      "u": "https://tafs.uz/en/2026/12/15/lng-tanker-damaged-while-transiting-the-strait-of-hormuz-ukmto-reports-fire-in-the-engine-room"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "bulk-carrier-khasab-1214",
+   "found": "2026-12-15",
+   "summary": "Unnamed bulk carrier, 14 Dec, ~17 nm NE of Khasab, Oman; unknown projectile (UKMTO, delayed report); crew status unconfirmed.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "bulk-carrier-khasab-1214",
+    "name": "Unnamed bulk carrier",
+    "imo": "",
+    "date": "2026-12-14",
+    "time": "?",
+    "area": "About 17 nm northeast of Khasab, Oman, outbound in the Strait of Hormuz",
+    "lat": 26.38,
+    "lon": 56.47,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "Bulk carrier",
+    "outcome": "Struck by an unidentified projectile while outbound. Crew status and damage not reported; no environmental impact reported.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "Delayed UKMTO report published 15 December (warning 247-26 per Gulf News, marked verified); time not given. Casualty status unconfirmed. Position from distance and bearing northeast of Khasab. Single detailed account for the warning number.",
+    "src": [
+     {
+      "l": "Gulf News (UKMTO)",
+      "u": "https://gulfnews.com/world/mena/hormuz-shipping-rattled-as-carrier-struck-by-unidentified-projectile-off-oman-1.500784946"
+     },
+     {
+      "l": "OMM (UKMTO)",
+      "u": "https://operativmm.az/en/post/bulk-carrier-hit-by-unidentified-projectile-off-oman-ukmto-says/92325"
+     }
+    ],
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   }
   }
  ]
 }
