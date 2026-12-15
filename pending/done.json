@@ -1229,6 +1229,129 @@
     "media": []
    },
    "added": "2026-12-09"
+  },
+  {
+   "id": "agora-1207",
+   "found": "2026-12-10",
+   "summary": "Agora, 7 Dec, about 50 nm south of Novorossiysk, aerial drone; no injuries reported.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "agora-1207",
+    "name": "Agora",
+    "imo": "9128154",
+    "date": "2026-12-07",
+    "time": "",
+    "area": "About 50 nm south of Novorossiysk, Russia",
+    "lat": 43.89,
+    "lon": 37.77,
+    "acc": "approx",
+    "flag": "Guinea-Bissau",
+    "vtype": "Bulk carrier (Handysize, Greek-operated), bound for a Russian port",
+    "outcome": "Hit by a drone; damage not reported. Reported afterwards heading towards Turkey’s Black Sea coast.",
+    "weapon": "One aerial drone (Windward)",
+    "dtype": "UAV",
+    "notes": "Position, flag and aerial drone come from Windward only. Maritime.bg, as relayed by Maritime Executive and Rossiyskaya Gazeta, says the ship was probably hit by a drone. No official confirmation; Ukraine has not claimed the attack. Bearing is reported as south; position approximate.",
+    "src": [
+     {
+      "l": "Windward",
+      "u": "https://windward.ai/blog/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/"
+     },
+     {
+      "l": "Maritime Executive",
+      "u": "https://maritime-executive.com/article/zelensky-nato-won-t-take-action-on-black-sea-shipping-attacks"
+     },
+     {
+      "l": "Rossiyskaya Gazeta (citing Maritime.bg)",
+      "u": "https://rg.ru/2026/12/08/maritimebg-bespilotnik-atakoval-ocherednoe-sudno-v-chernom-more.html"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "No",
+    "sunk": "No",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Black Sea",
+    "seas": [
+     "Black Sea"
+    ],
+    "mt": [],
+    "media": []
+   }
+  },
+  {
+   "id": "tanker-khasab-1211",
+   "found": "2026-12-12",
+   "summary": "Captain Leon (Marshall Islands tanker), 11 Dec, about 15 nm NE of Khasab, Oman, unknown projectile (UKMTO 240-26); crew safe.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "tanker-khasab-1211",
+    "name": "Captain Leon",
+    "imo": "",
+    "date": "2026-12-11",
+    "time": "15:35 UTC",
+    "area": "About 15 nm northeast of Khasab, Oman, outbound from the Strait of Hormuz",
+    "lat": 26.36,
+    "lon": 56.45,
+    "acc": "approx",
+    "flag": "Marshall Islands",
+    "vtype": "Oil/chemical tanker",
+    "outcome": "Hit on the port side while outbound; all crew safe; no environmental impact reported. Damage not reported.",
+    "weapon": "Unknown projectile (UKMTO), direction unknown",
+    "dtype": "Unknown",
+    "notes": "UKMTO did not name the ship; the name, flag and type come from The Week, citing India's shipping minister (19 Indian crew, all safe). Single source for the name. The report reached UKMTO with a delay; the time (15:35 GMT) comes from one relay of the notice and the date from Reuters and Middle East Eye (\"Friday\"). Position is approximate, from distance and bearing northeast of Khasab. Iran's navy separately claimed on 11 December that a tanker east of the Strait hit a mine; that claim is unverified and is not linked to this entry.",
+    "src": [
+     {
+      "l": "Reuters via The Jerusalem Post",
+      "u": "https://www.jpost.com/middle-east/article-917911"
+     },
+     {
+      "l": "Middle East Eye (UKMTO)",
+      "u": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says"
+     },
+     {
+      "l": "APA (UKMTO)",
+      "u": "https://en.apa.az/asia/another-tanker-hit-off-omans-coast-541768"
+     },
+     {
+      "l": "The Week (India's shipping minister, UKMTO 240-26)",
+      "u": "https://www.theweek.in/news/middle-east/2026/12/12/captain-leon-tanker-attack-strait-of-hormuz.html"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": []
+   }
   }
  ]
 }

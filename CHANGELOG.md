@@ -31,3 +31,5 @@
 - 2026-12-10. Navig8 Messi (17 November 2026): flag added (Liberia).
 - 2026-12-11. Unnamed Panama-flagged tanker, 4 December 2026: named Vista III; injured updated to at least 5 (Philippine Department of Migrant Workers). The DMW reports two drones; UKMTO an unknown projectile, so the weapon stays Unknown.
 - 2026-12-11. Fogas (6 December 2026): ship type corrected from oil tanker to LPG carrier; IMO number added.
+- 2026-12-15. Added: Agora, 7 December 2026.
+- 2026-12-15. Added: Captain Leon, 11 December 2026.
