@@ -34,3 +34,4 @@
 - 2026-12-15. Added: Agora, 7 December 2026.
 - 2026-12-15. Added: Captain Leon, 11 December 2026.
 - 2026-12-16. Removed: Haji Ali, 13 May 2026 (dhows are not considered merchant vessels).
+- 2026-12-16. Added the 2020 research pass: Agrari (25 November 2020, Shuqaiq) and BW Rhine (14 December 2020, Jeddah), weapon unknown in both. Map now always light, yearly counter and trend chart added.
