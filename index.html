@@ -723,6 +723,18 @@ button{font:inherit;color:inherit}
 #trend svg .v{fill:var(--ink);font-weight:600;font-size:10.5px}
 #trend .note{margin:2px 2px 0;font-size:10.5px;color:var(--ink2)}
 @media(max-width:560px){#trend{width:200px;bottom:calc(env(safe-area-inset-bottom,0px) + 92px)}}
+#tl{position:absolute;z-index:900;top:calc(env(safe-area-inset-top,0px) + 8px);left:108px;width:min(300px,calc(100vw - 380px));min-width:210px;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:5px 10px 4px;color:var(--ink)}
+#tl .row{display:flex;align-items:center;gap:8px}
+#tlplay{flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);background:var(--ink);color:var(--panel);cursor:pointer;font-size:10px;line-height:1;padding:0}
+#tlr{display:block;width:100%;accent-color:var(--dead);height:18px;margin:0}
+#tll{flex:none;min-width:64px;text-align:right;font:600 15px var(--serif);line-height:1}
+#tll:empty{display:none}
+#tll small{display:block;font:400 10px var(--sans);color:var(--ink2);margin-top:2px;white-space:nowrap}
+#tl .col{flex:1;min-width:50px}
+#tl .ticks{display:flex;justify-content:space-between;margin:0 6px;font-size:9px;color:var(--ink2);line-height:1}
+@media(max-width:700px){#tl{left:100px;right:8px;width:auto;top:calc(env(safe-area-inset-top,0px) + 62px)}#tl .ticks{display:none}}
+.hit{animation:hitin .5s ease-out}
+@keyframes hitin{from{opacity:0}}
 #rsearch{width:100%;box-sizing:border-box;margin:6px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:13px;background:transparent;color:inherit}
 .rnote{display:block;font-size:11px;opacity:.7;margin-bottom:4px}
 .rlist small{opacity:.7;font-weight:400}
@@ -851,6 +863,7 @@ td:first-child{font-weight:600;min-width:120px}
   <div class="grp"><b>Show only ships with (none selected shows all)</b><div class="chips" id="outChips"></div></div>
   <div class="grp"><b>Year</b><div class="chips" id="yearChips"></div></div>
 </section>
+<div id="tl" role="group" aria-label="Time slider"><div class="row"><button id="tlplay" type="button" aria-label="Play through the years">▶</button><div class="col"><input type="range" id="tlr" min="0" max="1" step="1" value="1" aria-label="Year"><div class="ticks" id="tlt" aria-hidden="true"></div></div><div id="tll"></div></div></div>
 <div id="mist" aria-label="MIST, Maritime Incident and Strike Tracker"><b>MIST</b><span>Maritime Incident and Strike Tracker</span><div id="ycount" aria-live="off"></div></div>
 <div class="caption" id="count"></div>
 <aside id="trend" class="closed"><header id="trendh" role="button" tabindex="0" aria-expanded="false" aria-controls="trendb">Ships hit per year (trend) <span id="trendt">▸</span></header><div class="tb" id="trendb"><div id="trendchart"></div><p class="note" id="trendnote"></p></div></aside>
@@ -984,7 +997,7 @@ years.forEach(y=>chip(document.getElementById("yearChips"),y,true,on=>toggle(sta
 
 function refresh(){
   let shown=0;
-  markers.forEach(m=>{ const i=m._inc; const ok=matchOut(i)&&(state.wt.size===0||state.wt.has(wcls(i)))&&state.years.has(i.date.slice(0,4))&&(state.sea==="All"||(i.seas||[]).includes(state.sea));
+  markers.forEach(m=>{ const i=m._inc; const ok=matchOut(i)&&(state.wt.size===0||state.wt.has(wcls(i)))&&(state.tlCut?i.date<=state.tlCut:state.years.has(i.date.slice(0,4)))&&(state.sea==="All"||(i.seas||[]).includes(state.sea));
     if(ok){ if(!map.hasLayer(m)) m.addTo(map); shown++; } else if(map.hasLayer(m)){ map.removeLayer(m); } });
   const unl=DATA.filter(i=>i.lat==null&&(state.sea==="All"||(i.seas||[]).includes(state.sea))).length;
   document.getElementById("count").textContent=`💥 ${shown} shown` + (unl?` · ${unl} not mapped (see Table)`:"");
@@ -1145,6 +1158,32 @@ document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&pageEl.classList.c
   const tog=()=>{ const o=box.classList.toggle("closed"); h.setAttribute("aria-expanded",String(!o)); document.getElementById("trendt").textContent=o?"▸":"▾"; };
   h.onclick=tog; h.onkeydown=e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); tog(); } };
   if(innerWidth>560) tog(); draw(); setInterval(draw,30000); })();
+(function(){ const r=document.getElementById("tlr"), lab=document.getElementById("tll"), play=document.getElementById("tlplay"), N=years.length, Y0=+years[0];
+  r.max=N; r.step="any"; r.value=N; let raf=null, p=0, last=-1;
+  document.getElementById("tlt").innerHTML=years.map(y=>`<span>${y.slice(2)}</span>`).join("")+"<span>All</span>";
+  const chips=()=>document.querySelectorAll("#yearChips .chip").forEach(b=>b.setAttribute("aria-pressed",String(state.years.has(b.textContent.trim()))));
+  const fmt=n=>`<small>${n} ${n===1?"ship":"ships"} hit</small>`;
+  function manual(){ const v=Math.round(+r.value); r.value=v; state.tlCut=null;
+    state.years=new Set(v>=N?years:[years[v]]); chips();
+    const n=DATA.filter(i=>state.years.has(i.date.slice(0,4))).length;
+    lab.innerHTML=v>=N?"":years[v]+fmt(n); r.setAttribute("aria-valuetext",v>=N?"All years":years[v]); last=-1; refresh(); }
+  function cutAt(q){ const yi=Math.min(Math.floor(q),N-1), a=Date.UTC(Y0+yi,0,1), b=Date.UTC(Y0+yi+1,0,1), t=new Date(a+(q-yi)*(b-a)); return t; }
+  function frame(q){ const t=cutAt(q), cut=t.toISOString().slice(0,10);
+    state.tlCut=cut; state.years=new Set(years); chips();
+    const n=DATA.filter(i=>i.date<=cut).length;
+    lab.innerHTML=t.toLocaleString("en-GB",{month:"short",year:"numeric",timeZone:"UTC"})+fmt(n);
+    if(n!==last){ last=n; refresh(); } }
+  function stop(done){ if(raf) cancelAnimationFrame(raf); raf=null; play.textContent="▶"; play.setAttribute("aria-label","Play through the years");
+    if(done){ p=0; r.value=N; manual(); } }
+  const SPEED=3.2; /* seconds per year */
+  function run(t0){ let prev=t0;
+    const step=now=>{ p+=(now-prev)/1000/SPEED; prev=now; r.value=Math.min(p,N);
+      if(p>=N){ stop(true); return; } frame(p); raf=requestAnimationFrame(step); };
+    raf=requestAnimationFrame(step); }
+  r.oninput=()=>{ if(raf){ cancelAnimationFrame(raf); raf=null; play.textContent="▶"; } p=0; manual(); };
+  play.onclick=()=>{ if(raf){ cancelAnimationFrame(raf); raf=null; play.textContent="▶"; play.setAttribute("aria-label","Resume"); return; }
+    if(p<=0||p>=N){ p=0; } play.textContent="❚❚"; play.setAttribute("aria-label","Pause"); last=-1; frame(p); run(performance.now()); };
+  manual(); })();
 (function(){ const id=location.hash.slice(1); if(id&&DATA.some(x=>x.id===id)) openPage(id,false); })();
 </script>
 </body>
