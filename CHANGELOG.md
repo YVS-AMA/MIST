@@ -36,3 +36,6 @@
 - 2026-12-16. Removed: Haji Ali, 13 May 2026 (dhows are not considered merchant vessels).
 - 2026-12-16. Added the 2020 research pass: Agrari (25 November 2020, Shuqaiq) and BW Rhine (14 December 2020, Jeddah), weapon unknown in both. Map now always light, yearly counter and trend chart added.
 - 2026-12-16. Lider Ilyas (6 December 2026): crew corrected from 15 to 20 (Fındıklı district governor); the ship was found off Fındıklı on 14 December.
+- 2026-12-16. Added a heatmap toggle and a ship-type filter (map and Table); Table window widened to show all columns.
+- 2026-12-16. Ship type identified for 15 vessels previously listed only as merchant ship (Cyclades, Unity Explorer, Number 9, Sophie II, Al-Jasrah, Gibraltar Eagle, Zografia, Morning Tide, Star Nasia, Star Iris, Navis Fortuna, Gold Oak, Safeen Prestige, Ramco, Sea Star III); IMO numbers added where published.
+- 2026-12-16. Faize Noore Oliya: type set to dry cargo ship (registered as a mechanised sailing vessel; type per MarineTraffic, user-supplied).
