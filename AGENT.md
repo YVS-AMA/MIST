@@ -5,7 +5,7 @@ MIST (Maritime Incident and Strike Tracker) is one self-contained page, `index.h
 Helper scripts (Python 3): `tools/page.py` (read/write DATA), `tools/regions.py` (`assign(lat, lon)` returns the primary sea and all seas/straits), `tools/check.py` (validation, must print OK), `tools/export.py` (rebuild CSV and GeoJSON).
 
 ## Selection rules (do not relax)
-- Merchant vessels only. No warships, naval auxiliaries, fishing boats, yachts or offshore rigs.
+- Merchant vessels only. No warships, naval auxiliaries, fishing boats, yachts, offshore rigs or dhows (user decision 2026-12-16).
 - A weapon hit the ship: drone (UAV, USV, UUV), missile, sea mine, or unknown weapon. Include 2020 to date, worldwide.
 - Verifiable published sources only: official maritime security notices (UKMTO, JMIC, MARAD, MSCHoA, EUNAVFOR, CENTCOM, national ministries) and established outlets (Reuters, AP, AFP, gCaptain, Maritime Executive, Lloyd's List, TradeWinds, Splash247, Seatrade, Riviera, BBC, Al Jazeera, Kyiv Independent and similar). Social media posts are leads, never sufficient sources. Do not invent or infer cases.
 - Never guess the weapon type. If sources say only "drone": dtype "?". If sources disagree or say "projectile", "unknown", "bombardment": dtype "Unknown". UAV/USV/UUV only when a source states or clearly establishes it. Missile and Mine likewise.

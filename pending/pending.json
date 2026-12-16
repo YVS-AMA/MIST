@@ -59,62 +59,6 @@
    "hold": "User instruction 2026-12-15: approve only once the ship's name and IMO are known and verified (two independent sources or an official statement). As of 2026-12-15 UKMTO 241-26 and press do not name it. Daily review: re-check; if verified, update record and set approve true."
   },
   {
-   "id": "emirates-5-1213",
-   "found": "2026-12-15",
-   "summary": "MSV Emirates 5 (UAE dhow, livestock), 13 Dec, near Khasab, Oman (Strait of Hormuz); weapon Unknown (media say missile); 3 injured, 2 missing (UKMTO 243-26; India MEA). Dhow: please confirm it counts as merchant.",
-   "approve": false,
-   "reject": false,
-   "record": {
-    "id": "emirates-5-1213",
-    "name": "Emirates 5 (MSV)",
-    "imo": "",
-    "date": "2026-12-13",
-    "time": "?",
-    "area": "Near Khasab, Oman (Musandam), Strait of Hormuz",
-    "lat": 26.18,
-    "lon": 56.25,
-    "acc": "approx",
-    "flag": "UAE (per media)",
-    "vtype": "Dhow / motor sailing vessel carrying livestock (Somalia to Sharjah)",
-    "outcome": "Set on fire; 6 of 11 Indian crew rescued, 3 injured, 2 missing. Extent of damage not officially reported; Indian media say the vessel was destroyed.",
-    "weapon": "Unknown (UKMTO: maritime security incident); Indian media report a missile",
-    "dtype": "Unknown",
-    "notes": "UKMTO warning 243-26 gives only 'maritime security incident' (3 crew injured, 2 missing) and an approximate position. The name, flag and cargo come from Indian media citing the Indian Embassy in Muscat and the Ministry of External Affairs; the missile claim appears only in media reports and the MEA did not specify the weapon, so the weapon stays Unknown. Whether a dhow counts as a merchant vessel for MIST is a judgement call (it carries commercial cargo). Casualty figures are from official Indian statements.",
-    "src": [
-     {
-      "l": "UKMTO warning 243-26 (via DefconAlerts)",
-      "u": "https://www.defconalerts.com/p/ukmto-reports-attacks-on-dhow-and"
-     },
-     {
-      "l": "Marine Insight (Indian MEA, The Hindu)",
-      "u": "https://www.marineinsight.com/msv-emirates-5-attack-oman/"
-     }
-    ],
-    "dead": "None confirmed; 2 missing",
-    "injured": "3 injured, 2 missing",
-    "abandoned": "?",
-    "sunk": "?",
-    "towed": "?",
-    "f": {
-     "sunk": 0,
-     "dead": 0,
-     "inj": 1,
-     "ab": 0,
-     "tow": 0
-    },
-    "dcount": "0/?",
-    "icount": "3/?",
-    "acount": "?",
-    "sea": "Persian Gulf",
-    "seas": [
-     "Persian Gulf",
-     "Strait of Hormuz"
-    ],
-    "mt": [],
-    "media": []
-   }
-  },
-  {
    "id": "tanker-khasab-1214",
    "found": "2026-12-15",
    "summary": "Unnamed tanker, 14 Dec 17:07 UTC, Strait of Hormuz off Khasab, Oman; unknown projectile (UKMTO 244-26); no significant damage, crew safe.",
