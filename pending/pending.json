@@ -78,7 +78,7 @@
    "id": "tanker-khasab-1214",
    "found": "2026-12-15",
    "summary": "Unnamed tanker, 14 Dec 17:07 UTC, Strait of Hormuz off Khasab, Oman; unknown projectile (UKMTO 244-26); no significant damage, crew safe.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "tanker-khasab-1214",
@@ -133,13 +133,13 @@
     "mt": [],
     "media": []
    },
-   "hold": "User instruction 2026-12-16: do not list until further proof and validation. Daily review: re-check and report new evidence to the user; do not set approve."
+   "released": "2026-12-16: hold lifted by the user (\"Release the Khasab ships\")."
   },
   {
    "id": "lng-tanker-khasab-1214",
    "found": "2026-12-15",
    "summary": "Unnamed LNG tanker, 14 Dec ~17:00 UTC, 11 nm W of Khasab, Oman; unknown projectile (UKMTO 245-26); engine-room fire, crew safe. Possibly Nakilat's Al Kharsaah (unconfirmed).",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "lng-tanker-khasab-1214",
@@ -194,13 +194,13 @@
     "mt": [],
     "media": []
    },
-   "hold": "User instruction 2026-12-16: do not list until further proof and validation. Daily review: re-check and report new evidence to the user; do not set approve."
+   "released": "2026-12-16: hold lifted by the user (\"Release the Khasab ships\")."
   },
   {
    "id": "bulk-carrier-khasab-1214",
    "found": "2026-12-15",
    "summary": "Unnamed bulk carrier, 14 Dec, ~17 nm NE of Khasab, Oman; unknown projectile (UKMTO, delayed report); crew status unconfirmed.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "bulk-carrier-khasab-1214",
@@ -251,7 +251,7 @@
     "mt": [],
     "media": []
    },
-   "hold": "User instruction 2026-12-16: do not list until further proof and validation. Daily review: re-check and report new evidence to the user; do not set approve."
+   "released": "2026-12-16: hold lifted by the user (\"Release the Khasab ships\")."
   },
   {
    "id": "mira-1212",
