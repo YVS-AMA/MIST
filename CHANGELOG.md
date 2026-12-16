@@ -33,3 +33,4 @@
 - 2026-12-11. Fogas (6 December 2026): ship type corrected from oil tanker to LPG carrier; IMO number added.
 - 2026-12-15. Added: Agora, 7 December 2026.
 - 2026-12-15. Added: Captain Leon, 11 December 2026.
+- 2026-12-16. Removed: Haji Ali, 13 May 2026 (dhows are not considered merchant vessels).

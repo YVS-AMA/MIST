@@ -1409,6 +1409,60 @@
     "media": []
    },
    "reason": "User decision 2026-12-16: dhows are not considered merchant vessels."
+  },
+  {
+   "id": "haji-ali-2026",
+   "removed": "2026-12-16",
+   "reason": "User instruction 2026-12-16: delete the dhow; dhows are not considered merchant vessels.",
+   "record": {
+    "id": "haji-ali-2026",
+    "sea": "Arabian Sea / Gulf of Oman",
+    "name": "Haji Ali (dhow)",
+    "date": "2026-05-13",
+    "area": "Off the Omani coast (position not reported)",
+    "lat": null,
+    "lon": null,
+    "acc": "unlocated",
+    "flag": "India",
+    "vtype": "Dhow carrying livestock, Berbera→Sharjah",
+    "outcome": "Reported struck; caught fire and sank.",
+    "weapon": "Drone or missile (not settled)",
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "Yes. All 14 Indian crew rescued by the Omani coast guard",
+    "sunk": "Yes. Sank",
+    "dcount": "?",
+    "icount": "?",
+    "acount": "14/14",
+    "notes": "The weapon is given only as “drone or missile”. India condemned the sinking. No position, so listed but not mapped.",
+    "src": [
+     {
+      "l": "Wikipedia: Ships attacked during the 2026 Iran war",
+      "u": "https://en.wikipedia.org/wiki/List_of_ships_attacked_during_the_2026_Iran_war"
+     },
+     {
+      "l": "The Independent",
+      "u": "https://www.independent.co.uk/news/world/middle-east/india-oman-dhow-strait-of-hormuz-b2976660.html"
+     }
+    ],
+    "imo": "",
+    "time": "",
+    "towed": "?",
+    "f": {
+     "sunk": 1,
+     "dead": 0,
+     "inj": 0,
+     "ab": 1,
+     "tow": 0
+    },
+    "dtype": "Unknown",
+    "mt": [],
+    "media": [],
+    "seas": [
+     "Arabian Sea",
+     "Gulf of Oman"
+    ]
+   }
   }
  ]
 }
