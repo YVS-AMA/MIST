@@ -39,3 +39,13 @@
 - 2026-12-16. Added a heatmap toggle and a ship-type filter (map and Table); Table window widened to show all columns.
 - 2026-12-16. Ship type identified for 15 vessels previously listed only as merchant ship (Cyclades, Unity Explorer, Number 9, Sophie II, Al-Jasrah, Gibraltar Eagle, Zografia, Morning Tide, Star Nasia, Star Iris, Navis Fortuna, Gold Oak, Safeen Prestige, Ramco, Sea Star III); IMO numbers added where published.
 - 2026-12-16. Faize Noore Oliya: type set to dry cargo ship (registered as a mechanised sailing vessel; type per MarineTraffic, user-supplied).
+- 2026-12-16. Added: Acers, 14 December 2026.
+- 2026-12-16. Added: Unnamed tanker, 14 December 2026.
+- 2026-12-16. Added: Unnamed LNG tanker, 14 December 2026.
+- 2026-12-16. Added: Unnamed bulk carrier, 14 December 2026.
+- 2026-12-16. Added: Mira, 12 December 2026.
+- 2026-12-16. Added: Aurelia, 12 December 2026.
+- 2026-12-16. Added: Pure Point, 15 December 2026.
+- 2026-12-16. Added: Unnamed tanker, off Basra (1 of 2), 16 December 2026.
+- 2026-12-16. Added: Unnamed tanker, off Basra (2 of 2), 16 December 2026.
+- 2026-12-16. Added: Unnamed tanker, 16 December 2026.
