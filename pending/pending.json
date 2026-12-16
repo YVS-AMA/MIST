@@ -257,7 +257,7 @@
    "id": "mira-1212",
    "found": "2026-12-16",
    "summary": "Mira, ~12 Dec, Black Sea (Samsun to Russia), drones (type not stated); 3 crew lightly injured.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "mira-1212",
@@ -316,7 +316,7 @@
    "id": "aurelia-1212",
    "found": "2026-12-16",
    "summary": "Aurelia, ~12 Dec, Black Sea (Turkey to Russia), drones (type not stated); no injuries reported.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "aurelia-1212",
@@ -375,7 +375,7 @@
    "id": "pure-point-1215",
    "found": "2026-12-16",
    "summary": "Pure Point, 15 Dec, off Basra oil port, Iraq, drone (type not stated); minor bow damage.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "pure-point-1215",
@@ -434,7 +434,7 @@
    "id": "tanker-basra-1-1216",
    "found": "2026-12-16",
    "summary": "Unnamed tanker 1 of 2, 16 Dec, off Basra, Iraq, drone (type not stated); crew evacuated.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "tanker-basra-1-1216",
@@ -489,7 +489,7 @@
    "id": "tanker-basra-2-1216",
    "found": "2026-12-16",
    "summary": "Unnamed tanker 2 of 2, 16 Dec, off Basra, Iraq, drone (type not stated); crew evacuated.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "tanker-basra-2-1216",
@@ -544,7 +544,7 @@
    "id": "tanker-khafji-1216",
    "found": "2026-12-16",
    "summary": "Unnamed tanker, 16 Dec 05:55 UTC, ~96 nm E of Ras Al Khafji, Saudi Arabia, unknown projectile; engine-room fire.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "tanker-khafji-1216",
