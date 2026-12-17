@@ -51,3 +51,4 @@
 - 2026-12-16. Added: Unnamed tanker, 16 December 2026.
 - 2026-12-17: Added 22 Black Sea strikes from July to October 2026 that were missing (CPC terminal tankers, Odesa-area ships, Skiros, Emil, Tedy and others). Sea of Azov strikes of 6 to 14 July not yet included.
 - 2026-12-17: Black Sea check 2022 to date: added 7 strikes (KMAX Ruler 2023, Shui Spirit 2024, five Odesa-area vessels in April and June 2026). Ships with conflicting or unverifiable sources were left out.
+- 2026-12-17: Unnamed tanker off Ras Al Khafji (16 December 2026): identified as Mulberry (Hong Kong, VLCC); three crew reported missing.
