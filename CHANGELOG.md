@@ -54,3 +54,4 @@
 - 2026-12-17: Unnamed tanker off Ras Al Khafji (16 December 2026): identified as Mulberry (Hong Kong, VLCC); three crew reported missing.
 - 2026-12-17: Cross-checked a reviewer's Black Sea list (July to October 2026) against independent sources: added Atlas Bey, Yanina and Nadezhda; completed Anna S crew figures; flagged Marathi flag and Mera Queen sinking as unresolved.
 - 2026-12-17: Checked remaining unverified Black Sea rows from a reviewer list: added tanker Aframax Rio (6 October 2026). Rows with a single original source or conflicting causes stay out until confirmed.
+- 2026-12-18: New 'Status when hit' (at anchor, underway, moored/berthed/in port) with icons, filter and Table column; filled in for 98 of 249 ships from the sources. Added ITF as a source for MJ Pinar. Removed stale duplicate pages.
