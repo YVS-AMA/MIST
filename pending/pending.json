@@ -5,7 +5,7 @@
    "id": "lilac-1216",
    "found": "2026-12-17",
    "summary": "Lilac, 16 Dec, 33 nm NE of Djibouti, unknown projectile; sunk, crew missing (4 or 7).",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "lilac-1216",
@@ -68,7 +68,7 @@
    "id": "mooni-1216",
    "found": "2026-12-17",
    "summary": "Mooni, 16 Dec, Fujairah STS area, drone (type not stated); fire.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "mooni-1216",
@@ -123,7 +123,7 @@
    "id": "ocean-loyalty-1216",
    "found": "2026-12-17",
    "summary": "Ocean Loyalty, 16 Dec, Fujairah anchorage, drone (type not stated); 1 injured.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "ocean-loyalty-1216",
@@ -182,7 +182,7 @@
    "id": "plata-singapore-1216",
    "found": "2026-12-17",
    "summary": "Plata Singapore, 16 Dec, Fujairah anchorage, drone (type not stated); bow damaged.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "plata-singapore-1216",
@@ -241,7 +241,7 @@
    "id": "navig8-prestige-jkb-1216",
    "found": "2026-12-17",
    "summary": "Navig8 Prestige JKB, 16 Dec, Strait of Hormuz, weapon not stated; engine-room fire.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "navig8-prestige-jkb-1216",
@@ -293,7 +293,7 @@
    "id": "diamond-shine-1217",
    "found": "2026-12-17",
    "summary": "Diamond Shine, 17 Dec, Strait of Hormuz, unknown projectile; accommodation fire.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "diamond-shine-1217",
@@ -349,7 +349,7 @@
    "id": "sema-m-1214",
    "found": "2026-12-17",
    "summary": "Sema M, 14 Dec, off Sinop, drone (type not stated); fire, no casualties.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "sema-m-1214",
