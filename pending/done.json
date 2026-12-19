@@ -2067,6 +2067,430 @@
     "media": []
    },
    "added": "2026-12-16"
+  },
+  {
+   "id": "lilac-1216",
+   "found": "2026-12-17",
+   "summary": "Lilac, 16 Dec, 33 nm NE of Djibouti, unknown projectile; sunk, crew missing (4 or 7).",
+   "approve": true,
+   "reject": false,
+   "added": "2026-12-19",
+   "record": {
+    "id": "lilac-1216",
+    "name": "Lilac",
+    "imo": "",
+    "date": "2026-12-16",
+    "time": "13:37 UTC",
+    "area": "33 nm northeast of Djibouti, western Gulf of Aden",
+    "lat": 11.98,
+    "lon": 43.55,
+    "acc": "approx",
+    "flag": "Dominica",
+    "vtype": "Oil/chemical tanker (Saudi-operated)",
+    "outcome": "Hit by a projectile; major damage and sank. 19 people rescued by a passing yacht; others missing and several injured.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "Missing figure differs: 4 of 23 crew (Vanguard Tech, AFP) against 7 of 26 aboard including 3 security staff (Djibouti presidency). Not claimed; Houthi involvement is suspected, not confirmed. Position approximate, from distance and bearing.",
+    "src": [
+     {
+      "l": "Baird Maritime",
+      "u": "https://www.bairdmaritime.com/security/incidents/acts-of-war/lilac-tanker-sinks-off-djibouti"
+     },
+     {
+      "l": "gCaptain",
+      "u": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
+     },
+     {
+      "l": "Gulf News (AFP)",
+      "u": "https://gulfnews.com/world/mena/four-crew-missing-after-tanker-sinks-off-djibouti-in-likely-houthi-attack-1.500786608"
+     },
+     {
+      "l": "Splash247",
+      "u": "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/"
+     }
+    ],
+    "dead": "?",
+    "injured": "Yes (2 per Djibouti presidency; UKMTO reports multiple casualties)",
+    "abandoned": "Yes",
+    "sunk": "Yes",
+    "towed": "?",
+    "f": {
+     "sunk": 1,
+     "dead": 0,
+     "inj": 1,
+     "ab": 1,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Aden",
+    "seas": [
+     "Gulf of Aden"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   }
+  },
+  {
+   "id": "mooni-1216",
+   "found": "2026-12-17",
+   "summary": "Mooni, 16 Dec, Fujairah STS area, drone (type not stated); fire.",
+   "approve": true,
+   "reject": false,
+   "added": "2026-12-19",
+   "record": {
+    "id": "mooni-1216",
+    "name": "Mooni",
+    "imo": "9270488",
+    "date": "2026-12-16",
+    "time": "",
+    "area": "Ship-to-ship transfer area off Fujairah, UAE",
+    "lat": 25.2,
+    "lon": 56.6,
+    "acc": "region",
+    "flag": "Antigua and Barbuda",
+    "vtype": "Crude oil tanker",
+    "outcome": "Hit by a drone at anchor; superstructure fire. Crew condition not reported.",
+    "weapon": "Drone (type not stated)",
+    "dtype": "?",
+    "notes": "Reported by maritime security firms; UKMTO reported damage from debris off Fujairah without naming ships. Position is a placeholder for the anchorage.",
+    "src": [
+     {
+      "l": "Business Recorder (Reuters)",
+      "u": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port"
+     },
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
+     }
+    ],
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "anchor",
+    "stn": "At anchor: STS area off Fujairah"
+   }
+  },
+  {
+   "id": "ocean-loyalty-1216",
+   "found": "2026-12-17",
+   "summary": "Ocean Loyalty, 16 Dec, Fujairah anchorage, drone (type not stated); 1 injured.",
+   "approve": true,
+   "reject": false,
+   "added": "2026-12-19",
+   "record": {
+    "id": "ocean-loyalty-1216",
+    "name": "Ocean Loyalty",
+    "imo": "9375238",
+    "date": "2026-12-16",
+    "time": "",
+    "area": "Fujairah anchorage, about 12 nm off the UAE coast",
+    "lat": 25.22,
+    "lon": 56.58,
+    "acc": "region",
+    "flag": "Marshall Islands",
+    "vtype": "Crude oil tanker (VLCC)",
+    "outcome": "Hit by a drone at anchor; fire. One seafarer injured.",
+    "weapon": "Drones (type not stated)",
+    "dtype": "?",
+    "notes": "One report says four drones targeted the ship and one hit. Position is a placeholder for the anchorage.",
+    "src": [
+     {
+      "l": "Business Recorder (Reuters)",
+      "u": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port"
+     },
+     {
+      "l": "Maritime Executive",
+      "u": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
+     },
+     {
+      "l": "Splash247",
+      "u": "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/"
+     }
+    ],
+    "dead": "?",
+    "injured": "1",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 1,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "1/?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "anchor",
+    "stn": "At anchor: Fujairah anchorage"
+   }
+  },
+  {
+   "id": "plata-singapore-1216",
+   "found": "2026-12-17",
+   "summary": "Plata Singapore, 16 Dec, Fujairah anchorage, drone (type not stated); bow damaged.",
+   "approve": true,
+   "reject": false,
+   "added": "2026-12-19",
+   "record": {
+    "id": "plata-singapore-1216",
+    "name": "Plata Singapore",
+    "imo": "",
+    "date": "2026-12-16",
+    "time": "",
+    "area": "Fujairah anchorage, about 12 nm off the UAE coast",
+    "lat": 25.18,
+    "lon": 56.58,
+    "acc": "region",
+    "flag": "Liberia",
+    "vtype": "Crude oil tanker (VLCC)",
+    "outcome": "Hit at anchor; bow damaged. Crew condition not reported.",
+    "weapon": "Drones (type not stated)",
+    "dtype": "?",
+    "notes": "Position is a placeholder for the anchorage.",
+    "src": [
+     {
+      "l": "Business Recorder (Reuters)",
+      "u": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port"
+     },
+     {
+      "l": "Splash247",
+      "u": "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/"
+     },
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
+     }
+    ],
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "anchor",
+    "stn": "At anchor: Fujairah anchorage"
+   }
+  },
+  {
+   "id": "navig8-prestige-jkb-1216",
+   "found": "2026-12-17",
+   "summary": "Navig8 Prestige JKB, 16 Dec, Strait of Hormuz, weapon not stated; engine-room fire.",
+   "approve": true,
+   "reject": false,
+   "added": "2026-12-19",
+   "record": {
+    "id": "navig8-prestige-jkb-1216",
+    "name": "Navig8 Prestige JKB",
+    "imo": "9831309",
+    "date": "2026-12-16",
+    "time": "",
+    "area": "Strait of Hormuz (no distance or bearing published)",
+    "lat": 26.55,
+    "lon": 56.45,
+    "acc": "region",
+    "flag": "Singapore",
+    "vtype": "Tanker",
+    "outcome": "Struck in transit; engine-room fire. All crew reported safe.",
+    "weapon": "Not stated",
+    "dtype": "Unknown",
+    "notes": "Single detailed source (Seatrade, citing Vanguard Tech and a UKMTO warning of 17 December that may refer to this ship). Position is a placeholder.",
+    "src": [
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
+     }
+    ],
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "way",
+    "stn": "Underway: in transit, Strait of Hormuz"
+   }
+  },
+  {
+   "id": "diamond-shine-1217",
+   "found": "2026-12-17",
+   "summary": "Diamond Shine, 17 Dec, Strait of Hormuz, unknown projectile; accommodation fire.",
+   "approve": true,
+   "reject": false,
+   "added": "2026-12-19",
+   "record": {
+    "id": "diamond-shine-1217",
+    "name": "Diamond Shine",
+    "imo": "9384239",
+    "date": "2026-12-17",
+    "time": "",
+    "area": "Strait of Hormuz (no distance or bearing published)",
+    "lat": 26.5,
+    "lon": 56.5,
+    "acc": "region",
+    "flag": "Liberia",
+    "vtype": "Tanker",
+    "outcome": "Hit on the starboard side; fire in the accommodation block. No injuries or pollution reported.",
+    "weapon": "Unknown projectile",
+    "dtype": "Unknown",
+    "notes": "Name from Vanguard Tech as reported by Seatrade; the UKMTO report does not name the ship. Position is a placeholder.",
+    "src": [
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
+     },
+     {
+      "l": "1news.az (UKMTO)",
+      "u": "https://1news.az/en/news/20261217102510609-UKMTO-reports-attack-on-tanker-in-Strait-of-Hormuz"
+     }
+    ],
+    "dead": "?",
+    "injured": "None",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   }
+  },
+  {
+   "id": "sema-m-1214",
+   "found": "2026-12-17",
+   "summary": "Sema M, 14 Dec, off Sinop, drone (type not stated); fire, no casualties.",
+   "approve": true,
+   "reject": false,
+   "added": "2026-12-19",
+   "record": {
+    "id": "sema-m-1214",
+    "name": "Sema M",
+    "imo": "9304150",
+    "date": "2026-12-14",
+    "time": "about 21:00 local",
+    "area": "Black Sea, international waters off Sinop, Turkey",
+    "lat": 42.75,
+    "lon": 35.15,
+    "acc": "region",
+    "flag": "Panama",
+    "vtype": "Bulk carrier",
+    "outcome": "Hit by drones; wheelhouse and superstructure burned. All 21 crew unhurt. Grounded off Arsin, Trabzon, on 16 December in a storm.",
+    "weapon": "Drones (type not stated)",
+    "dtype": "?",
+    "notes": "Location differs: the operator (Movers Denizcilik) says off Sinop; earlier reports, including Maritime Executive, say off Novorossiysk. Number of drones differs (one to three). Not claimed. Position is a placeholder.",
+    "src": [
+     {
+      "l": "Deniz Haber",
+      "u": "https://www.denizhaber.com/movers-denizcilik-sema-m-saldirisinin-ayrintilarini-acikladi/128446"
+     },
+     {
+      "l": "Maritime Executive",
+      "u": "https://maritime-executive.com/article/another-drone-damaged-cargo-ship-drifts-aground-on-turkish-shores"
+     },
+     {
+      "l": "Türkiye Today",
+      "u": "https://www.turkiyetoday.com/nation/drone-hit-cargo-ship-runs-aground-off-turkiyes-black-sea-coast-after-engine-failure-3234651"
+     }
+    ],
+    "dead": "None",
+    "injured": "None",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/21",
+    "icount": "0/21",
+    "acount": "?",
+    "sea": "Black Sea",
+    "seas": [
+     "Black Sea"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   }
   }
  ]
 }
