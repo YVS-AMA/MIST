@@ -5,7 +5,7 @@
    "id": "oris-sofi-1218",
    "found": "2026-12-19",
    "summary": "Oris Sofi (Panama tanker), 18 Dec, ~13 km SE of Sulina, Romania: drones, fire, captain missing.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "oris-sofi-1218",
@@ -66,7 +66,7 @@
    "id": "gma-sultan-1218",
    "found": "2026-12-19",
    "summary": "GMA Sultan (Togo cargo ship), 18 Dec, off Sulina Canal entrance: drones, fire, no injuries reported.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "gma-sultan-1218",
@@ -127,7 +127,7 @@
    "id": "queen-b-ii-1218",
    "found": "2026-12-19",
    "summary": "Queen B II (Cyprus container ship), 18 Dec, off Sulina Canal entrance: drones, crew safe.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "queen-b-ii-1218",
