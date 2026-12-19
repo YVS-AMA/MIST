@@ -62,3 +62,6 @@
 - 2026-12-19: Added: Navig8 Prestige JKB, 16 December 2026
 - 2026-12-19: Added: Diamond Shine, 17 December 2026
 - 2026-12-19: Added: Sema M, 14 December 2026
+- 2026-12-19. Added: Oris Sofi, 18 December 2026
+- 2026-12-19. Added: GMA Sultan, 18 December 2026
+- 2026-12-19. Added: Queen B II, 18 December 2026
