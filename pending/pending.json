@@ -1,4 +1,70 @@
 {
  "note": "Proposed new incidents. To accept one, change \"approve\": false to true; to refuse it, set \"reject\": true. Then commit. Each item holds a full record in \"record\".",
- "items": []
+ "items": [
+  {
+   "id": "sht2-1220",
+   "found": "2026-12-20",
+   "summary": "SHT2, 20 Dec, Basra ship-to-ship area (Iraq), drone (type not stated); funnel hit, no casualties reported.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "sht2-1220",
+    "name": "SHT2",
+    "imo": "",
+    "date": "2026-12-20",
+    "time": "13:55 local (10:55 UTC)",
+    "area": "Ship-to-ship loading area off Al Faw / Basra, Iraqi territorial waters",
+    "lat": 29.69,
+    "lon": 48.8,
+    "acc": "region",
+    "flag": "Marshall Islands",
+    "vtype": "Oil tanker",
+    "outcome": "Funnel hit by a drone. Iraqi authorities report no casualties and no material damage; UKMTO says the vessel was damaged.",
+    "weapon": "Drone; type not stated (UKMTO: unknown projectile)",
+    "dtype": "?",
+    "notes": "Iraq's Security Media Cell (via Anadolu) reports a drone of unknown origin hit the funnel of SHT2; debris fell on the tanker OPHELIA1, which was at anchor and is not listed separately. UKMTO separately reports a tanker hit by an unknown projectile 22.5 nm south of Al Faw after a third-party distress call; sources say it is unclear whether this is the same incident. Flag from Arab News only. Position is a placeholder for the Basra loading area.",
+    "src": [
+     {
+      "l": "Arab News",
+      "u": "https://www.arabnews.com/middle-east/drones-target-2-tankers-at-iraqs-basra-ports-ukmto-reports-vessel-struck-south-of-al-faw-3017176"
+     },
+     {
+      "l": "Anadolu Agency (via UA.NEWS)",
+      "u": "https://ua.news/en/dovkolo-svitu/u-teritorialnikh-vodakh-iraku-nevidomii-dron-atakuvav-naftovii-tanker-anadolu"
+     },
+     {
+      "l": "Shafaq News",
+      "u": "https://shafaq.com/en/Security/Drone-attack-targets-two-tankers-off-Iraq-s-Basra"
+     },
+     {
+      "l": "TASS (UKMTO)",
+      "u": "https://tass.com/world/2238499"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "st": "",
+    "stn": "",
+    "mt": [],
+    "media": [],
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf"
+    ]
+   }
+  }
+ ]
 }

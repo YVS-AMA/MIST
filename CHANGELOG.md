@@ -65,3 +65,4 @@
 - 2026-12-19. Added: Oris Sofi, 18 December 2026
 - 2026-12-19. Added: GMA Sultan, 18 December 2026
 - 2026-12-19. Added: Queen B II, 18 December 2026
+- 2026-12-20: Lilac corrected: not sunk. UKMTO's revised advisory (18 December) says the tanker remained afloat and on fire; the first reports of sinking were wrong. Missing and rescued figures unchanged.
