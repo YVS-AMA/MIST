@@ -65,6 +65,187 @@
      "Persian Gulf"
     ]
    }
+  },
+  {
+   "id": "unnamed-bulk-carrier-1220",
+   "found": "2026-12-21",
+   "summary": "Unnamed bulk carrier, 20 Dec (21:45 UTC), Strait of Hormuz, unknown projectile (UKMTO); fire, no casualties reported.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "imo": "",
+    "time": "21:45 UTC",
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "st": "",
+    "stn": "",
+    "mt": [],
+    "media": [],
+    "id": "unnamed-bulk-carrier-1220",
+    "name": "Unnamed bulk carrier",
+    "date": "2026-12-20",
+    "area": "Strait of Hormuz (no distance or bearing published)",
+    "lat": 26.5,
+    "lon": 56.5,
+    "acc": "region",
+    "flag": "?",
+    "vtype": "Bulk carrier",
+    "outcome": "Struck on the starboard quarter; fire on board. No casualties or environmental impact reported.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "UKMTO (advisory 256-26, via Gulf News) did not name the ship; time 21:45 UTC as given by Gulf News. Reuters/UKMTO: master reported the strike; fire started. One outlet captions a photo with the Thai-flagged Mayuree Naree, but the caption is a file photo and the identity is not confirmed, so no name is used. Position is a placeholder.",
+    "src": [
+     {
+      "l": "Gulf News (UKMTO)",
+      "u": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865"
+     },
+     {
+      "l": "gCaptain (Reuters)",
+      "u": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/"
+     },
+     {
+      "l": "Channels Television",
+      "u": "https://channelstv.com/2026/12/21/global-oil-supply-disrupted-as-two-vessels-struck-set-ablaze-in-hormuz"
+     }
+    ],
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman",
+     "Strait of Hormuz"
+    ]
+   }
+  },
+  {
+   "id": "unnamed-tanker-hormuz-1220",
+   "found": "2026-12-21",
+   "summary": "Unnamed tanker, 20 Dec (date uncertain), Strait of Hormuz, unknown projectile (UKMTO); bow hit, fire extinguished, no casualties reported.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "imo": "",
+    "time": "",
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "st": "",
+    "stn": "",
+    "mt": [],
+    "media": [],
+    "id": "unnamed-tanker-hormuz-1220",
+    "name": "Unnamed tanker (Hormuz, bow hit)",
+    "date": "2026-12-20",
+    "area": "Strait of Hormuz (no distance or bearing published)",
+    "lat": 26.5,
+    "lon": 56.5,
+    "acc": "region",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Struck on the bow; fire, reported extinguished. No casualties or environmental impact reported.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "Date uncertain: Channels TV places both Hormuz strikes on Sunday 20 December; Reuters/gCaptain say UKMTO reported them Monday 21 December, with no time for the tanker. Could not be matched to the tanker hit on 17 December (Diamond Shine) or the tankers the IRGC says hit mines. Please confirm date before approving. Position is a placeholder.",
+    "src": [
+     {
+      "l": "gCaptain (Reuters)",
+      "u": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/"
+     },
+     {
+      "l": "Channels Television",
+      "u": "https://channelstv.com/2026/12/21/global-oil-supply-disrupted-as-two-vessels-struck-set-ablaze-in-hormuz"
+     }
+    ],
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman",
+     "Strait of Hormuz"
+    ]
+   }
+  },
+  {
+   "id": "ruha-gas-1219",
+   "found": "2026-12-21",
+   "summary": "Ruha Gas, 19 Dec, Ras Isa terminal (Yemen), projectile (type not stated); moored, crew safe.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "imo": "",
+    "time": "",
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "st": "berth",
+    "stn": "Moored at Ras Isa Terminal",
+    "mt": [],
+    "media": [],
+    "id": "ruha-gas-1219",
+    "name": "Ruha Gas",
+    "date": "2026-12-19",
+    "area": "Ras Isa oil terminal, Yemen (Red Sea), moored",
+    "lat": 15.17,
+    "lon": 42.6,
+    "acc": "port",
+    "flag": "Mozambique",
+    "vtype": "Tanker (gas/product, as named)",
+    "outcome": "Hit by a projectile while moored at Ras Isa. All crew safe, including 19 Indian seafarers.",
+    "weapon": "Projectile; type not stated",
+    "dtype": "Unknown",
+    "notes": "Source is India's Shipping Minister (post on X, 21 December). The Saudi-led coalition said on 19 December it struck three vessels at Ras Isa, which it accused of smuggling in breach of UN inspection rules; it did not name them, and no source links Ruha Gas to that statement. Attacker not stated. Date of hit given as 19 December by the minister; one source only for the vessel.",
+    "src": [
+     {
+      "l": "Deccan Herald (Shipping Minister Sonowal)",
+      "u": "https://www.deccanherald.com/india/two-ships-carrying-40-indian-seafarers-targeted-in-drone-attacks-all-safe-shipping-minister-sonowal-4261910"
+     },
+     {
+      "l": "The National",
+      "u": "https://thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan"
+     },
+     {
+      "l": "Tribune Online (coalition statement)",
+      "u": "https://tribuneonlineng.com/ship-catches-fire-after-saudi-led-strikes-on-houthi-controlled-yemen-port/"
+     }
+    ],
+    "sea": "Red Sea",
+    "seas": [
+     "Red Sea"
+    ]
+   }
   }
  ]
 }
