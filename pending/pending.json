@@ -168,7 +168,7 @@
     "outcome": "Struck on the bow; fire, reported extinguished. No casualties or environmental impact reported.",
     "weapon": "Unknown projectile (UKMTO)",
     "dtype": "Unknown",
-    "notes": "Date uncertain: Channels TV places both Hormuz strikes on Sunday 20 December; Reuters/gCaptain say UKMTO reported them Monday 21 December, with no time for the tanker. Could not be matched to the tanker hit on 17 December (Diamond Shine) or the tankers the IRGC says hit mines. Please confirm date before approving. Position is a placeholder.",
+    "notes": "Date uncertain: Channels TV places both Hormuz strikes on Sunday 20 December; Reuters/gCaptain say UKMTO reported them Monday 21 December, with no time for the tanker. Could not be matched to the tanker hit on 17 December (Diamond Shine) or the tankers the IRGC says hit mines. Please confirm date before approving. Position is a placeholder. Review 2026-12-22: India's shipping minister (via NationPress) reports the Marshall Islands LPG tanker Sheng Hai Long hit by a projectile while transiting Hormuz on 21 December, 5 Indian crew safe. It may be this tanker, but no source says so. Gulf News and UKMTO give Sunday 20 December for the Hormuz tanker and bulk carrier.",
     "src": [
      {
       "l": "gCaptain (Reuters)",
@@ -245,6 +245,299 @@
     "seas": [
      "Red Sea"
     ]
+   }
+  },
+  {
+   "id": "gaslog-greece-1222",
+   "found": "2026-12-22",
+   "summary": "GasLog Greece (LNG carrier), 22 Dec, 7 nm SE of Khor Fakkan (UAE), unknown projectile (UKMTO); fire extinguished, crew accounted for.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "gaslog-greece-1222",
+    "name": "GasLog Greece",
+    "imo": "",
+    "date": "2026-12-22",
+    "time": "06:30 UTC",
+    "area": "About 7 nm southeast of Khor Fakkan, UAE (Fujairah anchorage area)",
+    "lat": 25.26,
+    "lon": 56.45,
+    "acc": "approx",
+    "flag": "Bermuda",
+    "vtype": "LNG carrier",
+    "outcome": "Struck on the port side; fire on board, later extinguished. All crew accounted for; extent of damage unknown.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "UKMTO did not name the ship; Seatrade Maritime reports that Vanguard Tech identified it as the Bermuda-flagged GasLog Greece (name and flag from that one source). Seatrade says it was reportedly involved in a ship-to-ship transfer when hit; status when hit left blank because it is not clearly stated. Position approximate, from distance and bearing; time 06:30 as given by Seatrade and Türkiye Today (UKMTO notice gives no time).",
+    "src": [
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/gaslog-lng-carrier-hit-off-khor-fakkan"
+     },
+     {
+      "l": "Arab News (UKMTO, AFP/Reuters)",
+      "u": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360"
+     },
+     {
+      "l": "Türkiye Today (UKMTO)",
+      "u": "https://www.turkiyetoday.com/region/tankers-hit-off-khor-fakkan-at-basra-as-gulf-shipping-attacks-mount-3235038"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   }
+  },
+  {
+   "id": "cargo-ship-khor-fakkan-1222",
+   "found": "2026-12-22",
+   "summary": "Unnamed cargo ship, 22 Dec, 10 nm E of Khor Fakkan (UAE), unknown projectile (UKMTO); crew safe.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "cargo-ship-khor-fakkan-1222",
+    "name": "Unnamed cargo ship (Khor Fakkan)",
+    "imo": "",
+    "date": "2026-12-22",
+    "time": "",
+    "area": "About 10 nm east of Khor Fakkan, UAE (Gulf of Oman)",
+    "lat": 25.34,
+    "lon": 56.54,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "Cargo ship",
+    "outcome": "Struck by an unknown projectile; all crew safe and accounted for. No environmental impact reported.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "UKMTO (master's report) did not name the ship. Timing differs between sources: Middle East Monitor says it came about two hours after the LNG carrier hit off Khor Fakkan; Seatrade gives 06:30 for both. Time left blank. Position approximate, from distance and bearing.",
+    "src": [
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/gaslog-lng-carrier-hit-off-khor-fakkan"
+     },
+     {
+      "l": "Middle East Monitor (UKMTO, Anadolu)",
+      "u": "https://www.middleeastmonitor.com/20261222-2-vessels-struck-by-unidentified-projectiles-off-uae-coast-within-2-hours-uk-maritime-agency/"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   }
+  },
+  {
+   "id": "tanker-sohar-1221",
+   "found": "2026-12-22",
+   "summary": "Unnamed tanker, 21 Dec, 8 nm N of Sohar (Oman), unknown projectile (UKMTO); crew safe.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "tanker-sohar-1221",
+    "name": "Unnamed tanker (Sohar)",
+    "imo": "",
+    "date": "2026-12-21",
+    "time": "09:55 UTC",
+    "area": "About 8 nm north of Sohar, Oman",
+    "lat": 24.5,
+    "lon": 56.75,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Struck by an unknown projectile; crew safe. Extent of damage and environmental impact unknown.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "UKMTO did not name the ship; reported by the company security officer. Time 09:55 UTC from Gulf News. Position approximate, from distance and bearing.",
+    "src": [
+     {
+      "l": "Gulf News (UKMTO)",
+      "u": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905"
+     },
+     {
+      "l": "Türkiye Today (UKMTO)",
+      "u": "https://www.turkiyetoday.com/region/tankers-hit-off-khor-fakkan-at-basra-as-gulf-shipping-attacks-mount-3235038"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   }
+  },
+  {
+   "id": "tanker-faw-1221",
+   "found": "2026-12-22",
+   "summary": "Unnamed tanker, 21 Dec, 32 nm SE of Al Faw (Iraq), two unknown projectiles (UKMTO delayed report); no casualties.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "tanker-faw-1221",
+    "name": "Unnamed tanker (off Al Faw)",
+    "imo": "",
+    "date": "2026-12-21",
+    "time": "",
+    "area": "About 32 nm southeast of Al Faw, Iraq",
+    "lat": 29.6,
+    "lon": 48.9,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Struck on the starboard side by two unknown projectiles. No casualties or environmental impact reported.",
+    "weapon": "Two unknown projectiles (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "UKMTO delayed report from the master; ship not named, time not stated. Possible overlap with the UKMTO report of 20 December (22.5 nm south of Al Faw), which pending item sht2-1220 discusses; the distance and day differ, so it is listed separately. Position approximate, from distance and bearing.",
+    "src": [
+     {
+      "l": "Yeni Şafak (UKMTO, Anadolu)",
+      "u": "https://en.yenisafak.com/world/tanker-hit-by-two-unidentified-projectiles-off-iraq-ukmto-says-3727010"
+     },
+     {
+      "l": "Arab News (UKMTO)",
+      "u": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360"
+     },
+     {
+      "l": "Türkiye Today (UKMTO)",
+      "u": "https://www.turkiyetoday.com/region/tankers-hit-off-khor-fakkan-at-basra-as-gulf-shipping-attacks-mount-3235038"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   }
+  },
+  {
+   "id": "trident-9-1222",
+   "found": "2026-12-22",
+   "summary": "Trident 9 (tanker), 22 Dec, Iraqi waters off Basra, projectile (type not stated); bridge hit, suspected unexploded ordnance on deck. Single naming source.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "trident-9-1222",
+    "name": "Trident 9",
+    "imo": "",
+    "date": "2026-12-22",
+    "time": "12:36 (time zone not stated)",
+    "area": "Iraqi territorial waters (Basra area), no position published",
+    "lat": 29.7,
+    "lon": 48.8,
+    "acc": "region",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Hit on the right side of the bridge; a suspicious object, thought to be unexploded ordnance, was found on deck near the pump room. Casualties not stated.",
+    "weapon": "Unknown projectile; type not stated",
+    "dtype": "Unknown",
+    "notes": "Only Seatrade Maritime names the ship, citing the Office of the Commander-in-Chief of Iraq's Armed Forces. Türkiye Today reports, from Iraq's Security Media Cell, an unnamed oil tanker hit by an unknown projectile at Basra on 22 December; it is probably the same ship, but no source links the two. Position is a placeholder. Please confirm before approving.",
+    "src": [
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/gaslog-lng-carrier-hit-off-khor-fakkan"
+     },
+     {
+      "l": "Türkiye Today (Iraq Security Media Cell)",
+      "u": "https://www.turkiyetoday.com/region/tankers-hit-off-khor-fakkan-at-basra-as-gulf-shipping-attacks-mount-3235038"
+     }
+    ],
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
    }
   }
  ]
