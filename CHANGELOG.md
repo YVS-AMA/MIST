@@ -68,3 +68,4 @@
 - 2026-12-20: Lilac corrected: not sunk. UKMTO's revised advisory (18 December) says the tanker remained afloat and on fire; the first reports of sinking were wrong. Missing and rescued figures unchanged.
 
 2026-12-22: status when hit checked for 22 more ships; map redesign (heatmap, pins, name labels, land colour); Global Fishing Watch anchorage areas and nearest-anchorage line on ship pages; About updated.
+- 2026-12-23: Review run: 1 new pending incident (Fortune Gas, 18 December), no corrections to the page.

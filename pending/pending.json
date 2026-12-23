@@ -226,7 +226,7 @@
     "outcome": "Hit by a projectile while moored at Ras Isa. All crew safe, including 19 Indian seafarers.",
     "weapon": "Projectile; type not stated",
     "dtype": "Unknown",
-    "notes": "Source is India's Shipping Minister (post on X, 21 December). The Saudi-led coalition said on 19 December it struck three vessels at Ras Isa, which it accused of smuggling in breach of UN inspection rules; it did not name them, and no source links Ruha Gas to that statement. Attacker not stated. Date of hit given as 19 December by the minister; one source only for the vessel.",
+    "notes": "Source is India's Shipping Minister (post on X, 21 December). The Saudi-led coalition said on 19 December it struck three vessels at Ras Isa, which it accused of smuggling in breach of UN inspection rules; it did not name them, and no source links Ruha Gas to that statement. Attacker not stated. Date of hit given as 19 December by the minister; one source only for the vessel. Review 2026-12-23: Riviera (citing Marisks) reports a tanker named Anya hit by missiles at Ras Isa on 19 December, 26 crew abandoned in life rafts and safe; Marisks says it may be one of the three vessels in the coalition statement. Unclear whether Anya and Ruha Gas are the same ship; not merged.",
     "src": [
      {
       "l": "Deccan Herald (Shipping Minister Sonowal)",
@@ -386,7 +386,7 @@
     "outcome": "Struck by an unknown projectile; crew safe. Extent of damage and environmental impact unknown.",
     "weapon": "Unknown projectile (UKMTO)",
     "dtype": "Unknown",
-    "notes": "UKMTO did not name the ship; reported by the company security officer. Time 09:55 UTC from Gulf News. Position approximate, from distance and bearing.",
+    "notes": "UKMTO did not name the ship; reported by the company security officer. Time 09:55 UTC from Gulf News. Position approximate, from distance and bearing. Review 2026-12-23: Riviera names this ship as Bani Yas (ADNOC L&S tanker, Liberia-flagged); single source, so the name is not used.",
     "src": [
      {
       "l": "Gulf News (UKMTO)",
@@ -504,7 +504,7 @@
     "outcome": "Hit on the right side of the bridge; a suspicious object, thought to be unexploded ordnance, was found on deck near the pump room. Casualties not stated.",
     "weapon": "Unknown projectile; type not stated",
     "dtype": "Unknown",
-    "notes": "Only Seatrade Maritime names the ship, citing the Office of the Commander-in-Chief of Iraq's Armed Forces. Türkiye Today reports, from Iraq's Security Media Cell, an unnamed oil tanker hit by an unknown projectile at Basra on 22 December; it is probably the same ship, but no source links the two. Position is a placeholder. Please confirm before approving.",
+    "notes": "Only Seatrade Maritime names the ship, citing the Office of the Commander-in-Chief of Iraq's Armed Forces. Türkiye Today reports, from Iraq's Security Media Cell, an unnamed oil tanker hit by an unknown projectile at Basra on 22 December; it is probably the same ship, but no source links the two. Position is a placeholder. Please confirm before approving. Review 2026-12-23: tafs.uz (citing UKMTO via Anadolu and Iraq's Media Security Center via INA) also names MT Trident 9 and says Iraq reports a drone; UKMTO reports an unidentified projectile on the starboard side at 09:36 GMT near Basrah Oil Terminal; no damage or casualties reported. Whether the UKMTO and Iraqi reports are the same ship is still unclear.",
     "src": [
      {
       "l": "Seatrade Maritime",
@@ -538,6 +538,59 @@
     "media": [],
     "st": "",
     "stn": ""
+   }
+  },
+  {
+   "id": "fortune-gas-1218",
+   "found": "2026-12-23",
+   "summary": "Fortune Gas (Panama-flagged LPG tanker), 18 Dec, at anchor ~13 nm E of Fujairah (UAE), suspected missile; structural damage, crew status unknown. Single source (Riviera, citing Marisks).",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "fortune-gas-1218",
+    "name": "Fortune Gas",
+    "imo": "",
+    "date": "2026-12-18",
+    "time": "",
+    "area": "At anchor, about 13 nm east of Fujairah, UAE",
+    "lat": 25.18,
+    "lon": 56.67,
+    "acc": "approx",
+    "flag": "Panama",
+    "vtype": "LPG tanker",
+    "outcome": "Reportedly struck; structural damage including a breach in the port quarter and damage to the engine room. Crew status and full extent of damage not established at time of reporting.",
+    "weapon": "Suspected missile (not confirmed)",
+    "dtype": "Unknown",
+    "notes": "Single source: Riviera, citing the risk-intelligence firm Marisks; wording is 'reportedly' and 'suspected missile'. UKMTO and IMO number not given. Owner reportedly Turkey-based MHK Shipping Corp. Not found in UKMTO notices or other outlets as of 2026-12-23; please confirm before approving. Position approximate, from distance and bearing (bearing east; coordinates are a placeholder).",
+    "src": [
+     {
+      "l": "Riviera Maritime Media (citing Marisks)",
+      "u": "https://www.rivieramm.com/news-content-hub/attacks-on-commercial-ships-again-spread-across-middle-eastern-waters-90947"
+     }
+    ],
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "anchor",
+    "stn": "At anchor (Riviera, citing Marisks)"
    }
   }
  ]
