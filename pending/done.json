@@ -2674,6 +2674,60 @@
     "st": "way",
     "stn": "Underway: bound for Galati from Turkey"
    }
+  },
+  {
+   "id": "fortune-gas-1218",
+   "found": "2026-12-23",
+   "summary": "Fortune Gas (Panama-flagged LPG tanker), 18 Dec, at anchor ~13 nm E of Fujairah (UAE), suspected missile; structural damage, crew status unknown. Single source (Riviera, citing Marisks).",
+   "approve": false,
+   "reject": true,
+   "record": {
+    "id": "fortune-gas-1218",
+    "name": "Fortune Gas",
+    "imo": "",
+    "date": "2026-12-18",
+    "time": "",
+    "area": "At anchor, about 13 nm east of Fujairah, UAE",
+    "lat": 25.18,
+    "lon": 56.67,
+    "acc": "approx",
+    "flag": "Panama",
+    "vtype": "LPG tanker",
+    "outcome": "Reportedly struck; structural damage including a breach in the port quarter and damage to the engine room. Crew status and full extent of damage not established at time of reporting.",
+    "weapon": "Suspected missile (not confirmed)",
+    "dtype": "Unknown",
+    "notes": "Single source: Riviera, citing the risk-intelligence firm Marisks; wording is 'reportedly' and 'suspected missile'. UKMTO and IMO number not given. Owner reportedly Turkey-based MHK Shipping Corp. Not found in UKMTO notices or other outlets as of 2026-12-23; please confirm before approving. Position approximate, from distance and bearing (bearing east; coordinates are a placeholder). Re-checked 2026-12-24: still only Riviera (citing Marisks); no UKMTO notice, gCaptain, Marine Log, Seatrade or other outlet reports it. An X post by an OSINT account (a lead only) may mention it but could not be read.",
+    "src": [
+     {
+      "l": "Riviera Maritime Media (citing Marisks)",
+      "u": "https://www.rivieramm.com/news-content-hub/attacks-on-commercial-ships-again-spread-across-middle-eastern-waters-90947"
+     }
+    ],
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "anchor",
+    "stn": "At anchor (Riviera, citing Marisks)"
+   },
+   "reason": "Rejected 2026-12-24 on the user's instruction: incident not confirmed (single source, Riviera citing Marisks)."
   }
  ]
 }
