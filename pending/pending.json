@@ -539,6 +539,378 @@
     "st": "",
     "stn": ""
    }
+  },
+  {
+   "id": "ken-g-1222",
+   "found": "2026-12-24",
+   "summary": "Ken G (Panama-flagged bulk carrier), 22 Dec, Gulf of Oman, precision munitions from a US aircraft (CENTCOM, blockade enforcement); propulsion disabled, fire on board, 13 of 23 crew rescued by Desh Mahima, no casualties reported.",
+   "record": {
+    "imo": "",
+    "time": "",
+    "acc": "unlocated",
+    "flag": "Panama",
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "Partly: 13 of 23 crew rescued",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/23",
+    "icount": "?",
+    "acount": "13/23",
+    "st": "",
+    "stn": "",
+    "mt": [],
+    "media": [],
+    "lat": null,
+    "lon": null,
+    "id": "ken-g-1222",
+    "name": "Ken G",
+    "date": "2026-12-22",
+    "area": "Gulf of Oman (no position reported)",
+    "vtype": "Bulk carrier",
+    "outcome": "Disabled by a US military aircraft enforcing the blockade (CENTCOM); propulsion disabled, fire on board. 13 of 23 crew rescued by the Indian-flagged Desh Mahima; 10 stayed aboard to fight the fire. No crew harmed, per CENTCOM.",
+    "weapon": "Precision munitions (US aircraft, per CENTCOM)",
+    "dtype": "Unknown",
+    "notes": "CENTCOM says the ship had left Bandar Abbas and ignored repeated warnings. UKMTO advisory 263-26 logged the incident (18:12 UTC per Gulf News); India's Shipping Minister reported the crew rescue. Marine Insight gives 22:12 local time; the two time statements are not reconciled, so time is left blank. Gulf News (23 Dec) says only 'projectile' and does not name who struck. IMO not in sources. Same pattern as Fogas and Pacific Archer.",
+    "src": [
+     {
+      "l": "gCaptain (CENTCOM statement)",
+      "u": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/"
+     },
+     {
+      "l": "Gulf News (UKMTO, Indian Shipping Minister)",
+      "u": "https://gulfnews.com/world/mena/six-indians-among-13-rescued-from-ship-hit-in-gulf-of-oman-1.500794426"
+     },
+     {
+      "l": "Gulf News (CENTCOM)",
+      "u": "https://gulfnews.com/world/mena/us-disables-ship-accused-of-trying-to-breach-iran-ports-blockade-1.500793226"
+     },
+     {
+      "l": "Marine Insight",
+      "u": "https://www.marineinsight.com/desh-mahima-rescues-ken-g-crew-gulf-oman/"
+     }
+    ],
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ]
+   },
+   "approve": false,
+   "reject": false
+  },
+  {
+   "id": "al-shamal-1222",
+   "found": "2026-12-24",
+   "summary": "Al Shamal (Nakilat LNG carrier), 22 Dec (12:30 UTC), Arabian Gulf, unidentified object/projectile; damaged, no crew injured.",
+   "record": {
+    "imo": "",
+    "time": "12:30 UTC",
+    "acc": "unlocated",
+    "flag": "?",
+    "dead": "None",
+    "injured": "None",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "st": "",
+    "stn": "",
+    "mt": [],
+    "media": [],
+    "lat": null,
+    "lon": null,
+    "id": "al-shamal-1222",
+    "name": "Al Shamal",
+    "date": "2026-12-22",
+    "area": "Arabian Gulf (no position reported)",
+    "vtype": "LNG carrier",
+    "outcome": "Hit by an unidentified object; damaged, extent and any pollution under assessment. No crew injured.",
+    "weapon": "Unidentified object or projectile (Nakilat, UKMTO)",
+    "dtype": "Unknown",
+    "notes": "Time from UKMTO via Gulf News. Nakilat statement (22 Dec): no crew injured, damage being assessed. Qatar's Foreign Ministry blamed Iran; MIST does not record attribution. Some outlets date the Qatari statement 23 Dec; the incident date is 22 Dec per Nakilat and UKMTO. Possible overlap with the UKMTO 'time-late' LNG tanker report in the Arabian Gulf (reported 23 Dec) is likely the same ship, not confirmed.",
+    "src": [
+     {
+      "l": "Qatar Tribune (Nakilat statement)",
+      "u": "https://www.qatar-tribune.com/article/270974/latest-news/nakilat-says-its-al-shamal-vessel-hit-by-unidentified-object-in-arabian-gulf"
+     },
+     {
+      "l": "Shafaq News (Nakilat)",
+      "u": "https://shafaq.com/en/Middle-East/Qatari-LNG-carrier-hit-by-unidentified-object-in-Gulf"
+     },
+     {
+      "l": "Gulf News (UKMTO, Reuters, QNA)",
+      "u": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
+     },
+     {
+      "l": "Newsquawk (UKMTO)",
+      "u": "https://www.newsquawk.com/headlines/ukmto-has-received-a-time-late-report-of-an-incident-in-the-arabian-gulf-the-master-of-an-lng-tanker-has-reported-being-struck-by-unknown-projectile"
+     }
+    ],
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf"
+    ]
+   },
+   "approve": false,
+   "reject": false
+  },
+  {
+   "id": "floria-1223",
+   "found": "2026-12-24",
+   "summary": "Floria (tanker), 23 Dec (13:45 local), Iraqi waters south of Basra Oil Terminal, drone (type not stated); minor material damage, no casualties reported.",
+   "record": {
+    "imo": "",
+    "time": "13:45 (local, per Iraqi statement)",
+    "acc": "port",
+    "flag": "?",
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "st": "",
+    "stn": "",
+    "mt": [],
+    "media": [],
+    "lat": 29.69,
+    "lon": 48.8,
+    "id": "floria-1223",
+    "name": "Floria",
+    "date": "2026-12-23",
+    "outcome": "Hit by a drone; minor material damage. No casualties reported.",
+    "notes": "Source: statement of Iraq's Office of the Commander-in-Chief of the Armed Forces, relayed by SeaNews and live reporting. Name spelt 'Floria' and 'Flora' in different sources. UKMTO reported an unnamed tanker hit by an unknown projectile south of Basra at 10:48 UTC on 23 Dec (13:48 local, minor damage, crew safe, still operational); this is very probably the same ship, not confirmed. Position is a placeholder for the Basra Oil Terminal area.",
+    "src": [
+     {
+      "l": "SeaNews",
+      "u": "https://www.seanews.com.tr/article/three-tankers-hit-off-basra-in-a-day-export-status-disputed"
+     },
+     {
+      "l": "Kurdistan24",
+      "u": "https://www.kurdistan24.net/en/story/962337/third-oil-tanker-targeted-by-drone-in-iraqi-territorial-waters"
+     },
+     {
+      "l": "Gulf News (Iraqi authorities, UKMTO)",
+      "u": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+     }
+    ],
+    "area": "Iraqi territorial waters, south of the Basra Oil Terminal",
+    "vtype": "Oil tanker",
+    "weapon": "Drone; type not stated (Iraqi authorities)",
+    "dtype": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf"
+    ]
+   },
+   "approve": false,
+   "reject": false
+  },
+  {
+   "id": "wildebeest-1223",
+   "found": "2026-12-24",
+   "summary": "MT Wildebeest (tanker), 23 Dec (15:00 local), Iraqi waters near Basra, drone (type not stated); material damage, no casualties reported.",
+   "record": {
+    "imo": "",
+    "time": "15:00 (local, per Iraqi statement)",
+    "acc": "port",
+    "flag": "?",
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "st": "",
+    "stn": "",
+    "mt": [],
+    "media": [],
+    "lat": 29.69,
+    "lon": 48.8,
+    "id": "wildebeest-1223",
+    "name": "Wildebeest",
+    "date": "2026-12-23",
+    "outcome": "Targeted by a drone; material damage reported. No casualties reported.",
+    "notes": "Source: statement of Iraq's Office of the Commander-in-Chief of the Armed Forces, relayed by SeaNews and live reporting. No precise position published; placeholder is the Basra Oil Terminal area. Flag not stated.",
+    "src": [
+     {
+      "l": "SeaNews",
+      "u": "https://www.seanews.com.tr/article/three-tankers-hit-off-basra-in-a-day-export-status-disputed"
+     },
+     {
+      "l": "Kurdistan24",
+      "u": "https://www.kurdistan24.net/en/story/962337/third-oil-tanker-targeted-by-drone-in-iraqi-territorial-waters"
+     },
+     {
+      "l": "Gulf News (Iraqi authorities, UKMTO)",
+      "u": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+     }
+    ],
+    "area": "Iraqi territorial waters, ship-to-ship loading area off Basra Oil Terminal",
+    "vtype": "Oil tanker",
+    "weapon": "Drone; type not stated (Iraqi authorities)",
+    "dtype": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf"
+    ]
+   },
+   "approve": false,
+   "reject": false
+  },
+  {
+   "id": "stella-1223",
+   "found": "2026-12-24",
+   "summary": "Stella (Norwegian-flagged products tanker, IMO 9313761), 23 Dec (about 16:50 local), at anchor in the Basra ship-to-ship area, two drones; no casualties reported.",
+   "record": {
+    "imo": "9313761",
+    "time": "16:50 (local, per SeaNews)",
+    "acc": "approx",
+    "flag": "Norway",
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "st": "anchor",
+    "stn": "At anchor: anchored in the ship-to-ship transfer area, per Kurdistan24",
+    "mt": [],
+    "media": [],
+    "lat": 29.6,
+    "lon": 48.7,
+    "id": "stella-1223",
+    "name": "Stella",
+    "date": "2026-12-23",
+    "vtype": "Petroleum products tanker",
+    "outcome": "Targeted by drones while anchored in the ship-to-ship transfer area; no casualties reported. Damage not specified (SeaNews: material damage).",
+    "weapon": "Two drones; type not stated (Iraqi sources)",
+    "dtype": "?",
+    "notes": "Kurdistan24 (maritime source in Basra) gives the last position about 14 km southwest of Basra Oil Port; SeaNews says southwest of the port. Only Kurdistan24 and SeaNews report this ship in detail so far; check for an official statement. Position approximate, from distance and bearing. Flag per reports.",
+    "src": [
+     {
+      "l": "SeaNews",
+      "u": "https://www.seanews.com.tr/article/three-tankers-hit-off-basra-in-a-day-export-status-disputed"
+     },
+     {
+      "l": "Kurdistan24",
+      "u": "https://www.kurdistan24.net/en/story/962337/third-oil-tanker-targeted-by-drone-in-iraqi-territorial-waters"
+     }
+    ],
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf"
+    ]
+   },
+   "approve": false,
+   "reject": false
+  },
+  {
+   "id": "al-tarf-1224",
+   "found": "2026-12-24",
+   "summary": "MT Al Tarf (Nicaragua-flagged tanker, IMO 1066922) and an attached tug, 24 Dec, anchorage off Shinas (Oman), projectile; CONFLICT: UKMTO says the tug was hit and crew safe, India reports 2 Indian seafarers missing and 3 injured.",
+   "record": {
+    "imo": "1066922",
+    "time": "05:00 UTC (UKMTO 267-26)",
+    "acc": "region",
+    "flag": "Nicaragua",
+    "dead": "?",
+    "injured": "3 injured (Indian MEA); conflicting UKMTO report of crew safe",
+    "abandoned": "Partly: 9 crew evacuated ashore",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "st": "anchor",
+    "stn": "At anchor: anchored near Shinas, per UKMTO",
+    "mt": [],
+    "media": [],
+    "lat": 24.78,
+    "lon": 56.55,
+    "id": "al-tarf-1224",
+    "name": "Al Tarf (tug attached)",
+    "date": "2026-12-24",
+    "vtype": "Oil tanker (a tug attached to it reportedly took the hit)",
+    "outcome": "Struck by a projectile at anchor off Shinas. Casualty reports conflict: UKMTO (first report) said all crew safe and later corrected that a tug attached to the tanker was hit, not the tanker; India's Shipping Minister and Ministry of External Affairs report 2 Indian seafarers missing and 3 injured, with 8 Indian and 1 Bangladeshi crew evacuated ashore; Omani Coast Guard searching.",
+    "weapon": "Unidentified projectile (UKMTO, Indian government)",
+    "dtype": "Unknown",
+    "notes": "UNRESOLVED: whether the tanker, the tug, or both were hit, and the casualty figures (a social-media post cited by Daily Jagran gives 1 dead, 4 injured, a lead only). Crew count 13 does not reconcile with 8+1 evacuated, 3 injured and 2 missing. UKMTO times: warning 267-26, 05:00 UTC. Position is a placeholder in the Shinas anchorage area, not a reported position. A separate UKMTO warning 268-26 (tanker at anchor 22 nm north of Sohar, 11:00 UAE time, multiple casualties) may be the same event or a different ship; not added.",
+    "src": [
+     {
+      "l": "Gulf News (UKMTO 267-26, Indian Shipping Minister)",
+      "u": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222"
+     },
+     {
+      "l": "Daily Jagran (MEA, Shipping Minister)",
+      "u": "https://www.thedailyjagran.com/world/news/two-indian-seafarers-missing-after-tanker-mt-al-tarf-attacked-off-oman-coast-10341217"
+     },
+     {
+      "l": "SANA (UKMTO)",
+      "u": "https://sana.sy/en/middle-east/2371321/"
+     },
+     {
+      "l": "Daily Times (UKMTO, Reuters)",
+      "u": "https://dailytimes.com.pk/1601258/tanker-hit-by-projectile-near-shinas-in-oman/"
+     }
+    ],
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ]
+   },
+   "approve": false,
+   "reject": false
   }
  ]
 }

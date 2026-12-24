@@ -69,3 +69,4 @@
 
 2026-12-22: status when hit checked for 22 more ships; map redesign (heatmap, pins, name labels, land colour); Global Fishing Watch anchorage areas and nearest-anchorage line on ship pages; About updated.
 - 2026-12-23: Review run: 1 new pending incident (Fortune Gas, 18 December), no corrections to the page.
+- 2026-12-24: Review run: 6 new pending incidents (Ken G, Al Shamal, Floria, Wildebeest, Stella, Al Tarf), no corrections to the page. Oris Sofi captain reported found dead by Turkish press only; not changed.
