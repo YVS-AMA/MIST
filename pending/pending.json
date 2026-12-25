@@ -329,7 +329,7 @@
     "outcome": "Struck by an unknown projectile; all crew safe and accounted for. No environmental impact reported.",
     "weapon": "Unknown projectile (UKMTO)",
     "dtype": "Unknown",
-    "notes": "UKMTO (master's report) did not name the ship. Timing differs between sources: Middle East Monitor says it came about two hours after the LNG carrier hit off Khor Fakkan; Seatrade gives 06:30 for both. Time left blank. Position approximate, from distance and bearing.",
+    "notes": "UKMTO (master's report) did not name the ship. Timing differs between sources: Middle East Monitor says it came about two hours after the LNG carrier hit off Khor Fakkan; Seatrade gives 06:30 for both. Time left blank. Position approximate, from distance and bearing. Review 2026-12-25: Maersk says the ship is its container vessel Charlotte Maersk (at anchor, about 10 nm east of Khor Fakkan per Riviera/Marisks) and believes it was hit by debris of unknown origin, superficial damage, crew unharmed (Reuters via Dawn). Name and 'debris' account not applied: UKMTO reported a projectile hit; the shipowner statement may change the weapon classification. Decision needed on name and on whether debris counts as a weapon hit.",
     "src": [
      {
       "l": "Seatrade Maritime",
@@ -363,7 +363,8 @@
     "media": [],
     "st": "",
     "stn": ""
-   }
+   },
+   "hold": "Charlotte Maersk identification and 'debris' statement (Maersk via Reuters) unresolved; see notes. Do not approve until the user decides whether a debris hit meets the selection rules."
   },
   {
    "id": "tanker-sohar-1221",
@@ -911,6 +912,215 @@
    },
    "approve": false,
    "reject": false
+  },
+  {
+   "id": "elka-cosmos-1220",
+   "found": "2026-12-25",
+   "hold": "Only one source (Marisks, via Riviera) names the ship and gives casualties; UKMTO/Reuters report an unnamed tanker alongside the Jazan terminal. Position conflict (alongside vs 35 nm NW of Jizan) and unclear whether the ship or only the pier was hit. Re-check for a second independent source (owner, UKMTO warning 260-26 text, Saudi statement) naming the ship. Do not approve before then.",
+   "summary": "Elka Cosmos (tanker), 20 Dec, alongside Jazan refinery marine terminal (Saudi Arabia), explosion above deck, unknown projectile per UKMTO; 1 crew killed, 1 injured per Marisks only. HOLD: one source for name and casualties.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "elka-cosmos-1220",
+    "name": "Elka Cosmos",
+    "imo": "",
+    "date": "2026-12-20",
+    "time": "",
+    "area": "Alongside the Jazan refinery marine terminal, Saudi Arabia (Red Sea); no position published",
+    "lat": null,
+    "lon": null,
+    "acc": "unlocated",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Reported hit by an explosion above deck while alongside the Jazan terminal. Marisks (via Riviera) reports 1 crew member killed and 1 injured; extent of damage not disclosed.",
+    "weapon": "Unknown projectile (UKMTO); vessel reported an explosion above its deck",
+    "dtype": "Unknown",
+    "notes": "UKMTO (time-late report received 22 Dec, from the vessel) reports an unnamed tanker hit alongside the Jazan oil terminal; another UKMTO headline gives 35 nm northwest of Jizan for an incident on 20 Dec, so position is unresolved. Same day a Houthi projectile hit a pier at Jazan (Saudi Energy Ministry: 1 Filipino worker killed, 2 injured); Riviera says it is unconfirmed whether the ship explosion was linked. Name and casualties from Marisks only. Not located: no position published.",
+    "src": [
+     {
+      "l": "Devdiscourse (Reuters, UKMTO)",
+      "u": "https://www.devdiscourse.com/article/international/4024446-tanker-hit-on-sunday-by-unknown-projectile-alongside-saudi-jazan-oil-terminal-ukmto-says"
+     },
+     {
+      "l": "Baird Maritime",
+      "u": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-by-unknown-projectile-at-saudis-jazan-oil-terminal-full-impact-still-unknown"
+     },
+     {
+      "l": "Riviera (Marisks)",
+      "u": "https://www.rivieramm.com/news-content-hub/maersk-box-ship-reportedly-hit-tanker-crew-killed-and-injured-us-strikes-bulker-90962"
+     }
+    ],
+    "dead": "1 reported (Marisks only)",
+    "injured": "1 reported (Marisks only)",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Red Sea",
+    "seas": [
+     "Red Sea"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "berth",
+    "stn": "Berthed: alongside Jazan terminal, per UKMTO"
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "berthed",
+    "port_limits": "unknown",
+    "damage": "unknown; explosion above deck, extent not disclosed",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   }
+  },
+  {
+   "id": "ophelia-i-1222",
+   "found": "2026-12-25",
+   "hold": "Only local Iraqi reports (via Vanguard Tech, Gulf News, Marisks) of a drone strike and fire on 22 Dec; damage accounts conflict (fire vs smashed windows). Earlier hit on 20 Dec was debris from the SHT2 drone, not a direct hit. Re-check for UKMTO, Iraqi military or owner statement. Do not approve before then.",
+   "summary": "Ophelia I (tanker), 22 Dec, anchored in the Basra ship-to-ship area, drone reportedly caused a fire near the accommodation; no injuries. HOLD: local reports only, damage accounts conflict.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "ophelia-i-1222",
+    "name": "Ophelia I",
+    "imo": "",
+    "date": "2026-12-22",
+    "time": "",
+    "area": "Anchored in the ship-to-ship area off Khor Al Zubair / Basra, Iraqi waters; no position published",
+    "lat": null,
+    "lon": null,
+    "acc": "unlocated",
+    "flag": "Panama",
+    "vtype": "Tanker",
+    "outcome": "Reportedly hit by a drone; fire near the accommodation block brought under control; no injuries reported. Other accounts say only windows were broken.",
+    "weapon": "Drone (Marisks: UAV); not stated by official sources",
+    "dtype": "?",
+    "notes": "Iraqi local reports relayed by Vanguard Tech (Seatrade) and Gulf News; Marisks (Riviera) says UAV. On 20 Dec the ship was only hit by debris from the drone strike on SHT2 (no damage reported), which is a separate event and not recorded here. Flag from Gulf News; no IMO in sources.",
+    "src": [
+     {
+      "l": "Seatrade Maritime (Vanguard Tech, local reports)",
+      "u": "https://www.seatrade-maritime.com/security/two-ships-hit-off-basra-within-two-hours"
+     },
+     {
+      "l": "Gulf News (Iraqi media)",
+      "u": "https://gulfnews.com/world/mena/tanker-attacks-escalate-off-basra-as-drones-hit-iraqs-oil-shipping-hub-1.500793358"
+     },
+     {
+      "l": "Riviera (Marisks)",
+      "u": "https://www.rivieramm.com/news-content-hub/maersk-box-ship-reportedly-hit-tanker-crew-killed-and-injured-us-strikes-bulker-90962"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "anchor",
+    "stn": "At anchor: anchored in the STS area, per Marisks"
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "at anchor",
+    "port_limits": "unknown",
+    "damage": "damaged; fire near accommodation (reports conflict, possibly only broken windows)",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "remained afloat"
+   }
+  },
+  {
+   "id": "tanker-sohar-1224",
+   "found": "2026-12-25",
+   "hold": "One original source (UKMTO warning 268-26); Reuters, gCaptain and Cyprus Mail repeat it. Ship unnamed, casualty number not given. Possible overlap with Al Tarf (UKMTO 267-26, off Shinas): Reuters treats them as two tankers, but ship identities are not established. Re-check for a name, casualty figures and a second independent source before approval.",
+   "summary": "Unnamed tanker, 24 Dec, at anchor 22 nm north of Sohar (Oman), unknown projectile (UKMTO 268-26); 'multiple casualties', no figures. HOLD: one source family.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "tanker-sohar-1224",
+    "name": "Unnamed tanker (Sohar, 24 Dec)",
+    "imo": "",
+    "date": "2026-12-24",
+    "time": "07:00 UTC",
+    "area": "About 22 nm north of Sohar, Oman (reported distance and bearing; position not published)",
+    "lat": null,
+    "lon": null,
+    "acc": "unlocated",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Struck by an unknown projectile while at anchor; UKMTO reports multiple casualties (number and condition not given). No environmental impact reported.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "Reported by local authorities to UKMTO (warning 268-26, 07:00 UTC). Reuters/gCaptain report two tankers hit off Oman on 24 Dec (this one and the Al Tarf case off Shinas). Whether this is the same event as Al Tarf is not established. Not located: coordinates left empty.",
+    "src": [
+     {
+      "l": "UKMTO warning 268-26 (via DEFCONLevel)",
+      "u": "https://www.defconlevel.com/alert/2026-12-24-ukmto-warning-268-26-ukmto-warning-268-26-attack-incident-date-24-dec-2026-incident-time-7-00-am-utc-0700z-source"
+     },
+     {
+      "l": "gCaptain (Reuters, UKMTO)",
+      "u": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+     }
+    ],
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "anchor",
+    "stn": "At anchor, per UKMTO"
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "at anchor",
+    "port_limits": "unknown",
+    "damage": "unknown",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   }
   }
  ]
 }

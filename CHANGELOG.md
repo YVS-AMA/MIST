@@ -70,3 +70,4 @@
 2026-12-22: status when hit checked for 22 more ships; map redesign (heatmap, pins, name labels, land colour); Global Fishing Watch anchorage areas and nearest-anchorage line on ship pages; About updated.
 - 2026-12-23: Review run: 1 new pending incident (Fortune Gas, 18 December), no corrections to the page.
 - 2026-12-24: Review run: 6 new pending incidents (Ken G, Al Shamal, Floria, Wildebeest, Stella, Al Tarf), no corrections to the page. Oris Sofi captain reported found dead by Turkish press only; not changed.
+- 2026-12-25: Review run: 3 new pending incidents on hold (Elka Cosmos, Ophelia I, unnamed tanker off Sohar 24 Dec), no corrections to the page. Charlotte Maersk identification noted on the Khor Fakkan item. Oris Sofi captain found dead per Turkish press only (Baird, Gandul, Turkiye Today relay it, no official confirmation); not changed. Lilac missing figures still conflict (4 vs 7); not changed.
