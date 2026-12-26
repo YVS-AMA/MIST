@@ -916,8 +916,8 @@
   {
    "id": "elka-cosmos-1220",
    "found": "2026-12-25",
-   "hold": "Only one source (Marisks, via Riviera) names the ship and gives casualties; UKMTO/Reuters report an unnamed tanker alongside the Jazan terminal. Position conflict (alongside vs 35 nm NW of Jizan) and unclear whether the ship or only the pier was hit. Re-check for a second independent source (owner, UKMTO warning 260-26 text, Saudi statement) naming the ship. Do not approve before then.",
-   "summary": "Elka Cosmos (tanker), 20 Dec, alongside Jazan refinery marine terminal (Saudi Arabia), explosion above deck, unknown projectile per UKMTO; 1 crew killed, 1 injured per Marisks only. HOLD: one source for name and casualties.",
+   "hold": "Update 2026-12-26: a second independent source now names the ship (Maritime Executive citing Philippine DMW and PNA; Marisks/Riviera separately). Open for the user to decide: casualty conflict (1 killed + 1 injured per Marisks vs 2 injured per DMW; record keeps '?'), date (20 Dec) and position (alongside vs 35 nm NW of Jizan).",
+   "summary": "Elka Cosmos (tanker), 20 Dec, alongside Jazan refinery marine terminal (Saudi Arabia), explosion above deck, unknown projectile per UKMTO; 1 crew killed, 1 injured per Marisks only. HOLD: one source for name and casualties. Update 26 Dec: second source (Maritime Executive/DMW) names the ship; casualties conflict.",
    "approve": false,
    "reject": false,
    "record": {
@@ -935,7 +935,7 @@
     "outcome": "Reported hit by an explosion above deck while alongside the Jazan terminal. Marisks (via Riviera) reports 1 crew member killed and 1 injured; extent of damage not disclosed.",
     "weapon": "Unknown projectile (UKMTO); vessel reported an explosion above its deck",
     "dtype": "Unknown",
-    "notes": "UKMTO (time-late report received 22 Dec, from the vessel) reports an unnamed tanker hit alongside the Jazan oil terminal; another UKMTO headline gives 35 nm northwest of Jizan for an incident on 20 Dec, so position is unresolved. Same day a Houthi projectile hit a pier at Jazan (Saudi Energy Ministry: 1 Filipino worker killed, 2 injured); Riviera says it is unconfirmed whether the ship explosion was linked. Name and casualties from Marisks only. Not located: no position published.",
+    "notes": "UKMTO (time-late report received 22 Dec, from the vessel) reports an unnamed tanker hit alongside the Jazan oil terminal; another UKMTO headline gives 35 nm northwest of Jizan for an incident on 20 Dec, so position is unresolved. Same day a Houthi projectile hit a pier at Jazan (Saudi Energy Ministry: 1 Filipino worker killed, 2 injured); Riviera says it is unconfirmed whether the ship explosion was linked. Name and casualties from Marisks only. Not located: no position published. Review 2026-12-26: Maritime Executive (dated 23 Dec, citing the Philippines' Department of Migrant Workers and the Philippine News Agency) names Elka Cosmos (50,000 dwt product tanker, Greek-managed) as discharging cargo when a Houthi munition hit near the manifold, with two Filipino seafarers injured and no fatality. This conflicts with Marisks/Riviera (one killed, one injured); the initial Saudi report of one worker killed referred to a pier. MarEx does not state the date as 20 Dec.",
     "src": [
      {
       "l": "Devdiscourse (Reuters, UKMTO)",
@@ -948,6 +948,10 @@
      {
       "l": "Riviera (Marisks)",
       "u": "https://www.rivieramm.com/news-content-hub/maersk-box-ship-reportedly-hit-tanker-crew-killed-and-injured-us-strikes-bulker-90962"
+     },
+     {
+      "l": "Maritime Executive: Two seafarers injured in Houthi strike on Jizan (cites Philippine DMW, PNA)",
+      "u": "https://maritime-executive.com/article/two-seafarers-injured-in-houthi-strike-on-jizan"
      }
     ],
     "dead": "1 reported (Marisks only)",
@@ -1115,6 +1119,140 @@
    "extra": {
     "intent": "unknown",
     "status": "at anchor",
+    "port_limits": "unknown",
+    "damage": "unknown",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   }
+  },
+  {
+   "id": "tanker-jubail-1225",
+   "found": "2026-12-26",
+   "hold": "One original source (UKMTO warning 270-26); Reuters, ABC News and others repeat it. Ship unnamed. Re-check for a name, owner statement or a second independent source before approval.",
+   "summary": "Unnamed tanker, 25 Dec, about 66 nm NE of Al Jubail (Saudi Arabia), unknown projectile (UKMTO 270-26); fire extinguished, crew safe. HOLD: one source family.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "tanker-jubail-1225",
+    "name": "Unnamed tanker (Jubail, 25 Dec)",
+    "imo": "",
+    "date": "2026-12-25",
+    "time": "",
+    "area": "About 66 nm northeast of Al Jubail, Saudi Arabia, Persian Gulf (reported distance; bearing given only as northeast, position approximate)",
+    "lat": 27.81,
+    "lon": 50.54,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Struck by an unknown projectile and caught fire; fire extinguished, all crew safe, no environmental impact reported.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "Reported by UKMTO (warning 270-26) from a third-party report; ship unnamed, time of strike not published. Reuters, ABC News and others repeat the UKMTO notice. Position approximate: 66 nm on a northeast bearing from Al Jubail, calculated by the reviewer. Status when hit not stated.",
+    "src": [
+     {
+      "l": "UKMTO warning 270-26 (via Iran International)",
+      "u": "https://www.iranintl.com/en/202612251455"
+     },
+     {
+      "l": "PGSA.IO incident record (cites ABC News/UKMTO)",
+      "u": "https://pgsa.io/incidents/2026-12-25-tanker-struck-by-projectile-and-set-alight-northeast-of-jubail-saudi-arabia"
+     }
+    ],
+    "dead": "0",
+    "injured": "0",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "unknown",
+    "port_limits": "unknown",
+    "damage": "damaged: fire, extinguished",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   }
+  },
+  {
+   "id": "vessel-ras-isa-1225",
+   "found": "2026-12-26",
+   "hold": "Reuters (two Yemeni military sources) and Al Masirah are the only origins; the vessel is not named or typed, so merchant scope is unproven and casualties are one-sided. Re-check for vessel identity, an independent shipping source and casualty confirmation.",
+   "summary": "Unnamed vessel, 25 Dec, Ras Isa port (Yemen), air attack (weapon not stated); Houthi media report 2 killed, 10 wounded (unconfirmed). HOLD: one original source, vessel type unknown.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "vessel-ras-isa-1225",
+    "name": "Unnamed vessel (Ras Isa, 25 Dec)",
+    "imo": "",
+    "date": "2026-12-25",
+    "time": "",
+    "area": "Ras Isa port, Hodeidah governorate, Yemen (vessel reported unloading a fuel cargo)",
+    "lat": 15.17,
+    "lon": 42.6,
+    "acc": "port",
+    "flag": "?",
+    "vtype": "?",
+    "outcome": "Vessel struck in an air attack while reportedly unloading fuel; extent of damage unclear. Houthi-run Al Masirah TV reports two killed and ten wounded (preliminary, not independently confirmed; unclear whether crew or port workers).",
+    "weapon": "Air attack (weapon not stated)",
+    "dtype": "Unknown",
+    "notes": "Reuters cites two Yemeni military sources; Al Masirah TV (Houthi-run) gives the casualty toll and attributes the strike to Saudi Arabia, and the Saudi-led coalition's communication centre denied targeting civilians. No attribution recorded here. Vessel type, name and flag not published, so merchant scope is not established. Position is the Ras Isa port position used for Ruha Gas (sources place the incident inside the port).",
+    "src": [
+     {
+      "l": "Reuters via Business Recorder: Vessel struck at Yemen's Ras Isa port",
+      "u": "https://www.brecorder.com/news/40455370/vessel-struck-at-yemens-ras-isa-port"
+     },
+     {
+      "l": "Middle East Eye live blog (Al Masirah, Reuters, coalition statement)",
+      "u": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port"
+     }
+    ],
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Red Sea",
+    "seas": [
+     "Red Sea"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "unknown",
     "port_limits": "unknown",
     "damage": "unknown",
     "operational": "unknown",
