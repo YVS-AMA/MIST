@@ -5,24 +5,24 @@
    "id": "sht2-1220",
    "found": "2026-12-20",
    "summary": "SHT2, 20 Dec, Basra ship-to-ship area (Iraq), drone (type not stated); funnel hit, no casualties reported.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "sht2-1220",
     "name": "SHT2",
-    "imo": "",
+    "imo": "9275969",
     "date": "2026-12-20",
     "time": "13:55 local (10:55 UTC)",
-    "area": "Ship-to-ship loading area off Al Faw / Basra, Iraqi territorial waters",
-    "lat": 29.69,
-    "lon": 48.8,
-    "acc": "region",
+    "area": "22.5 nm south of Al Faw, Iraq",
+    "lat": 29.59,
+    "lon": 48.47,
+    "acc": "approx",
     "flag": "Marshall Islands",
     "vtype": "Oil tanker",
     "outcome": "Funnel hit by a drone. Iraqi authorities report no casualties and no material damage; UKMTO says the vessel was damaged.",
     "weapon": "Drone; type not stated (UKMTO: unknown projectile)",
     "dtype": "?",
-    "notes": "Iraq's Security Media Cell (via Anadolu) reports a drone of unknown origin hit the funnel of SHT2; debris fell on the tanker OPHELIA1, which was at anchor and is not listed separately. UKMTO separately reports a tanker hit by an unknown projectile 22.5 nm south of Al Faw after a third-party distress call; sources say it is unclear whether this is the same incident. Flag from Arab News only. Position is a placeholder for the Basra loading area.",
+    "notes": "Iraq's Security Media Cell (via Anadolu) reports a drone of unknown origin hit the funnel of SHT2; debris fell on the tanker OPHELIA1, which was at anchor and is not listed separately. UKMTO separately reports a tanker hit by an unknown projectile 22.5 nm south of Al Faw after a third-party distress call; sources say it is unclear whether this is the same incident. Flag from Arab News only. Position is a placeholder for the Basra loading area. Update 2026-12-26: IMO lists SHT2 as damaged, 22.5 nm south of Al Faw, which matches the UKMTO report. Position computed from that distance and bearing.",
     "src": [
      {
       "l": "Arab News",
@@ -39,6 +39,18 @@
      {
       "l": "TASS (UKMTO)",
       "u": "https://tass.com/world/2238499"
+     },
+     {
+      "l": "IMO, Middle East confirmed incidents (accessed 26 Dec 2026)",
+      "u": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+     },
+     {
+      "l": "Riviera (Marisks, Vanguard)",
+      "u": "https://www.rivieramm.com/news-content-hub/attacks-on-commercial-ships-again-spread-across-middle-eastern-waters-90947"
+     },
+     {
+      "l": "Open (Indian Shipping Minister)",
+      "u": "https://openthemagazine.com/world/40-indian-seafarers-safe-after-tanker-attacks-near-iraq-and-in-red-sea-as-maritime-threats-grow"
      }
     ],
     "dead": "None reported",
@@ -64,16 +76,26 @@
     "seas": [
      "Persian Gulf"
     ]
-   }
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "unknown",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   },
+   "basis": "Approved by the user 2026-12-26. Independent sources: Iraqi Security Media Cell, IMO, Indian government, Marisks/Vanguard."
   },
   {
-   "id": "unnamed-bulk-carrier-1220",
+   "id": "dara-1220",
    "found": "2026-12-21",
-   "summary": "Unnamed bulk carrier, 20 Dec (21:45 UTC), Strait of Hormuz, unknown projectile (UKMTO); fire, no casualties reported.",
-   "approve": false,
+   "summary": "Dara: Unnamed bulk carrier, 20 Dec (21:45 UTC), Strait of Hormuz, unknown projectile (UKMTO); fire, no casualties reported.",
+   "approve": true,
    "reject": false,
    "record": {
-    "imo": "",
+    "imo": "9250244",
     "time": "21:45 UTC",
     "dead": "None reported",
     "injured": "None reported",
@@ -90,23 +112,23 @@
     "dcount": "0/?",
     "icount": "0/?",
     "acount": "?",
-    "st": "",
-    "stn": "",
+    "st": "way",
+    "stn": "Underway: transiting outbound, per Marisks (Riviera)",
     "mt": [],
     "media": [],
-    "id": "unnamed-bulk-carrier-1220",
-    "name": "Unnamed bulk carrier",
+    "id": "dara-1220",
+    "name": "Dara",
     "date": "2026-12-20",
-    "area": "Strait of Hormuz (no distance or bearing published)",
-    "lat": 26.5,
-    "lon": 56.5,
-    "acc": "region",
-    "flag": "?",
+    "area": "17 nm northeast of Khasab, Oman",
+    "lat": 26.38,
+    "lon": 56.47,
+    "acc": "approx",
+    "flag": "Liberia",
     "vtype": "Bulk carrier",
     "outcome": "Struck on the starboard quarter; fire on board. No casualties or environmental impact reported.",
     "weapon": "Unknown projectile (UKMTO)",
     "dtype": "Unknown",
-    "notes": "UKMTO (advisory 256-26, via Gulf News) did not name the ship; time 21:45 UTC as given by Gulf News. Reuters/UKMTO: master reported the strike; fire started. One outlet captions a photo with the Thai-flagged Mayuree Naree, but the caption is a file photo and the identity is not confirmed, so no name is used. Position is a placeholder.",
+    "notes": "UKMTO (advisory 256-26, via Gulf News) did not name the ship; time 21:45 UTC as given by Gulf News. Reuters/UKMTO: master reported the strike; fire started. One outlet captions a photo with the Thai-flagged Mayuree Naree, but the caption is a file photo and the identity is not confirmed, so no name is used. Position is a placeholder. Update 2026-12-26: Marisks (via Riviera) identifies the ship as Dara and reports a UAV strike that left it without propulsion; IMO lists DARA, 17 nm northeast of Khasab. Weapon stays Unknown because UKMTO says projectile. Position computed from the IMO distance and bearing.",
     "src": [
      {
       "l": "Gulf News (UKMTO)",
@@ -119,14 +141,32 @@
      {
       "l": "Channels Television",
       "u": "https://channelstv.com/2026/12/21/global-oil-supply-disrupted-as-two-vessels-struck-set-ablaze-in-hormuz"
+     },
+     {
+      "l": "IMO, Middle East confirmed incidents (accessed 26 Dec 2026)",
+      "u": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+     },
+     {
+      "l": "Riviera (Marisks)",
+      "u": "https://www.rivieramm.com/news-content-hub/maersk-box-ship-reportedly-hit-tanker-crew-killed-and-injured-us-strikes-bulker-90962"
      }
     ],
-    "sea": "Gulf of Oman",
+    "sea": "Persian Gulf",
     "seas": [
-     "Gulf of Oman",
+     "Persian Gulf",
      "Strait of Hormuz"
     ]
-   }
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "underway",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "no",
+    "towed": "unknown",
+    "fate": "unknown"
+   },
+   "basis": "Approved by the user 2026-12-26. Independent sources: UKMTO, Marisks, IMO."
   },
   {
    "id": "unnamed-tanker-hormuz-1220",
@@ -184,7 +224,8 @@
      "Gulf of Oman",
      "Strait of Hormuz"
     ]
-   }
+   },
+   "hold": "Possible duplicate of sheng-hai-long-1220. UKMTO is the only source. Do not approve unless shown to be a different ship."
   },
   {
    "id": "ruha-gas-1219",
@@ -251,12 +292,12 @@
    "id": "gaslog-greece-1222",
    "found": "2026-12-22",
    "summary": "GasLog Greece (LNG carrier), 22 Dec, 7 nm SE of Khor Fakkan (UAE), unknown projectile (UKMTO); fire extinguished, crew accounted for.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "gaslog-greece-1222",
     "name": "GasLog Greece",
-    "imo": "",
+    "imo": "9687019",
     "date": "2026-12-22",
     "time": "06:30 UTC",
     "area": "About 7 nm southeast of Khor Fakkan, UAE (Fujairah anchorage area)",
@@ -268,7 +309,7 @@
     "outcome": "Struck on the port side; fire on board, later extinguished. All crew accounted for; extent of damage unknown.",
     "weapon": "Unknown projectile (UKMTO)",
     "dtype": "Unknown",
-    "notes": "UKMTO did not name the ship; Seatrade Maritime reports that Vanguard Tech identified it as the Bermuda-flagged GasLog Greece (name and flag from that one source). Seatrade says it was reportedly involved in a ship-to-ship transfer when hit; status when hit left blank because it is not clearly stated. Position approximate, from distance and bearing; time 06:30 as given by Seatrade and Türkiye Today (UKMTO notice gives no time).",
+    "notes": "UKMTO did not name the ship; Seatrade Maritime reports that Vanguard Tech identified it as the Bermuda-flagged GasLog Greece (name and flag from that one source). Seatrade says it was reportedly involved in a ship-to-ship transfer when hit; status when hit left blank because it is not clearly stated. Position approximate, from distance and bearing; time 06:30 as given by Seatrade and Türkiye Today (UKMTO notice gives no time). Update 2026-12-26: Owner statement (GasLog) and IMO confirm the ship name and hit.",
     "src": [
      {
       "l": "Seatrade Maritime",
@@ -281,63 +322,14 @@
      {
       "l": "Türkiye Today (UKMTO)",
       "u": "https://www.turkiyetoday.com/region/tankers-hit-off-khor-fakkan-at-basra-as-gulf-shipping-attacks-mount-3235038"
-     }
-    ],
-    "dead": "None reported",
-    "injured": "None reported",
-    "abandoned": "?",
-    "sunk": "?",
-    "towed": "?",
-    "f": {
-     "sunk": 0,
-     "dead": 0,
-     "inj": 0,
-     "ab": 0,
-     "tow": 0
-    },
-    "dcount": "0/?",
-    "icount": "0/?",
-    "acount": "?",
-    "sea": "Gulf of Oman",
-    "seas": [
-     "Gulf of Oman"
-    ],
-    "mt": [],
-    "media": [],
-    "st": "",
-    "stn": ""
-   }
-  },
-  {
-   "id": "cargo-ship-khor-fakkan-1222",
-   "found": "2026-12-22",
-   "summary": "Unnamed cargo ship, 22 Dec, 10 nm E of Khor Fakkan (UAE), unknown projectile (UKMTO); crew safe.",
-   "approve": false,
-   "reject": false,
-   "record": {
-    "id": "cargo-ship-khor-fakkan-1222",
-    "name": "Unnamed cargo ship (Khor Fakkan)",
-    "imo": "",
-    "date": "2026-12-22",
-    "time": "",
-    "area": "About 10 nm east of Khor Fakkan, UAE (Gulf of Oman)",
-    "lat": 25.34,
-    "lon": 56.54,
-    "acc": "approx",
-    "flag": "?",
-    "vtype": "Cargo ship",
-    "outcome": "Struck by an unknown projectile; all crew safe and accounted for. No environmental impact reported.",
-    "weapon": "Unknown projectile (UKMTO)",
-    "dtype": "Unknown",
-    "notes": "UKMTO (master's report) did not name the ship. Timing differs between sources: Middle East Monitor says it came about two hours after the LNG carrier hit off Khor Fakkan; Seatrade gives 06:30 for both. Time left blank. Position approximate, from distance and bearing. Review 2026-12-25: Maersk says the ship is its container vessel Charlotte Maersk (at anchor, about 10 nm east of Khor Fakkan per Riviera/Marisks) and believes it was hit by debris of unknown origin, superficial damage, crew unharmed (Reuters via Dawn). Name and 'debris' account not applied: UKMTO reported a projectile hit; the shipowner statement may change the weapon classification. Decision needed on name and on whether debris counts as a weapon hit.",
-    "src": [
-     {
-      "l": "Seatrade Maritime",
-      "u": "https://www.seatrade-maritime.com/security/gaslog-lng-carrier-hit-off-khor-fakkan"
      },
      {
-      "l": "Middle East Monitor (UKMTO, Anadolu)",
-      "u": "https://www.middleeastmonitor.com/20261222-2-vessels-struck-by-unidentified-projectiles-off-uae-coast-within-2-hours-uk-maritime-agency/"
+      "l": "IMO, Middle East confirmed incidents (accessed 26 Dec 2026)",
+      "u": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+     },
+     {
+      "l": "GasLog statement",
+      "u": "https://www.gaslogltd.com/statement-regarding-the-incident-on-gaslog-greece/"
      }
     ],
     "dead": "None reported",
@@ -364,38 +356,55 @@
     "st": "",
     "stn": ""
    },
-   "hold": "Charlotte Maersk identification and 'debris' statement (Maersk via Reuters) unresolved; see notes. Do not approve until the user decides whether a debris hit meets the selection rules."
+   "extra": {
+    "intent": "unknown",
+    "status": "unknown",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   },
+   "basis": "Approved by the user 2026-12-26. Independent sources: GasLog, UKMTO, IMO."
   },
   {
-   "id": "tanker-sohar-1221",
+   "id": "charlotte-maersk-1222",
    "found": "2026-12-22",
-   "summary": "Unnamed tanker, 21 Dec, 8 nm N of Sohar (Oman), unknown projectile (UKMTO); crew safe.",
+   "summary": "Charlotte Maersk: Unnamed cargo ship, 22 Dec, 10 nm E of Khor Fakkan (UAE), unknown projectile (UKMTO); crew safe.",
    "approve": false,
    "reject": false,
    "record": {
-    "id": "tanker-sohar-1221",
-    "name": "Unnamed tanker (Sohar)",
-    "imo": "",
-    "date": "2026-12-21",
-    "time": "09:55 UTC",
-    "area": "About 8 nm north of Sohar, Oman",
-    "lat": 24.5,
-    "lon": 56.75,
+    "id": "charlotte-maersk-1222",
+    "name": "Charlotte Maersk",
+    "imo": "9245744",
+    "date": "2026-12-22",
+    "time": "",
+    "area": "About 10 nm east of Khor Fakkan, UAE (Gulf of Oman)",
+    "lat": 25.34,
+    "lon": 56.54,
     "acc": "approx",
-    "flag": "?",
-    "vtype": "Tanker",
-    "outcome": "Struck by an unknown projectile; crew safe. Extent of damage and environmental impact unknown.",
+    "flag": "Denmark",
+    "vtype": "Container ship",
+    "outcome": "Struck by an unknown projectile; all crew safe and accounted for. No environmental impact reported.",
     "weapon": "Unknown projectile (UKMTO)",
     "dtype": "Unknown",
-    "notes": "UKMTO did not name the ship; reported by the company security officer. Time 09:55 UTC from Gulf News. Position approximate, from distance and bearing. Review 2026-12-23: Riviera names this ship as Bani Yas (ADNOC L&S tanker, Liberia-flagged); single source, so the name is not used.",
+    "notes": "UKMTO (master's report) did not name the ship. Timing differs between sources: Middle East Monitor says it came about two hours after the LNG carrier hit off Khor Fakkan; Seatrade gives 06:30 for both. Time left blank. Position approximate, from distance and bearing. Review 2026-12-25: Maersk says the ship is its container vessel Charlotte Maersk (at anchor, about 10 nm east of Khor Fakkan per Riviera/Marisks) and believes it was hit by debris of unknown origin, superficial damage, crew unharmed (Reuters via Dawn). Name and 'debris' account not applied: UKMTO reported a projectile hit; the shipowner statement may change the weapon classification. Decision needed on name and on whether debris counts as a weapon hit. Update 2026-12-26: IMO lists CHARLOTTE MAERSK, damaged, 10 nm east of Khor Fakkan; Maersk also names the ship, so the name is applied. The hold on the debris account still applies.",
     "src": [
      {
-      "l": "Gulf News (UKMTO)",
-      "u": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905"
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/gaslog-lng-carrier-hit-off-khor-fakkan"
      },
      {
-      "l": "Türkiye Today (UKMTO)",
-      "u": "https://www.turkiyetoday.com/region/tankers-hit-off-khor-fakkan-at-basra-as-gulf-shipping-attacks-mount-3235038"
+      "l": "Middle East Monitor (UKMTO, Anadolu)",
+      "u": "https://www.middleeastmonitor.com/20261222-2-vessels-struck-by-unidentified-projectiles-off-uae-coast-within-2-hours-uk-maritime-agency/"
+     },
+     {
+      "l": "IMO, Middle East confirmed incidents (accessed 26 Dec 2026)",
+      "u": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+     },
+     {
+      "l": "Riviera (Marisks)",
+      "u": "https://www.rivieramm.com/news-content-hub/maersk-box-ship-reportedly-hit-tanker-crew-killed-and-injured-us-strikes-bulker-90962"
      }
     ],
     "dead": "None reported",
@@ -419,9 +428,98 @@
     ],
     "mt": [],
     "media": [],
-    "st": "",
-    "stn": ""
+    "st": "anchor",
+    "stn": "At anchor: per Marisks (Riviera)"
+   },
+   "hold": "Name confirmed (Maersk, IMO). Maersk believes the ship was hit by debris of unknown origin; UKMTO reported a projectile. Do not approve until the user decides whether a debris hit meets the selection rules.",
+   "extra": {
+    "intent": "unknown",
+    "status": "at anchor",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
    }
+  },
+  {
+   "id": "bani-yas-1221",
+   "found": "2026-12-22",
+   "summary": "Bani Yas: Unnamed tanker, 21 Dec, 8 nm N of Sohar (Oman), unknown projectile (UKMTO); crew safe.",
+   "approve": true,
+   "reject": false,
+   "record": {
+    "id": "bani-yas-1221",
+    "name": "Bani Yas",
+    "imo": "9487249",
+    "date": "2026-12-21",
+    "time": "09:55 UTC",
+    "area": "About 8 nm north of Sohar, Oman",
+    "lat": 24.5,
+    "lon": 56.75,
+    "acc": "approx",
+    "flag": "Liberia",
+    "vtype": "Tanker",
+    "outcome": "Struck by an unknown projectile; crew safe. Extent of damage and environmental impact unknown.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "UKMTO did not name the ship; reported by the company security officer. Time 09:55 UTC from Gulf News. Position approximate, from distance and bearing. Review 2026-12-23: Riviera names this ship as Bani Yas (ADNOC L&S tanker, Liberia-flagged); single source, so the name is not used. Update 2026-12-26: Ship identified as Bani Yas by IMO, India's Shipping Minister and Vanguard; India reports it was hit at Sohar anchorage.",
+    "src": [
+     {
+      "l": "Gulf News (UKMTO)",
+      "u": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905"
+     },
+     {
+      "l": "Türkiye Today (UKMTO)",
+      "u": "https://www.turkiyetoday.com/region/tankers-hit-off-khor-fakkan-at-basra-as-gulf-shipping-attacks-mount-3235038"
+     },
+     {
+      "l": "IMO, Middle East confirmed incidents (accessed 26 Dec 2026)",
+      "u": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+     },
+     {
+      "l": "Gulf News (Indian Shipping Minister)",
+      "u": "https://gulfnews.com/world/asia/india/india-confirms-all-30-indian-seafarers-safe-after-two-tankers-hit-by-projectiles-1.500792872"
+     },
+     {
+      "l": "Seatrade Maritime (Vanguard)",
+      "u": "https://www.seatrade-maritime.com/security/andoc-tanker-attacked-off-sohar"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "anchor",
+    "stn": "At anchor: Sohar anchorage, per India's Shipping Minister"
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "at anchor",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   },
+   "basis": "Approved by the user 2026-12-26. Independent sources: UKMTO, Indian government, IMO, Vanguard."
   },
   {
    "id": "tanker-faw-1221",
@@ -488,24 +586,24 @@
    "id": "trident-9-1222",
    "found": "2026-12-22",
    "summary": "Trident 9 (tanker), 22 Dec, Iraqi waters off Basra, projectile (type not stated); bridge hit, suspected unexploded ordnance on deck. Single naming source.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "trident-9-1222",
     "name": "Trident 9",
-    "imo": "",
+    "imo": "9241607",
     "date": "2026-12-22",
     "time": "12:36 (time zone not stated)",
-    "area": "Iraqi territorial waters (Basra area), no position published",
-    "lat": 29.7,
-    "lon": 48.8,
-    "acc": "region",
+    "area": "Near Basrah Oil Terminal, Iraq",
+    "lat": null,
+    "lon": null,
+    "acc": "unlocated",
     "flag": "?",
     "vtype": "Tanker",
     "outcome": "Hit on the right side of the bridge; a suspicious object, thought to be unexploded ordnance, was found on deck near the pump room. Casualties not stated.",
     "weapon": "Unknown projectile; type not stated",
     "dtype": "Unknown",
-    "notes": "Only Seatrade Maritime names the ship, citing the Office of the Commander-in-Chief of Iraq's Armed Forces. Türkiye Today reports, from Iraq's Security Media Cell, an unnamed oil tanker hit by an unknown projectile at Basra on 22 December; it is probably the same ship, but no source links the two. Position is a placeholder. Please confirm before approving. Review 2026-12-23: tafs.uz (citing UKMTO via Anadolu and Iraq's Media Security Center via INA) also names MT Trident 9 and says Iraq reports a drone; UKMTO reports an unidentified projectile on the starboard side at 09:36 GMT near Basrah Oil Terminal; no damage or casualties reported. Whether the UKMTO and Iraqi reports are the same ship is still unclear.",
+    "notes": "Only Seatrade Maritime names the ship, citing the Office of the Commander-in-Chief of Iraq's Armed Forces. Türkiye Today reports, from Iraq's Security Media Cell, an unnamed oil tanker hit by an unknown projectile at Basra on 22 December; it is probably the same ship, but no source links the two. Position is a placeholder. Please confirm before approving. Review 2026-12-23: tafs.uz (citing UKMTO via Anadolu and Iraq's Media Security Center via INA) also names MT Trident 9 and says Iraq reports a drone; UKMTO reports an unidentified projectile on the starboard side at 09:36 GMT near Basrah Oil Terminal; no damage or casualties reported. Whether the UKMTO and Iraqi reports are the same ship is still unclear. Update 2026-12-26: IMO lists TRIDENT 9 as damaged near Basrah Oil Terminal. The match with the unnamed UKMTO report rests on time and place. Placeholder position removed.",
     "src": [
      {
       "l": "Seatrade Maritime",
@@ -514,6 +612,14 @@
      {
       "l": "Türkiye Today (Iraq Security Media Cell)",
       "u": "https://www.turkiyetoday.com/region/tankers-hit-off-khor-fakkan-at-basra-as-gulf-shipping-attacks-mount-3235038"
+     },
+     {
+      "l": "IMO, Middle East confirmed incidents (accessed 26 Dec 2026)",
+      "u": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+     },
+     {
+      "l": "Anadolu (UKMTO, Iraqi Security Media Cell)",
+      "u": "https://aa.com.tr/en/middle-east/uk-maritime-agency-confirms-report-of-tanker-attack-near-iraq-s-basra-oil-terminal/4167909"
      }
     ],
     "dead": "?",
@@ -539,7 +645,17 @@
     "media": [],
     "st": "",
     "stn": ""
-   }
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "unknown",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   },
+   "basis": "Approved by the user 2026-12-26. Independent sources: Iraqi Security Media Cell, IMO, UKMTO."
   },
   {
    "id": "ken-g-1222",
@@ -579,7 +695,7 @@
     "outcome": "Disabled by a US military aircraft enforcing the blockade (CENTCOM); propulsion disabled, fire on board. 13 of 23 crew rescued by the Indian-flagged Desh Mahima; 10 stayed aboard to fight the fire. No crew harmed, per CENTCOM.",
     "weapon": "Precision munitions (US aircraft, per CENTCOM)",
     "dtype": "Unknown",
-    "notes": "CENTCOM says the ship had left Bandar Abbas and ignored repeated warnings. UKMTO advisory 263-26 logged the incident (18:12 UTC per Gulf News); India's Shipping Minister reported the crew rescue. Marine Insight gives 22:12 local time; the two time statements are not reconciled, so time is left blank. Gulf News (23 Dec) says only 'projectile' and does not name who struck. IMO not in sources. Same pattern as Fogas and Pacific Archer.",
+    "notes": "CENTCOM says the ship had left Bandar Abbas and ignored repeated warnings. UKMTO advisory 263-26 logged the incident (18:12 UTC per Gulf News); India's Shipping Minister reported the crew rescue. Marine Insight gives 22:12 local time; the two time statements are not reconciled, so time is left blank. Gulf News (23 Dec) says only 'projectile' and does not name who struck. IMO not in sources. Same pattern as Fogas and Pacific Archer. Update 2026-12-26: Approved on CENTCOM's statement and UKMTO/Indian government reporting. Not in the IMO list.",
     "src": [
      {
       "l": "gCaptain (CENTCOM statement)",
@@ -603,15 +719,25 @@
      "Gulf of Oman"
     ]
    },
-   "approve": false,
-   "reject": false
+   "approve": true,
+   "reject": false,
+   "extra": {
+    "intent": "deliberate",
+    "status": "unknown",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "no",
+    "towed": "unknown",
+    "fate": "unknown"
+   },
+   "basis": "Approved by the user 2026-12-26. Independent sources: CENTCOM, UKMTO, Indian government."
   },
   {
    "id": "al-shamal-1222",
    "found": "2026-12-24",
    "summary": "Al Shamal (Nakilat LNG carrier), 22 Dec (12:30 UTC), Arabian Gulf, unidentified object/projectile; damaged, no crew injured.",
    "record": {
-    "imo": "",
+    "imo": "9360893",
     "time": "12:30 UTC",
     "acc": "unlocated",
     "flag": "?",
@@ -644,7 +770,7 @@
     "outcome": "Hit by an unidentified object; damaged, extent and any pollution under assessment. No crew injured.",
     "weapon": "Unidentified object or projectile (Nakilat, UKMTO)",
     "dtype": "Unknown",
-    "notes": "Time from UKMTO via Gulf News. Nakilat statement (22 Dec): no crew injured, damage being assessed. Qatar's Foreign Ministry blamed Iran; MIST does not record attribution. Some outlets date the Qatari statement 23 Dec; the incident date is 22 Dec per Nakilat and UKMTO. Possible overlap with the UKMTO 'time-late' LNG tanker report in the Arabian Gulf (reported 23 Dec) is likely the same ship, not confirmed.",
+    "notes": "Time from UKMTO via Gulf News. Nakilat statement (22 Dec): no crew injured, damage being assessed. Qatar's Foreign Ministry blamed Iran; MIST does not record attribution. Some outlets date the Qatari statement 23 Dec; the incident date is 22 Dec per Nakilat and UKMTO. Possible overlap with the UKMTO 'time-late' LNG tanker report in the Arabian Gulf (reported 23 Dec) is likely the same ship, not confirmed. Update 2026-12-26: IMO lists AL SHAMAL as damaged.",
     "src": [
      {
       "l": "Qatar Tribune (Nakilat statement)",
@@ -661,6 +787,10 @@
      {
       "l": "Newsquawk (UKMTO)",
       "u": "https://www.newsquawk.com/headlines/ukmto-has-received-a-time-late-report-of-an-incident-in-the-arabian-gulf-the-master-of-an-lng-tanker-has-reported-being-struck-by-unknown-projectile"
+     },
+     {
+      "l": "IMO, Middle East confirmed incidents (accessed 26 Dec 2026)",
+      "u": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
      }
     ],
     "sea": "Persian Gulf",
@@ -668,8 +798,18 @@
      "Persian Gulf"
     ]
    },
-   "approve": false,
-   "reject": false
+   "approve": true,
+   "reject": false,
+   "extra": {
+    "intent": "unknown",
+    "status": "unknown",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   },
+   "basis": "Approved by the user 2026-12-26. Independent sources: Nakilat, UKMTO, Qatar government, IMO."
   },
   {
    "id": "floria-1223",
@@ -678,7 +818,7 @@
    "record": {
     "imo": "",
     "time": "13:45 (local, per Iraqi statement)",
-    "acc": "port",
+    "acc": "unlocated",
     "flag": "?",
     "dead": "None reported",
     "injured": "None reported",
@@ -695,17 +835,17 @@
     "dcount": "?",
     "icount": "?",
     "acount": "?",
-    "st": "",
-    "stn": "",
+    "st": "anchor",
+    "stn": "At anchor: Bravo waiting area, per Iraqi Security Media Cell (Marine Insight)",
     "mt": [],
     "media": [],
-    "lat": 29.69,
-    "lon": 48.8,
+    "lat": null,
+    "lon": null,
     "id": "floria-1223",
     "name": "Floria",
     "date": "2026-12-23",
     "outcome": "Hit by a drone; minor material damage. No casualties reported.",
-    "notes": "Source: statement of Iraq's Office of the Commander-in-Chief of the Armed Forces, relayed by SeaNews and live reporting. Name spelt 'Floria' and 'Flora' in different sources. UKMTO reported an unnamed tanker hit by an unknown projectile south of Basra at 10:48 UTC on 23 Dec (13:48 local, minor damage, crew safe, still operational); this is very probably the same ship, not confirmed. Position is a placeholder for the Basra Oil Terminal area.",
+    "notes": "Source: statement of Iraq's Office of the Commander-in-Chief of the Armed Forces, relayed by SeaNews and live reporting. Name spelt 'Floria' and 'Flora' in different sources. UKMTO reported an unnamed tanker hit by an unknown projectile south of Basra at 10:48 UTC on 23 Dec (13:48 local, minor damage, crew safe, still operational); this is very probably the same ship, not confirmed. Position is a placeholder for the Basra Oil Terminal area. Update 2026-12-26: IMO lists FLORA (IMO 9291286) on 23 December but places it in the Gulf of Oman, so it is not used as corroboration and the IMO number is not applied. The match with the unnamed UKMTO report rests on time and place. Placeholder position removed.",
     "src": [
      {
       "l": "SeaNews",
@@ -718,6 +858,10 @@
      {
       "l": "Gulf News (Iraqi authorities, UKMTO)",
       "u": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+     },
+     {
+      "l": "Marine Insight (Iraqi Security Media Cell)",
+      "u": "https://www.marineinsight.com/oil-tankers-drone-attacks-basra-iraq/"
      }
     ],
     "area": "Iraqi territorial waters, south of the Basra Oil Terminal",
@@ -729,8 +873,18 @@
      "Persian Gulf"
     ]
    },
-   "approve": false,
-   "reject": false
+   "approve": true,
+   "reject": false,
+   "extra": {
+    "intent": "unknown",
+    "status": "at anchor",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   },
+   "basis": "Approved by the user 2026-12-26. Independent sources: Iraqi authorities, UKMTO."
   },
   {
    "id": "wildebeest-1223",
@@ -830,7 +984,7 @@
     "outcome": "Targeted by drones while anchored in the ship-to-ship transfer area; no casualties reported. Damage not specified (SeaNews: material damage).",
     "weapon": "Two drones; type not stated (Iraqi sources)",
     "dtype": "?",
-    "notes": "Kurdistan24 (maritime source in Basra) gives the last position about 14 km southwest of Basra Oil Port; SeaNews says southwest of the port. Only Kurdistan24 and SeaNews report this ship in detail so far; check for an official statement. Position approximate, from distance and bearing. Flag per reports.",
+    "notes": "Kurdistan24 (maritime source in Basra) gives the last position about 14 km southwest of Basra Oil Port; SeaNews says southwest of the port. Only Kurdistan24 and SeaNews report this ship in detail so far; check for an official statement. Position approximate, from distance and bearing. Flag per reports. Update 2026-12-26: Iraqi News Agency names Stella among the three tankers, and an Iraqi military official confirmed damage (Marine Insight), in addition to the maritime source in Basra. Not in the IMO list.",
     "src": [
      {
       "l": "SeaNews",
@@ -839,15 +993,34 @@
      {
       "l": "Kurdistan24",
       "u": "https://www.kurdistan24.net/en/story/962337/third-oil-tanker-targeted-by-drone-in-iraqi-territorial-waters"
+     },
+     {
+      "l": "News of Bahrain (Iraqi News Agency)",
+      "u": "https://www.newsofbahrain.com/en/article/three-tankers-hit-off-basra"
+     },
+     {
+      "l": "Marine Insight",
+      "u": "https://www.marineinsight.com/oil-tankers-drone-attacks-basra-iraq/"
      }
     ],
     "sea": "Persian Gulf",
     "seas": [
      "Persian Gulf"
-    ]
+    ],
+    "area": "Basra ship-to-ship transfer area, about 14 km southwest of Basra Oil Port, Iraq"
    },
-   "approve": false,
-   "reject": false
+   "approve": true,
+   "reject": false,
+   "extra": {
+    "intent": "unknown",
+    "status": "at anchor",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   },
+   "basis": "Approved by the user 2026-12-26. Independent sources: Iraqi authorities, maritime source in Basra."
   },
   {
    "id": "al-tarf-1224",
@@ -856,37 +1029,37 @@
    "record": {
     "imo": "1066922",
     "time": "05:00 UTC (UKMTO 267-26)",
-    "acc": "region",
+    "acc": "unlocated",
     "flag": "Nicaragua",
     "dead": "?",
-    "injured": "3 injured (Indian MEA); conflicting UKMTO report of crew safe",
+    "injured": "3 injured; 2 missing (IMO, Indian government)",
     "abandoned": "Partly: 9 crew evacuated ashore",
     "sunk": "?",
     "towed": "?",
     "f": {
      "sunk": 0,
      "dead": 0,
-     "inj": 0,
+     "inj": 1,
      "ab": 0,
      "tow": 0
     },
     "dcount": "?",
-    "icount": "?",
+    "icount": "3/?",
     "acount": "?",
     "st": "anchor",
     "stn": "At anchor: anchored near Shinas, per UKMTO",
     "mt": [],
     "media": [],
-    "lat": 24.78,
-    "lon": 56.55,
+    "lat": null,
+    "lon": null,
     "id": "al-tarf-1224",
-    "name": "Al Tarf (tug attached)",
+    "name": "Al Tarf",
     "date": "2026-12-24",
-    "vtype": "Oil tanker (a tug attached to it reportedly took the hit)",
+    "vtype": "Oil tanker",
     "outcome": "Struck by a projectile at anchor off Shinas. Casualty reports conflict: UKMTO (first report) said all crew safe and later corrected that a tug attached to the tanker was hit, not the tanker; India's Shipping Minister and Ministry of External Affairs report 2 Indian seafarers missing and 3 injured, with 8 Indian and 1 Bangladeshi crew evacuated ashore; Omani Coast Guard searching.",
     "weapon": "Unidentified projectile (UKMTO, Indian government)",
     "dtype": "Unknown",
-    "notes": "UNRESOLVED: whether the tanker, the tug, or both were hit, and the casualty figures (a social-media post cited by Daily Jagran gives 1 dead, 4 injured, a lead only). Crew count 13 does not reconcile with 8+1 evacuated, 3 injured and 2 missing. UKMTO times: warning 267-26, 05:00 UTC. Position is a placeholder in the Shinas anchorage area, not a reported position. A separate UKMTO warning 268-26 (tanker at anchor 22 nm north of Sohar, 11:00 UAE time, multiple casualties) may be the same event or a different ship; not added.",
+    "notes": "UNRESOLVED: whether the tanker, the tug, or both were hit, and the casualty figures (a social-media post cited by Daily Jagran gives 1 dead, 4 injured, a lead only). Crew count 13 does not reconcile with 8+1 evacuated, 3 injured and 2 missing. UKMTO times: warning 267-26, 05:00 UTC. Position is a placeholder in the Shinas anchorage area, not a reported position. A separate UKMTO warning 268-26 (tanker at anchor 22 nm north of Sohar, 11:00 UAE time, multiple casualties) may be the same event or a different ship; not added. Update 2026-12-26: IMO lists AL TARF as damaged, with three seafarers injured and two unaccounted for, which supports the Indian account over the report that only a tug was hit. The conflict remains noted. Placeholder position removed.",
     "src": [
      {
       "l": "Gulf News (UKMTO 267-26, Indian Shipping Minister)",
@@ -903,15 +1076,34 @@
      {
       "l": "Daily Times (UKMTO, Reuters)",
       "u": "https://dailytimes.com.pk/1601258/tanker-hit-by-projectile-near-shinas-in-oman/"
+     },
+     {
+      "l": "IMO, Middle East confirmed incidents (accessed 26 Dec 2026)",
+      "u": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+     },
+     {
+      "l": "The National (Indian Shipping Minister)",
+      "u": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/"
      }
     ],
     "sea": "Gulf of Oman",
     "seas": [
      "Gulf of Oman"
-    ]
+    ],
+    "area": "At anchorage off Shinas, Oman"
    },
-   "approve": false,
-   "reject": false
+   "approve": true,
+   "reject": false,
+   "extra": {
+    "intent": "unknown",
+    "status": "at anchor",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   },
+   "basis": "Approved by the user 2026-12-26. Independent sources: Indian government, IMO, UKMTO."
   },
   {
    "id": "elka-cosmos-1220",
@@ -1255,6 +1447,78 @@
     "status": "unknown",
     "port_limits": "unknown",
     "damage": "unknown",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   }
+  },
+  {
+   "id": "sheng-hai-long-1220",
+   "found": "2026-12-26",
+   "summary": "Sheng Hai Long (LPG tanker), 20 Dec, 8 nm north of Khasab; projectile, no casualties.",
+   "approve": true,
+   "reject": false,
+   "basis": "Approved by the user 2026-12-26. Independent sources: IMO, Indian government.",
+   "record": {
+    "imo": "9320752",
+    "time": "",
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "st": "way",
+    "stn": "Underway: transiting the Strait of Hormuz, per India's Shipping Minister",
+    "mt": [],
+    "media": [],
+    "id": "sheng-hai-long-1220",
+    "name": "Sheng Hai Long",
+    "date": "2026-12-20",
+    "area": "8 nm north of Khasab, Oman",
+    "lat": 26.31,
+    "lon": 56.25,
+    "acc": "approx",
+    "flag": "Marshall Islands",
+    "vtype": "LPG tanker",
+    "outcome": "Damaged by a projectile. No crew injured.",
+    "weapon": "Unknown projectile",
+    "dtype": "Unknown",
+    "notes": "IMO dates the incident 20 December; India's Shipping Minister says 21 December, while transiting the Strait of Hormuz. Position computed from the IMO distance and bearing. May be the same ship as the pending unnamed tanker (Hormuz, bow hit); not confirmed.",
+    "src": [
+     {
+      "l": "IMO, Middle East confirmed incidents (accessed 26 Dec 2026)",
+      "u": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+     },
+     {
+      "l": "Marine Insight (Indian Shipping Minister)",
+      "u": "https://www.marineinsight.com/lpg-tanker-indian-seafarers-projectile-strait-hormuz/"
+     },
+     {
+      "l": "Business Standard (PTI)",
+      "u": "https://www.business-standard.com/amp/world-news/lpg-tanker-with-5-indian-seafarers-hit-by-projectile-in-strait-of-hormuz-126122200507_1.html"
+     }
+    ],
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf",
+     "Strait of Hormuz"
+    ]
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "underway",
+    "port_limits": "unknown",
+    "damage": "damaged",
     "operational": "unknown",
     "towed": "unknown",
     "fate": "unknown"
