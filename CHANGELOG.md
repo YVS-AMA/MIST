@@ -71,3 +71,15 @@
 - 2026-12-23: Review run: 1 new pending incident (Fortune Gas, 18 December), no corrections to the page.
 - 2026-12-24: Review run: 6 new pending incidents (Ken G, Al Shamal, Floria, Wildebeest, Stella, Al Tarf), no corrections to the page. Oris Sofi captain reported found dead by Turkish press only; not changed.
 - 2026-12-25: Review run: 3 new pending incidents on hold (Elka Cosmos, Ophelia I, unnamed tanker off Sohar 24 Dec), no corrections to the page. Charlotte Maersk identification noted on the Khor Fakkan item. Oris Sofi captain found dead per Turkish press only (Baird, Gandul, Turkiye Today relay it, no official confirmation); not changed. Lilac missing figures still conflict (4 vs 7); not changed.
+- 2026-12-26: Added: SHT2, 20 December 2026
+- 2026-12-26: Added: Dara, 20 December 2026
+- 2026-12-26: Added: Elka Cosmos, 20 December 2026
+- 2026-12-26: Added: Sheng Hai Long, 20 December 2026
+- 2026-12-26: Added: Bani Yas, 21 December 2026
+- 2026-12-26: Added: GasLog Greece, 22 December 2026
+- 2026-12-26: Added: Trident 9, 22 December 2026
+- 2026-12-26: Added: Ken G, 22 December 2026
+- 2026-12-26: Added: Al Shamal, 22 December 2026
+- 2026-12-26: Added: Floria, 23 December 2026
+- 2026-12-26: Added: Stella, 23 December 2026
+- 2026-12-26: Added: Al Tarf, 24 December 2026
