@@ -519,124 +519,6 @@
    }
   },
   {
-   "id": "azov-vessel-1-1202",
-   "found": "2026-12-05",
-   "summary": "Unnamed commercial vessel (first of two), 2 Dec, Azov port roadstead, drone (type not stated); no casualties. Russian governor's account only.",
-   "approve": true,
-   "reject": false,
-   "record": {
-    "id": "azov-vessel-1-1202",
-    "name": "Unnamed vessel, Azov roadstead (1 of 2)",
-    "imo": "",
-    "date": "2026-12-02",
-    "time": "overnight",
-    "area": "Roadstead of the port of Azov, Rostov Region, Russia",
-    "lat": 47.12,
-    "lon": 39.42,
-    "acc": "port",
-    "flag": "?",
-    "vtype": "Commercial vessel (type not reported)",
-    "outcome": "Damaged at anchor; extent not reported. No casualties or fuel spill (regional governor).",
-    "weapon": "Drone (reported as falling drone or debris)",
-    "dtype": "?",
-    "notes": "Overnight 1–2 December. Rests on the Rostov governor's statement; names and flags not reported. Some accounts say falling drone debris caused the damage. Ukraine did not comment.",
-    "src": [
-     {
-      "l": "Militarnyi",
-      "u": "https://militarnyi.com/en/news/drones-strike-two-vessels-at-russia-s-port-of-azov/"
-     },
-     {
-      "l": "Censor.net",
-      "u": "https://censor.net/en/news/4036611/drones-attacked-rostov-region-two-ships-damaged-in-port-of-azov"
-     },
-     {
-      "l": "TASS",
-      "u": "https://tass.com/politics/2228019"
-     }
-    ],
-    "dead": "None reported",
-    "injured": "None",
-    "abandoned": "?",
-    "sunk": "?",
-    "towed": "?",
-    "f": {
-     "sunk": 0,
-     "dead": 0,
-     "inj": 0,
-     "ab": 0,
-     "tow": 0
-    },
-    "dcount": "?",
-    "icount": "?",
-    "acount": "?",
-    "sea": "Sea of Azov",
-    "seas": [
-     "Sea of Azov"
-    ],
-    "mt": [],
-    "media": []
-   }
-  },
-  {
-   "id": "azov-vessel-2-1202",
-   "found": "2026-12-05",
-   "summary": "Unnamed commercial vessel (second of two), 2 Dec, Azov port roadstead, drone (type not stated); no casualties. Russian governor's account only.",
-   "approve": true,
-   "reject": false,
-   "record": {
-    "id": "azov-vessel-2-1202",
-    "name": "Unnamed vessel, Azov roadstead (2 of 2)",
-    "imo": "",
-    "date": "2026-12-02",
-    "time": "overnight",
-    "area": "Roadstead of the port of Azov, Rostov Region, Russia",
-    "lat": 47.12,
-    "lon": 39.42,
-    "acc": "port",
-    "flag": "?",
-    "vtype": "Commercial vessel (type not reported)",
-    "outcome": "Damaged at anchor; extent not reported. No casualties or fuel spill (regional governor).",
-    "weapon": "Drone (reported as falling drone or debris)",
-    "dtype": "?",
-    "notes": "Overnight 1–2 December. Rests on the Rostov governor's statement; names and flags not reported. Some accounts say falling drone debris caused the damage. Ukraine did not comment.",
-    "src": [
-     {
-      "l": "Militarnyi",
-      "u": "https://militarnyi.com/en/news/drones-strike-two-vessels-at-russia-s-port-of-azov/"
-     },
-     {
-      "l": "Censor.net",
-      "u": "https://censor.net/en/news/4036611/drones-attacked-rostov-region-two-ships-damaged-in-port-of-azov"
-     },
-     {
-      "l": "TASS",
-      "u": "https://tass.com/politics/2228019"
-     }
-    ],
-    "dead": "None reported",
-    "injured": "None",
-    "abandoned": "?",
-    "sunk": "?",
-    "towed": "?",
-    "f": {
-     "sunk": 0,
-     "dead": 0,
-     "inj": 0,
-     "ab": 0,
-     "tow": 0
-    },
-    "dcount": "?",
-    "icount": "?",
-    "acount": "?",
-    "sea": "Sea of Azov",
-    "seas": [
-     "Sea of Azov"
-    ],
-    "mt": [],
-    "media": []
-   }
-  },
-  {
    "id": "tanker-dibba-1204",
    "found": "2026-12-05",
    "summary": "Unnamed tanker, 4 Dec 20:06 UTC, 15 nm E of Dibba, unknown projectile; crew status not reported.",
@@ -3686,6 +3568,227 @@
    "basis": "Approved by the user 2026-12-26. Independent sources: Indian government, IMO, UKMTO.",
    "review_notes": "UNRESOLVED: whether the tanker, the tug, or both were hit, and the casualty figures (a social-media post cited by Daily Jagran gives 1 dead, 4 injured, a lead only). Crew count 13 does not reconcile with 8+1 evacuated, 3 injured and 2 missing. UKMTO times: warning 267-26, 05:00 UTC. Position is a placeholder in the Shinas anchorage area, not a reported position. A separate UKMTO warning 268-26 (tanker at anchor 22 nm north of Sohar, 11:00 UAE time, multiple casualties) may be the same event or a different ship; not added. Update 2026-12-26: IMO lists AL TARF as damaged, with three seafarers injured and two unaccounted for, which supports the Indian account over the report that only a tug was hit. The conflict remains noted. Placeholder position removed.",
    "reason": "Published 2026-12-26."
+  },
+  {
+   "id": "azov-vessel-1-1202",
+   "found": "2026-12-02",
+   "summary": "Unnamed vessel, Azov roadstead (1 of 2), 2026-12-02: damaged by falling drones or debris.",
+   "approve": false,
+   "reject": true,
+   "reason": "Removed 2026-12-27 on the user's instruction: hits by debris do not count. The governor's statement attributes the damage to falling drones or drone debris.",
+   "record": {
+    "id": "azov-vessel-1-1202",
+    "name": "Unnamed vessel, Azov roadstead (1 of 2)",
+    "imo": "",
+    "date": "2026-12-02",
+    "time": "overnight",
+    "area": "Roadstead of the port of Azov, Rostov Region, Russia",
+    "lat": 47.12,
+    "lon": 39.42,
+    "acc": "port",
+    "flag": "?",
+    "vtype": "Commercial vessel (type not reported)",
+    "outcome": "Damaged at anchor; extent not reported. No casualties or fuel spill (regional governor).",
+    "weapon": "Drone (reported as falling drone or debris)",
+    "dtype": "?",
+    "notes": "Overnight 1–2 December. Rests on the Rostov governor's statement; names and flags not reported. Some accounts say falling drone debris caused the damage. Ukraine did not comment.",
+    "src": [
+     {
+      "l": "Militarnyi",
+      "u": "https://militarnyi.com/en/news/drones-strike-two-vessels-at-russia-s-port-of-azov/"
+     },
+     {
+      "l": "Censor.net",
+      "u": "https://censor.net/en/news/4036611/drones-attacked-rostov-region-two-ships-damaged-in-port-of-azov"
+     },
+     {
+      "l": "TASS",
+      "u": "https://tass.com/politics/2228019"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Sea of Azov",
+    "seas": [
+     "Sea of Azov"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "anchor",
+    "stn": "At anchor: damaged at anchor, roadstead of Azov",
+    "anc": {
+     "q": [
+      "Azov",
+      0.3
+     ],
+     "a": [
+      "RUS-281",
+      25.3
+     ],
+     "ap": 0
+    }
+   }
+  },
+  {
+   "id": "azov-vessel-2-1202",
+   "found": "2026-12-02",
+   "summary": "Unnamed vessel, Azov roadstead (2 of 2), 2026-12-02: damaged by falling drones or debris.",
+   "approve": false,
+   "reject": true,
+   "reason": "Removed 2026-12-27 on the user's instruction: hits by debris do not count. The governor's statement attributes the damage to falling drones or drone debris.",
+   "record": {
+    "id": "azov-vessel-2-1202",
+    "name": "Unnamed vessel, Azov roadstead (2 of 2)",
+    "imo": "",
+    "date": "2026-12-02",
+    "time": "overnight",
+    "area": "Roadstead of the port of Azov, Rostov Region, Russia",
+    "lat": 47.12,
+    "lon": 39.42,
+    "acc": "port",
+    "flag": "?",
+    "vtype": "Commercial vessel (type not reported)",
+    "outcome": "Damaged at anchor; extent not reported. No casualties or fuel spill (regional governor).",
+    "weapon": "Drone (reported as falling drone or debris)",
+    "dtype": "?",
+    "notes": "Overnight 1–2 December. Rests on the Rostov governor's statement; names and flags not reported. Some accounts say falling drone debris caused the damage. Ukraine did not comment.",
+    "src": [
+     {
+      "l": "Militarnyi",
+      "u": "https://militarnyi.com/en/news/drones-strike-two-vessels-at-russia-s-port-of-azov/"
+     },
+     {
+      "l": "Censor.net",
+      "u": "https://censor.net/en/news/4036611/drones-attacked-rostov-region-two-ships-damaged-in-port-of-azov"
+     },
+     {
+      "l": "TASS",
+      "u": "https://tass.com/politics/2228019"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Sea of Azov",
+    "seas": [
+     "Sea of Azov"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "anchor",
+    "stn": "At anchor: damaged at anchor, roadstead of Azov",
+    "anc": {
+     "q": [
+      "Azov",
+      0.3
+     ],
+     "a": [
+      "RUS-281",
+      25.3
+     ],
+     "ap": 0
+    }
+   }
+  },
+  {
+   "id": "charlotte-maersk-1222",
+   "found": "2026-12-22",
+   "summary": "Charlotte Maersk: Unnamed cargo ship, 22 Dec, 10 nm E of Khor Fakkan (UAE), unknown projectile (UKMTO); crew safe.",
+   "approve": false,
+   "reject": true,
+   "record": {
+    "id": "charlotte-maersk-1222",
+    "name": "Charlotte Maersk",
+    "imo": "9245744",
+    "date": "2026-12-22",
+    "time": "",
+    "area": "About 10 nm east of Khor Fakkan, UAE (Gulf of Oman)",
+    "lat": 25.34,
+    "lon": 56.54,
+    "acc": "approx",
+    "flag": "Denmark",
+    "vtype": "Container ship",
+    "outcome": "Struck by an unknown projectile; all crew safe and accounted for. No environmental impact reported.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "UKMTO (master's report) did not name the ship. Timing differs between sources: Middle East Monitor says it came about two hours after the LNG carrier hit off Khor Fakkan; Seatrade gives 06:30 for both. Time left blank. Position approximate, from distance and bearing. Review 2026-12-25: Maersk says the ship is its container vessel Charlotte Maersk (at anchor, about 10 nm east of Khor Fakkan per Riviera/Marisks) and believes it was hit by debris of unknown origin, superficial damage, crew unharmed (Reuters via Dawn). Name and 'debris' account not applied: UKMTO reported a projectile hit; the shipowner statement may change the weapon classification. Decision needed on name and on whether debris counts as a weapon hit. Update 2026-12-26: IMO lists CHARLOTTE MAERSK, damaged, 10 nm east of Khor Fakkan; Maersk also names the ship, so the name is applied. The hold on the debris account still applies.",
+    "src": [
+     {
+      "l": "Seatrade Maritime",
+      "u": "https://www.seatrade-maritime.com/security/gaslog-lng-carrier-hit-off-khor-fakkan"
+     },
+     {
+      "l": "Middle East Monitor (UKMTO, Anadolu)",
+      "u": "https://www.middleeastmonitor.com/20261222-2-vessels-struck-by-unidentified-projectiles-off-uae-coast-within-2-hours-uk-maritime-agency/"
+     },
+     {
+      "l": "IMO, Middle East confirmed incidents (accessed 26 Dec 2026)",
+      "u": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+     },
+     {
+      "l": "Riviera (Marisks)",
+      "u": "https://www.rivieramm.com/news-content-hub/maersk-box-ship-reportedly-hit-tanker-crew-killed-and-injured-us-strikes-bulker-90962"
+     }
+    ],
+    "dead": "None reported",
+    "injured": "None reported",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "sea": "Gulf of Oman",
+    "seas": [
+     "Gulf of Oman"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "anchor",
+    "stn": "At anchor: per Marisks (Riviera)"
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "at anchor",
+    "port_limits": "unknown",
+    "damage": "damaged",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   },
+   "reason": "Rejected 2026-12-27 on the user's instruction: hits by debris do not count, and Maersk says the ship was hit by debris. UKMTO reported a projectile; reopen only if a direct weapon hit is established."
   }
  ]
 }

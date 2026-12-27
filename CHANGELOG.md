@@ -83,3 +83,5 @@
 - 2026-12-26: Added: Floria, 23 December 2026
 - 2026-12-26: Added: Stella, 23 December 2026
 - 2026-12-26: Added: Al Tarf, 24 December 2026
+- 2026-12-27: Removed: Unnamed vessel, Azov roadstead (1 of 2), 2 December 2026 (damage from falling drones or debris)
+- 2026-12-27: Removed: Unnamed vessel, Azov roadstead (2 of 2), 2 December 2026 (damage from falling drones or debris)
