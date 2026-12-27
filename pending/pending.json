@@ -64,7 +64,7 @@
    "id": "ruha-gas-1219",
    "found": "2026-12-21",
    "summary": "Ruha Gas, 19 Dec, Ras Isa terminal (Yemen), projectile (type not stated); moored, crew safe.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "imo": "",
@@ -119,13 +119,14 @@
     "seas": [
      "Red Sea"
     ]
-   }
+   },
+   "hold": "User approved 2026-12-27, but only one independent source: the Indian Shipping Minister's statement (repeated by Deccan Herald/PTI, The National, All India Radio). The coalition statement does not name the ship. Needs a second independent source (owner, operator, UKMTO, maritime press) or an explicit user override of the two-source rule."
   },
   {
    "id": "tanker-faw-1221",
    "found": "2026-12-22",
    "summary": "Unnamed tanker, 21 Dec, 32 nm SE of Al Faw (Iraq), two unknown projectiles (UKMTO delayed report); no casualties.",
-   "approve": false,
+   "approve": true,
    "reject": false,
    "record": {
     "id": "tanker-faw-1221",
@@ -180,7 +181,8 @@
     "media": [],
     "st": "",
     "stn": ""
-   }
+   },
+   "hold": "User approved 2026-12-27, but only one original source: the UKMTO report; Yeni Safak, Arab News and Turkiye Today repeat it. Needs a second independent source (ship name, owner or authority statement) or an explicit user override of the two-source rule."
   },
   {
    "id": "wildebeest-1223",
@@ -240,8 +242,9 @@
      "Persian Gulf"
     ]
    },
-   "approve": false,
-   "reject": false
+   "approve": true,
+   "reject": false,
+   "hold": "User approved 2026-12-27, but only one original source: the Iraqi Commander-in-Chief statement via Iraqi News Agency, repeated by SeaNews, Kurdistan24, Gulf News and others. A UKMTO report of a tanker south of Basra that day does not name the ship. Position is a placeholder; if added it must be published unlocated (null lat/lon). Needs a second independent source or an explicit user override."
   },
   {
    "id": "ophelia-i-1222",
