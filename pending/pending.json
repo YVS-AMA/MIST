@@ -120,7 +120,7 @@
      "Red Sea"
     ]
    },
-   "hold": "User approved 2026-12-27, but only one independent source: the Indian Shipping Minister's statement (repeated by Deccan Herald/PTI, The National, All India Radio). The coalition statement does not name the ship. Needs a second independent source (owner, operator, UKMTO, maritime press) or an explicit user override of the two-source rule."
+   "hold": "User approved 2026-12-27, but only one independent source: the Indian Shipping Minister's statement (repeated by Deccan Herald/PTI, The National, All India Radio). The coalition statement does not name the ship. Needs a second independent source (owner, operator, UKMTO, maritime press) or an explicit user override of the two-source rule. Check 27 Dec: Riviera Maritime lists a tanker 'Anya' at Ras Isa on 19 Dec (missiles reported, 26 aboard incl. 19 Indian, crew in life rafts). The 19 Indian crew match Ruha Gas, but the name and the abandon-ship detail differ and its origin is unclear, so identity is unproven. Lloyd's List reports an unnamed LPG carrier fire at Ras Isa the week before, cause unclear (no weapon established). Neither counts as a second source yet."
   },
   {
    "id": "tanker-faw-1221",
@@ -387,7 +387,7 @@
   {
    "id": "tanker-jubail-1225",
    "found": "2026-12-26",
-   "hold": "One original source (UKMTO warning 270-26); Reuters, ABC News and others repeat it. Ship unnamed. Re-check for a name, owner statement or a second independent source before approval.",
+   "hold": "One original source (UKMTO warning 270-26); Reuters, ABC News and others repeat it. Ship unnamed. Re-check for a name, owner statement or a second independent source before approval. Check 27 Dec: no second independent source found; a further tanker was reported hit 69 nm NE of Jubail on 26 Dec (UKMTO 271-26, separate item).",
    "summary": "Unnamed tanker, 25 Dec, about 66 nm NE of Al Jubail (Saudi Arabia), unknown projectile (UKMTO 270-26); fire extinguished, crew safe. HOLD: one source family.",
    "approve": false,
    "reject": false,
@@ -513,6 +513,136 @@
     "status": "unknown",
     "port_limits": "unknown",
     "damage": "unknown",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   }
+  },
+  {
+   "id": "tanker-jubail-1226",
+   "found": "2026-12-27",
+   "hold": "One original source (UKMTO warning 271-26); Defcon Level and TASS repeat it. Ship unnamed. Re-check for a name, owner statement or a second independent source before approval.",
+   "summary": "Unnamed tanker, 26 Dec (22:45 UTC), about 69 nm NE of Al Jubail (Saudi Arabia), unknown projectile in the engine room (UKMTO 271-26); fire on upper deck, crew safe. HOLD: one source family.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "tanker-jubail-1226",
+    "name": "Unnamed tanker (Jubail, 26 Dec)",
+    "imo": "",
+    "date": "2026-12-26",
+    "time": "22:45 UTC (UKMTO 271-26)",
+    "area": "About 69 nm northeast of Al Jubail, Saudi Arabia, Persian Gulf (reported distance; bearing given only as northeast, position approximate)",
+    "lat": 27.81,
+    "lon": 50.57,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Struck by an unknown projectile in the engine room; fire on the upper deck. Crew safe and accounted for, no environmental impact reported.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "Reported by UKMTO (warning 271-26) from the master; ship unnamed. Defcon Level and TASS repeat the UKMTO notice. Position approximate: 69 nm on a northeast bearing from Al Jubail, calculated by the reviewer. A similar incident was reported in the same area on 25 Dec (UKMTO 270-26, separate pending item). Status when hit not stated.",
+    "src": [
+     {
+      "l": "UKMTO warning 271-26 (via Defcon Level)",
+      "u": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-struck-by-unknown-projectile-northeast-of-jubail-saudi-arabia"
+     },
+     {
+      "l": "TASS (cites UKMTO)",
+      "u": "https://tass.com/world/2241631"
+     }
+    ],
+    "dead": "0",
+    "injured": "0",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "unknown",
+    "port_limits": "unknown",
+    "damage": "damaged: engine room hit, fire on upper deck",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   }
+  },
+  {
+   "id": "tanker-hormuz-1225",
+   "found": "2026-12-27",
+   "hold": "One source only (UKMTO warning 272-26 via Defcon Level). Ship unnamed. Needs a second independent source (Reuters, gCaptain, maritime press) before approval.",
+   "summary": "Unnamed tanker, 25 Dec (19:18 UTC), Strait of Hormuz inbound, unknown projectile (UKMTO 272-26); crew safe, continued voyage. HOLD: one source.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "tanker-hormuz-1225",
+    "name": "Unnamed tanker (Hormuz, 25 Dec)",
+    "imo": "",
+    "date": "2026-12-25",
+    "time": "19:18 UTC (UKMTO 272-26)",
+    "area": "Strait of Hormuz, inbound transit (no distance or bearing published)",
+    "lat": null,
+    "lon": null,
+    "acc": "unlocated",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Struck by an unknown projectile; crew safe, vessel able to continue its voyage, no environmental impact reported.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "Reported by UKMTO (warning 272-26) from the master, received late; ship unnamed, damage not described. Only Defcon Level (repeating UKMTO) found so far. No position published. UKMTO says inbound transit; whether the ship was underway when hit is not stated.",
+    "src": [
+     {
+      "l": "UKMTO warning 272-26 (via Defcon Level)",
+      "u": "https://www.defconlevel.com/alert/2026-12-27-united-kingdom-maritime-trade-operations-tanker-reports-projectile-strike-in-strait-of-hormuz"
+     }
+    ],
+    "dead": "0",
+    "injured": "0",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "sea": "Strait of Hormuz",
+    "seas": [
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "unknown",
+    "port_limits": "unknown",
+    "damage": "damaged: extent not described",
     "operational": "unknown",
     "towed": "unknown",
     "fate": "unknown"
