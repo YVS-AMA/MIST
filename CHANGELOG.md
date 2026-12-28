@@ -85,3 +85,4 @@
 - 2026-12-26: Added: Al Tarf, 24 December 2026
 - 2026-12-27: Removed: Unnamed vessel, Azov roadstead (1 of 2), 2 December 2026 (damage from falling drones or debris)
 - 2026-12-27: Removed: Unnamed vessel, Azov roadstead (2 of 2), 2 December 2026 (damage from falling drones or debris)
+- 2026-12-28: Review run: 3 new pending incidents on hold (unnamed tanker off Khasab 27 Dec, Fei Jing 24 Dec, unnamed cargo ship off Odesa 27 Dec, Russian claim), no corrections to the page. Pending Sohar tanker identified by JMIC as Al Tarf (already in the page); proposed for rejection.

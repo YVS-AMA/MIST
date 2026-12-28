@@ -58,7 +58,7 @@
      "Strait of Hormuz"
     ]
    },
-   "hold": "Possible duplicate of sheng-hai-long-1220. UKMTO is the only source. Do not approve unless shown to be a different ship."
+   "hold": "Possible duplicate of sheng-hai-long-1220. UKMTO is the only source. Do not approve unless shown to be a different ship. Review 2026-12-28: no second independent source or name found."
   },
   {
    "id": "ruha-gas-1219",
@@ -120,7 +120,7 @@
      "Red Sea"
     ]
    },
-   "hold": "User approved 2026-12-27, but only one independent source: the Indian Shipping Minister's statement (repeated by Deccan Herald/PTI, The National, All India Radio). The coalition statement does not name the ship. Needs a second independent source (owner, operator, UKMTO, maritime press) or an explicit user override of the two-source rule. Check 27 Dec: Riviera Maritime lists a tanker 'Anya' at Ras Isa on 19 Dec (missiles reported, 26 aboard incl. 19 Indian, crew in life rafts). The 19 Indian crew match Ruha Gas, but the name and the abandon-ship detail differ and its origin is unclear, so identity is unproven. Lloyd's List reports an unnamed LPG carrier fire at Ras Isa the week before, cause unclear (no weapon established). Neither counts as a second source yet."
+   "hold": "User approved 2026-12-27, but only one independent source: the Indian Shipping Minister's statement (repeated by Deccan Herald/PTI, The National, All India Radio). The coalition statement does not name the ship. Needs a second independent source (owner, operator, UKMTO, maritime press) or an explicit user override of the two-source rule. Check 27 Dec: Riviera Maritime lists a tanker 'Anya' at Ras Isa on 19 Dec (missiles reported, 26 aboard incl. 19 Indian, crew in life rafts). The 19 Indian crew match Ruha Gas, but the name and the abandon-ship detail differ and its origin is unclear, so identity is unproven. Lloyd's List reports an unnamed LPG carrier fire at Ras Isa the week before, cause unclear (no weapon established). Neither counts as a second source yet. Review 2026-12-28: no second independent source or name found."
   },
   {
    "id": "tanker-faw-1221",
@@ -182,7 +182,7 @@
     "st": "",
     "stn": ""
    },
-   "hold": "User approved 2026-12-27, but only one original source: the UKMTO report; Yeni Safak, Arab News and Turkiye Today repeat it. Needs a second independent source (ship name, owner or authority statement) or an explicit user override of the two-source rule."
+   "hold": "User approved 2026-12-27, but only one original source: the UKMTO report; Yeni Safak, Arab News and Turkiye Today repeat it. Needs a second independent source (ship name, owner or authority statement) or an explicit user override of the two-source rule. Review 2026-12-28: no second independent source or name found. Iraq's state security media authority said on 22 Dec an oil tanker was struck by an unidentified projectile at Basra port; it is not stated to be this ship (different place), so it is not a second source."
   },
   {
    "id": "wildebeest-1223",
@@ -244,12 +244,12 @@
    },
    "approve": true,
    "reject": false,
-   "hold": "User approved 2026-12-27, but only one original source: the Iraqi Commander-in-Chief statement via Iraqi News Agency, repeated by SeaNews, Kurdistan24, Gulf News and others. A UKMTO report of a tanker south of Basra that day does not name the ship. Position is a placeholder; if added it must be published unlocated (null lat/lon). Needs a second independent source or an explicit user override."
+   "hold": "User approved 2026-12-27, but only one original source: the Iraqi Commander-in-Chief statement via Iraqi News Agency, repeated by SeaNews, Kurdistan24, Gulf News and others. A UKMTO report of a tanker south of Basra that day does not name the ship. Position is a placeholder; if added it must be published unlocated (null lat/lon). Needs a second independent source or an explicit user override. Review 2026-12-28: no second independent source or name found."
   },
   {
    "id": "ophelia-i-1222",
    "found": "2026-12-25",
-   "hold": "Only local Iraqi reports (via Vanguard Tech, Gulf News, Marisks) of a drone strike and fire on 22 Dec; damage accounts conflict (fire vs smashed windows). Earlier hit on 20 Dec was debris from the SHT2 drone, not a direct hit. Re-check for UKMTO, Iraqi military or owner statement. Do not approve before then.",
+   "hold": "Only local Iraqi reports (via Vanguard Tech, Gulf News, Marisks) of a drone strike and fire on 22 Dec; damage accounts conflict (fire vs smashed windows). Earlier hit on 20 Dec was debris from the SHT2 drone, not a direct hit. Re-check for UKMTO, Iraqi military or owner statement. Do not approve before then. Review 2026-12-28: no second independent source or name found.",
    "summary": "Ophelia I (tanker), 22 Dec, anchored in the Basra ship-to-ship area, drone reportedly caused a fire near the accommodation; no injuries. HOLD: local reports only, damage accounts conflict.",
    "approve": false,
    "reject": false,
@@ -320,7 +320,7 @@
   {
    "id": "tanker-sohar-1224",
    "found": "2026-12-25",
-   "hold": "One original source (UKMTO warning 268-26); Reuters, gCaptain and Cyprus Mail repeat it. Ship unnamed, casualty number not given. Possible overlap with Al Tarf (UKMTO 267-26, off Shinas): Reuters treats them as two tankers, but ship identities are not established. Re-check for a name, casualty figures and a second independent source before approval.",
+   "hold": "One original source (UKMTO warning 268-26); Reuters, gCaptain and Cyprus Mail repeat it. Ship unnamed, casualty number not given. Possible overlap with Al Tarf (UKMTO 267-26, off Shinas): Reuters treats them as two tankers, but ship identities are not established. Re-check for a name, casualty figures and a second independent source before approval. Review 2026-12-28: JMIC advisory update 126 (27 Dec, UKMTO 268-26) names this tanker as AL TARF, 22 nm north of Sohar, at anchor, multiple casualties. Al Tarf is already in the page (al-tarf-1224). Proposal: reject this item as a duplicate of al-tarf-1224. UKMTO 267-26 (a tug attached to a tanker at anchor near Shinas, crew safe) is a separate UKMTO entry, already discussed in the Al Tarf record.",
    "summary": "Unnamed tanker, 24 Dec, at anchor 22 nm north of Sohar (Oman), unknown projectile (UKMTO 268-26); 'multiple casualties', no figures. HOLD: one source family.",
    "approve": false,
    "reject": false,
@@ -387,7 +387,7 @@
   {
    "id": "tanker-jubail-1225",
    "found": "2026-12-26",
-   "hold": "One original source (UKMTO warning 270-26); Reuters, ABC News and others repeat it. Ship unnamed. Re-check for a name, owner statement or a second independent source before approval. Check 27 Dec: no second independent source found; a further tanker was reported hit 69 nm NE of Jubail on 26 Dec (UKMTO 271-26, separate item).",
+   "hold": "One original source (UKMTO warning 270-26); Reuters, ABC News and others repeat it. Ship unnamed. Re-check for a name, owner statement or a second independent source before approval. Check 27 Dec: no second independent source found; a further tanker was reported hit 69 nm NE of Jubail on 26 Dec (UKMTO 271-26, separate item). Review 2026-12-28: no second independent source or name found.",
    "summary": "Unnamed tanker, 25 Dec, about 66 nm NE of Al Jubail (Saudi Arabia), unknown projectile (UKMTO 270-26); fire extinguished, crew safe. HOLD: one source family.",
    "approve": false,
    "reject": false,
@@ -454,7 +454,7 @@
   {
    "id": "vessel-ras-isa-1225",
    "found": "2026-12-26",
-   "hold": "Reuters (two Yemeni military sources) and Al Masirah are the only origins; the vessel is not named or typed, so merchant scope is unproven and casualties are one-sided. Re-check for vessel identity, an independent shipping source and casualty confirmation.",
+   "hold": "Reuters (two Yemeni military sources) and Al Masirah are the only origins; the vessel is not named or typed, so merchant scope is unproven and casualties are one-sided. Re-check for vessel identity, an independent shipping source and casualty confirmation. Review 2026-12-28: no second independent source or name found.",
    "summary": "Unnamed vessel, 25 Dec, Ras Isa port (Yemen), air attack (weapon not stated); Houthi media report 2 killed, 10 wounded (unconfirmed). HOLD: one original source, vessel type unknown.",
    "approve": false,
    "reject": false,
@@ -521,7 +521,7 @@
   {
    "id": "tanker-jubail-1226",
    "found": "2026-12-27",
-   "hold": "One original source (UKMTO warning 271-26); Defcon Level and TASS repeat it. Ship unnamed. Re-check for a name, owner statement or a second independent source before approval.",
+   "hold": "One original source (UKMTO warning 271-26); Defcon Level and TASS repeat it. Ship unnamed. Re-check for a name, owner statement or a second independent source before approval. Review 2026-12-28: no second independent source or name found.",
    "summary": "Unnamed tanker, 26 Dec (22:45 UTC), about 69 nm NE of Al Jubail (Saudi Arabia), unknown projectile in the engine room (UKMTO 271-26); fire on upper deck, crew safe. HOLD: one source family.",
    "approve": false,
    "reject": false,
@@ -588,7 +588,7 @@
   {
    "id": "tanker-hormuz-1225",
    "found": "2026-12-27",
-   "hold": "One source only (UKMTO warning 272-26 via Defcon Level). Ship unnamed. Needs a second independent source (Reuters, gCaptain, maritime press) before approval.",
+   "hold": "One source only (UKMTO warning 272-26 via Defcon Level). Ship unnamed. Needs a second independent source (Reuters, gCaptain, maritime press) before approval. Review 2026-12-28: no second independent source or name found. JMIC advisory update 126 also lists it (272-26, minor damage), but that is the same UKMTO source.",
    "summary": "Unnamed tanker, 25 Dec (19:18 UTC), Strait of Hormuz inbound, unknown projectile (UKMTO 272-26); crew safe, continued voyage. HOLD: one source.",
    "approve": false,
    "reject": false,
@@ -643,6 +643,208 @@
     "status": "unknown",
     "port_limits": "unknown",
     "damage": "damaged: extent not described",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   }
+  },
+  {
+   "id": "tanker-khasab-1227",
+   "found": "2026-12-28",
+   "hold": "One original source (UKMTO warning 273-26); Reuters/MarineLink, Middle East Eye and Defcon Level repeat it. Ship unnamed. Needs a name, owner statement or second independent source before approval.",
+   "summary": "Unnamed tanker, 27 Dec (19:02 UTC), about 18 nm NE of Khasab (Strait of Hormuz), unknown projectile (UKMTO 273-26); crew safe. HOLD: one source family.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "tanker-khasab-1227",
+    "name": "Unnamed tanker (Khasab, 27 Dec)",
+    "imo": "",
+    "date": "2026-12-27",
+    "time": "19:02 UTC (UKMTO 273-26)",
+    "area": "About 18 nm northeast of Khasab, Oman (Strait of Hormuz), inbound transit",
+    "lat": 26.39,
+    "lon": 56.49,
+    "acc": "approx",
+    "flag": "?",
+    "vtype": "Tanker",
+    "outcome": "Struck by an unknown projectile; all crew reported safe; no environmental impact reported.",
+    "weapon": "Unknown projectile (UKMTO)",
+    "dtype": "Unknown",
+    "notes": "Reported by the master to UKMTO (warning 273-26). Reuters (via MarineLink), Middle East Eye and Defcon Level repeat the UKMTO notice; no second original source found. Ship unnamed, damage not described. Position calculated by the reviewer from 18 nm on a northeast bearing from Khasab. Another UKMTO warning (274-26, tanker, Strait of Hormuz, outbound) is reported around 26-28 December with conflicting dates and no position; it is not listed separately because its date and identity are unclear.",
+    "src": [
+     {
+      "l": "UKMTO warning 273-26 (via Defcon Level)",
+      "u": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman"
+     },
+     {
+      "l": "MarineLink (Reuters, UKMTO)",
+      "u": "https://www.marinelink.com/news/tanker-struck-off-oman-crew-reported-safe-545360"
+     },
+     {
+      "l": "Middle East Eye (UKMTO)",
+      "u": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
+     }
+    ],
+    "dead": "0",
+    "injured": "0",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "sea": "Persian Gulf",
+    "seas": [
+     "Persian Gulf",
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "unknown",
+    "port_limits": "unknown",
+    "damage": "damaged: extent not described",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   }
+  },
+  {
+   "id": "fei-jing-1224",
+   "found": "2026-12-28",
+   "hold": "Weapon hit not established (JMIC says nature of the explosion unconfirmed) and only one source (JMIC/UKMTO). Do not approve unless a second independent source confirms a weapon (drone, missile, mine or projectile) hit the ship.",
+   "summary": "Fei Jing (cargo ship), 24 Dec, about 19 nm NE of Khasab, explosion on port side, nature unconfirmed (JMIC/UKMTO 269-26); crew safe. HOLD: weapon hit not established, one source.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "fei-jing-1224",
+    "name": "Fei Jing",
+    "imo": "",
+    "date": "2026-12-24",
+    "time": "16:34 UTC (UKMTO 269-26)",
+    "area": "About 19 nm northeast of Khasab, Oman (Strait of Hormuz), outbound transit",
+    "lat": null,
+    "lon": null,
+    "acc": "unlocated",
+    "flag": "?",
+    "vtype": "Cargo ship",
+    "outcome": "Explosion reported on the port side; crew safe; no environmental impact reported. Extent of damage and nature of the explosion unconfirmed.",
+    "weapon": "Unconfirmed (explosion; cause not established)",
+    "dtype": "Unknown",
+    "notes": "Listed in the JMIC advisory update 126 (27 Dec, citing UKMTO 269-26) as an explosion on the port side whose nature is unconfirmed. Whether a weapon hit the ship is therefore not established; a mine, projectile or other cause are all possible. Not located: the position is only given as 19 nm northeast of Khasab and is not calculated here.",
+    "src": [
+     {
+      "l": "JMIC advisory update 126, 27 Dec (UKMTO)",
+      "u": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf?rev=5306461a53e047c4ab6ec97d4acd34ef"
+     }
+    ],
+    "dead": "0",
+    "injured": "0",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "0/?",
+    "icount": "0/?",
+    "acount": "?",
+    "sea": "Strait of Hormuz",
+    "seas": [
+     "Strait of Hormuz"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "unknown",
+    "port_limits": "unknown",
+    "damage": "unknown: explosion on port side, extent unconfirmed",
+    "operational": "unknown",
+    "towed": "unknown",
+    "fate": "unknown"
+   }
+  },
+  {
+   "id": "cargo-odesa-1227",
+   "found": "2026-12-28",
+   "hold": "Only a Russian Ministry of Defence claim (Reuters and others repeat it). Hit, vessel, weapon and damage unconfirmed. Needs independent confirmation (Ukrainian authorities, owner, maritime press) that a merchant vessel was actually hit.",
+   "summary": "Unnamed cargo ship, 27 Dec, about 26 km NE of Odesa, Russian MoD claim of a strike (Reuters could not verify); weapon not stated. HOLD: one claim, hit unconfirmed.",
+   "approve": false,
+   "reject": false,
+   "record": {
+    "id": "cargo-odesa-1227",
+    "name": "Unnamed cargo ship (off Odesa, Russian claim)",
+    "imo": "",
+    "date": "2026-12-27",
+    "time": "",
+    "area": "About 26 km northeast of Odesa, Ukraine (Black Sea), per Russian Ministry of Defence",
+    "lat": null,
+    "lon": null,
+    "acc": "unlocated",
+    "flag": "?",
+    "vtype": "Cargo ship",
+    "outcome": "Russian Ministry of Defence says its forces struck a cargo ship it describes as delivering military cargo to Ukraine. Not independently verified; no confirmation of a hit, damage or casualties from the ship, its owner or Ukraine.",
+    "weapon": "Not stated",
+    "dtype": "?",
+    "notes": "Single source: Russian Ministry of Defence statement, relayed by Reuters (which says it could not verify it). Weapon, ship name, flag and damage not stated. A claim that a vessel was struck is not evidence that it was hit. Not located: the stated distance and bearing (26 km northeast) would fall on land, so no coordinates are set.",
+    "src": [
+     {
+      "l": "Reuters (Russian MoD claim) via AsiaOne",
+      "u": "https://www.asiaone.com/world/russia-says-it-struck-cargo-vessel-near-ukraines-odesa"
+     },
+     {
+      "l": "The Daily Star (Reuters)",
+      "u": "https://www.thedailystar.net/news/world/news/russia-strikes-cargo-vessel-near-ukraines-odesa-4371286"
+     }
+    ],
+    "dead": "?",
+    "injured": "?",
+    "abandoned": "?",
+    "sunk": "?",
+    "towed": "?",
+    "f": {
+     "sunk": 0,
+     "dead": 0,
+     "inj": 0,
+     "ab": 0,
+     "tow": 0
+    },
+    "dcount": "?",
+    "icount": "?",
+    "acount": "?",
+    "sea": "Black Sea",
+    "seas": [
+     "Black Sea"
+    ],
+    "mt": [],
+    "media": [],
+    "st": "",
+    "stn": ""
+   },
+   "extra": {
+    "intent": "unknown",
+    "status": "unknown",
+    "port_limits": "unknown",
+    "damage": "unknown",
     "operational": "unknown",
     "towed": "unknown",
     "fate": "unknown"
