@@ -86,3 +86,4 @@
 - 2026-12-27: Removed: Unnamed vessel, Azov roadstead (1 of 2), 2 December 2026 (damage from falling drones or debris)
 - 2026-12-27: Removed: Unnamed vessel, Azov roadstead (2 of 2), 2 December 2026 (damage from falling drones or debris)
 - 2026-12-28: Review run: 3 new pending incidents on hold (unnamed tanker off Khasab 27 Dec, Fei Jing 24 Dec, unnamed cargo ship off Odesa 27 Dec, Russian claim), no corrections to the page. Pending Sohar tanker identified by JMIC as Al Tarf (already in the page); proposed for rejection.
+- 2026-12-29: Review run: 6 new pending incidents on hold (Ocean Freedom 28 Dec, unnamed tankers off Khasab and in the Strait of Hormuz 28 Dec (UKMTO 276-26, 278-26), Atlantis MZ, Albarraq Z and Voyager Haven at Ras Isa 26 Dec), no corrections to the page. Existing holds re-checked, no new evidence.
